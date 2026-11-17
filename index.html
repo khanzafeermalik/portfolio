@@ -69,7 +69,61 @@
   /* HERO */
   .hero {
     min-height: 100vh; display: flex; flex-direction: column; justify-content: center;
-    padding: 140px 52px 80px; position: relative; overflow: hidden;
+    padding: 132px 52px 80px; position: relative; overflow: hidden;
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) clamp(320px, 34vw, 460px);
+    gap: 52px;
+    align-items: center;
+    width: 100%;
+    max-width: 1360px;
+    margin-bottom: 56px;
+    position: relative;
+    z-index: 2;
+  }
+  .hero-copy {
+    min-width: 0;
+  }
+  .hero-visual {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+  }
+  .hero-portrait-frame {
+    position: relative;
+    width: 100%;
+    max-width: 460px;
+    aspect-ratio: 1 / 1;
+    border-radius: 20px;
+    overflow: hidden;
+    background: var(--bg-surface);
+    border: 1px solid rgba(245, 242, 235, 0.14);
+    box-shadow: 0 28px 70px rgba(0, 0, 0, 0.72), 0 0 0 1px rgba(245, 242, 235, 0.04) inset;
+  }
+  .hero-portrait-frame::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      180deg,
+      rgba(9, 10, 12, 0.06) 0%,
+      transparent 48%,
+      rgba(9, 10, 12, 0.5) 100%
+    );
+    pointer-events: none;
+  }
+  .hero-portrait-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+    filter: contrast(1.04);
+    transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .hero-portrait-frame:hover .hero-portrait-img {
+    transform: scale(1.025);
   }
   .hero-glow1 { 
     position: absolute; top: -180px; right: -120px; width: 680px; height: 680px; 
@@ -92,36 +146,36 @@
     text-transform: uppercase; 
     padding: 6px 16px; 
     border-radius: 100px; 
-    margin-bottom: 28px; 
+    margin-bottom: 26px; 
     width: fit-content; 
   }
   .hero h1 { 
     font-family: 'Space Grotesk', sans-serif; 
-    font-size: clamp(42px, 6.8vw, 88px); 
+    font-size: clamp(38px, 5.2vw, 76px); 
     font-weight: 800; 
     line-height: 1.02; 
     letter-spacing: -0.035em; 
     color: var(--text-primary); 
-    margin-bottom: 20px; 
+    margin-bottom: 18px; 
     max-width: 1080px; 
   }
   .hero-tagline {
     font-family: 'Space Grotesk', sans-serif;
-    font-size: clamp(20px, 2.5vw, 30px);
+    font-size: clamp(20px, 2.2vw, 28px);
     font-weight: 500;
     color: var(--text-primary);
-    margin-bottom: 20px;
+    margin-bottom: 18px;
     letter-spacing: -0.015em;
   }
   .hero-desc { 
-    font-size: 17px; 
+    font-size: 16.5px; 
     color: var(--text-secondary); 
-    max-width: 640px; 
-    line-height: 1.8; 
-    margin-bottom: 40px; 
+    max-width: 600px; 
+    line-height: 1.75; 
+    margin-bottom: 34px; 
   }
   
-  .hero-pills { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 48px; max-width: 860px; }
+  .hero-pills { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 40px; max-width: 720px; }
   .pill { 
     background: var(--bg-surface); 
     border: 1px solid var(--border); 
@@ -137,7 +191,7 @@
     color: var(--text-primary);
   }
 
-  .hero-ctas { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 68px; }
+  .hero-ctas { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 0; }
   .btn-primary { 
     background: var(--eggshell); 
     color: var(--charcoal); 
@@ -397,6 +451,9 @@
     nav { padding: 16px 24px; }
     .nav-links { display: none; }
     .hero, .section { padding-left: 24px; padding-right: 24px; }
+    .hero-grid { grid-template-columns: 1fr; gap: 40px; margin-bottom: 44px; }
+    .hero-visual { justify-content: flex-start; }
+    .hero-portrait-frame { max-width: 380px; }
     .hero-stats { grid-template-columns: repeat(3,1fr); }
     .brands-grid { grid-template-columns: 1fr 1fr; }
     .skills-grid { grid-template-columns: 1fr 1fr; }
@@ -427,48 +484,57 @@
 <div class="hero">
   <div class="hero-glow1"></div>
   <div class="hero-glow2"></div>
-  <div class="hero-eyebrow">Founder's Office · Delhi NCR & Agra</div>
-  <h1>Creative Director.<br>Growth Marketer.<br>SEO & Design.<br>AI Orchestrator.</h1>
-  <p class="hero-tagline">Your one stop for everything digital.</p>
-  <p class="hero-desc">I help founders to build their brands, end to end. Social media presence, websites, ad accounts. No exceptions, and no compromises.</p>
-  
-  <div class="hero-pills">
-    <span class="pill">Creative Direction & UI/UX</span>
-    <span class="pill">Paid Acquisition (Meta + Google)</span>
-    <span class="pill">Technical & Growth SEO</span>
-    <span class="pill">AI Systems & Orchestration</span>
-    <span class="pill">Shopify & Web Architecture</span>
-    <span class="pill">Viral & Organic Distribution</span>
-    <span class="pill">Brand Content Engines</span>
-  </div>
-  
-  <div class="hero-ctas">
-    <a href="#work" class="btn-primary">See My Impact</a>
-    <div class="contact-wrap">
-      <button class="btn-ghost" onclick="toggleSnippet()">Get In Touch →</button>
-      <div class="contact-snippet" id="contactSnippet">
-        <div class="contact-snippet-title">Founder Contact</div>
-        <div class="contact-row">
-          <div class="contact-icon">✉</div>
-          <a href="https://mail.google.com/mail/?view=cm&fs=1&to=zafeerkhanmalik@gmail.com" target="_blank">
-            <span class="contact-info-text">zafeerkhanmalik@gmail.com</span>
-            <span class="contact-info-sub">Direct Email (Opens Gmail)</span>
-          </a>
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <div class="hero-eyebrow">Founder's Office · Delhi NCR & Agra</div>
+      <h1>Creative Director.<br>Growth Marketer.<br>SEO & Design.<br>AI Orchestrator.</h1>
+      <p class="hero-tagline">Your one stop for everything digital.</p>
+      <p class="hero-desc">I help founders to build their brands, end to end. Social media presence, websites, ad accounts. No exceptions, and no compromises.</p>
+      
+      <div class="hero-pills">
+        <span class="pill">Creative Direction & UI/UX</span>
+        <span class="pill">Paid Acquisition (Meta + Google)</span>
+        <span class="pill">Technical & Growth SEO</span>
+        <span class="pill">AI Systems & Orchestration</span>
+        <span class="pill">Shopify & Web Architecture</span>
+        <span class="pill">Viral & Organic Distribution</span>
+        <span class="pill">Brand Content Engines</span>
+      </div>
+      
+      <div class="hero-ctas">
+        <a href="#work" class="btn-primary">See My Impact</a>
+        <div class="contact-wrap">
+          <button class="btn-ghost" onclick="toggleSnippet()">Get In Touch →</button>
+          <div class="contact-snippet" id="contactSnippet">
+            <div class="contact-snippet-title">Founder Contact</div>
+            <div class="contact-row">
+              <div class="contact-icon">✉</div>
+              <a href="https://mail.google.com/mail/?view=cm&fs=1&to=zafeerkhanmalik@gmail.com" target="_blank">
+                <span class="contact-info-text">zafeerkhanmalik@gmail.com</span>
+                <span class="contact-info-sub">Direct Email (Opens Gmail)</span>
+              </a>
+            </div>
+            <div class="contact-row">
+              <div class="contact-icon">📞</div>
+              <a href="tel:+919927031385">
+                <span class="contact-info-text">+91 99270 31385</span>
+                <span class="contact-info-sub">Direct Line & WhatsApp</span>
+              </a>
+            </div>
+            <div class="contact-row">
+              <div class="contact-icon">💼</div>
+              <a href="https://www.linkedin.com/in/zafeer-khan-malik/" target="_blank">
+                <span class="contact-info-text">linkedin.com/in/zafeer-khan-malik</span>
+                <span class="contact-info-sub">Verified LinkedIn Profile</span>
+              </a>
+            </div>
+          </div>
         </div>
-        <div class="contact-row">
-          <div class="contact-icon">📞</div>
-          <a href="tel:+919927031385">
-            <span class="contact-info-text">+91 99270 31385</span>
-            <span class="contact-info-sub">Direct Line & WhatsApp</span>
-          </a>
-        </div>
-        <div class="contact-row">
-          <div class="contact-icon">💼</div>
-          <a href="https://www.linkedin.com/in/zafeer-khan-malik/" target="_blank">
-            <span class="contact-info-text">linkedin.com/in/zafeer-khan-malik</span>
-            <span class="contact-info-sub">Verified LinkedIn Profile</span>
-          </a>
-        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-portrait-frame">
+        <img src="assets/zafeer-portrait.png" alt="Zafeer Khan Malik — Creative Director, Growth Marketer & AI Orchestrator" class="hero-portrait-img">
       </div>
     </div>
   </div>
