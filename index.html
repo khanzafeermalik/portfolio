@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Zafeer Khan Malik — Creative Director, Growth Marketer & AI Orchestrator</title>
+<title>Zafeer Khan Malik — GTM & Growth Marketing Lead | AI Ops & D2C E-Commerce</title>
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700;800&display=swap');
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -120,42 +120,43 @@
     background: rgba(245, 242, 235, 0.04); 
     border: 1px solid rgba(245, 242, 235, 0.16); 
     color: var(--text-primary); 
-    font-size: 11px; 
+    font-size: 10.5px; 
     font-weight: 600; 
-    letter-spacing: 0.12em; 
+    letter-spacing: 0.10em; 
     text-transform: uppercase; 
-    padding: 6px 16px; 
+    padding: 6px 14px; 
     border-radius: 100px; 
-    margin-bottom: 26px; 
+    margin-bottom: 20px; 
     width: fit-content; 
+    max-width: 100%;
   }
   .hero h1 { 
     font-family: 'Space Grotesk', sans-serif; 
-    font-size: clamp(36px, 4.5vw, 72px); 
+    font-size: clamp(34px, 3.7vw, 58px); 
     font-weight: 800; 
-    line-height: 1.02; 
+    line-height: 1.04; 
     letter-spacing: -0.035em; 
     color: var(--text-primary); 
-    margin-bottom: 18px; 
+    margin-bottom: 16px; 
     max-width: 1080px; 
   }
   .hero-tagline {
     font-family: 'Space Grotesk', sans-serif;
-    font-size: clamp(20px, 2.2vw, 28px);
+    font-size: clamp(18px, 1.9vw, 24px);
     font-weight: 500;
     color: var(--text-primary);
-    margin-bottom: 18px;
+    margin-bottom: 14px;
     letter-spacing: -0.015em;
   }
   .hero-desc { 
-    font-size: 16.5px; 
+    font-size: 15.5px; 
     color: var(--text-secondary); 
     max-width: 600px; 
-    line-height: 1.75; 
-    margin-bottom: 34px; 
+    line-height: 1.7; 
+    margin-bottom: 24px; 
   }
   
-  .hero-pills { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 40px; max-width: 720px; }
+  .hero-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; max-width: 720px; }
   .pill { 
     background: var(--bg-surface); 
     border: 1px solid var(--border); 
@@ -405,6 +406,40 @@
     padding: 2px 7px; border-radius: 100px; 
   }
 
+  .cs-modal-overlay {
+    display: none; position: fixed; inset: 0; z-index: 500;
+    background: rgba(5, 6, 8, 0.82); backdrop-filter: blur(10px);
+    align-items: center; justify-content: center; padding: 24px;
+  }
+  .cs-modal-overlay.open { display: flex; animation: fadeUp 0.2s ease; }
+  .cs-modal {
+    background: var(--bg-surface); border: 1px solid var(--border-hover);
+    border-radius: 16px; max-width: 780px; width: 100%; max-height: 88vh;
+    overflow-y: auto; padding: 36px 40px; position: relative;
+    box-shadow: 0 32px 96px rgba(0,0,0,0.85);
+  }
+  .cs-modal-close {
+    position: absolute; top: 20px; right: 20px; width: 34px; height: 34px;
+    border-radius: 8px; border: 1px solid var(--border); background: var(--bg-elevated);
+    color: var(--text-primary); font-size: 18px; cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .cs-modal-close:hover { border-color: var(--text-primary); }
+  .cs-modal-tabs { display: flex; gap: 10px; margin-bottom: 24px; flex-wrap: wrap; }
+  .cs-tab {
+    background: var(--bg-elevated); border: 1px solid var(--border);
+    color: var(--text-secondary); padding: 8px 16px; border-radius: 8px;
+    font-size: 12px; font-weight: 600; cursor: pointer; transition: all 0.2s;
+  }
+  .cs-tab.active { background: var(--eggshell); color: var(--charcoal); border-color: var(--eggshell); }
+  .cs-panel { display: none; }
+  .cs-panel.active { display: block; }
+  .cs-modal h3 { font-family: 'Space Grotesk', sans-serif; font-size: 26px; margin-bottom: 10px; }
+  .cs-modal p { color: var(--text-secondary); font-size: 14px; line-height: 1.7; margin-bottom: 16px; }
+  .cs-modal ul { padding-left: 18px; margin-bottom: 20px; color: var(--text-secondary); font-size: 14px; line-height: 1.75; }
+  .cs-modal li { margin-bottom: 8px; }
+  .cs-modal li strong { color: var(--text-primary); }
+
   /* CTA */
   .cta-block { 
     background: var(--bg-surface); border-radius: 16px; padding: 72px 48px; 
@@ -455,7 +490,8 @@
   <div class="nav-links">
     <a href="#work">My Impact</a>
     <a href="#skills">Capabilities</a>
-    <a href="#case-study">Case Study</a>
+    <a href="#case-study">Case Studies</a>
+    <a href="assets/docs/Zafeer_Khan_Malik_GTM_Growth_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume PDF ↓</a>
     <a href="#contact" class="nav-cta">Get In Touch</a>
   </div>
 </nav>
@@ -466,23 +502,24 @@
   <div class="hero-glow2"></div>
   <div class="hero-grid">
     <div class="hero-copy">
-      <div class="hero-eyebrow">Founder's Office · Delhi NCR & Agra</div>
-      <h1>Creative Director.<br>Growth Marketer.<br>SEO & Design.<br>AI Orchestrator.</h1>
-      <p class="hero-tagline">Your one stop for everything digital.</p>
-      <p class="hero-desc">I help founders to build their brands, end to end. Social media presence, websites, ad accounts. No exceptions, and no compromises.</p>
+      <div class="hero-eyebrow">GTM &amp; Growth Lead · B.Tech CS (AI) · 8.8 CGPA · India &amp; Global Remote</div>
+      <h1>GTM &amp; Growth.<br>AI Workflows.<br>D2C Unit Economics.</h1>
+      <p class="hero-tagline">Full-funnel acquisition, AI marketing ops, and revenue-first execution.</p>
+      <p class="hero-desc">7+ years partnering with founders and growth teams across India, US, UK, and AU markets to engineer predictable growth engines — combining paid &amp; organic GTM, Shopify/Amazon unit economics, and SOP-level AI automation.</p>
       
       <div class="hero-pills">
-        <span class="pill">Creative Direction & UI/UX</span>
-        <span class="pill">Paid Acquisition (Meta + Google)</span>
-        <span class="pill">Technical & Growth SEO</span>
-        <span class="pill">AI Systems & Orchestration</span>
-        <span class="pill">Shopify & Web Architecture</span>
-        <span class="pill">Viral & Organic Distribution</span>
-        <span class="pill">Brand Content Engines</span>
+        <span class="pill">Full-Funnel GTM &amp; Demand Gen</span>
+        <span class="pill">AI Workflows (Make · Claude)</span>
+        <span class="pill">Paid Ads (Meta · Google · Amazon PPC)</span>
+        <span class="pill">Organic &amp; Viral Distribution</span>
+        <span class="pill">Shopify (Liquid) &amp; CRO</span>
+        <span class="pill">International SEO (US/UK/AU)</span>
+        <span class="pill">GA4 · GTM · Klaviyo Attribution</span>
       </div>
       
       <div class="hero-ctas">
         <a href="#work" class="btn-primary">See My Impact</a>
+        <a href="assets/docs/Zafeer_Khan_Malik_GTM_Growth_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn-ghost">Download 1-Page Resume ↓</a>
         <div class="contact-wrap">
           <button class="btn-ghost" onclick="toggleSnippet()">Get In Touch →</button>
           <div class="contact-snippet" id="contactSnippet">
@@ -514,7 +551,7 @@
     </div>
     <div class="hero-visual">
       <div class="hero-portrait-frame">
-        <img src="assets/zafeer-portrait.png" alt="Zafeer Khan Malik — Creative Director, Growth Marketer & AI Orchestrator" class="hero-portrait-img">
+        <img src="assets/zafeer-portrait.png" alt="Zafeer Khan Malik — GTM & Growth Marketing Lead" class="hero-portrait-img">
       </div>
     </div>
   </div>
@@ -522,34 +559,34 @@
   <!-- Headline proof -->
   <div class="hero-stats">
     <div class="hstat">
+      <div class="hstat-num">2,653</div>
+      <div class="hstat-label">Event Registrations</div>
+      <div class="hstat-tag">~4x · ~₹100 CPL</div>
+      <div class="hstat-source">RunPlayGo · vs 600–800 avg</div>
+    </div>
+    <div class="hstat">
       <div class="hstat-num" data-target="9.2" data-suffix="M+">9.2M+</div>
-      <div class="hstat-label">Reach Generated</div>
-      <div class="hstat-tag">+320% Lift</div>
+      <div class="hstat-label">Organic Reach</div>
+      <div class="hstat-tag">+320% · 71.8K Clicks</div>
       <div class="hstat-source">RunPlayGo · 6 mos</div>
     </div>
     <div class="hstat">
-      <div class="hstat-num" data-target="1.17" data-suffix="M+">1.17M+</div>
-      <div class="hstat-label">Video Views</div>
-      <div class="hstat-tag">+210% Lift</div>
-      <div class="hstat-source">RunPlayGo · 6 mos</div>
+      <div class="hstat-num">-70%</div>
+      <div class="hstat-label">Amazon ACOS</div>
+      <div class="hstat-tag">16.89x ROAS · +45% Rev</div>
+      <div class="hstat-source">Makson · 14-Day Rebuild</div>
     </div>
     <div class="hstat">
-      <div class="hstat-num" data-target="14.6" data-suffix="K+">14.6K+</div>
-      <div class="hstat-label">New Followers</div>
-      <div class="hstat-tag">+140% Lift</div>
-      <div class="hstat-source">RunPlayGo · 6 mos</div>
+      <div class="hstat-num">8–10/mo</div>
+      <div class="hstat-label">US·UK·AU Clients</div>
+      <div class="hstat-tag">3x Employee of Month</div>
+      <div class="hstat-source">Personiv · 0→5-7K / 90d</div>
     </div>
     <div class="hstat">
       <div class="hstat-num" data-target="250" data-suffix="%">250%</div>
       <div class="hstat-label">Organic Traffic</div>
-      <div class="hstat-tag">↑ Search Surge</div>
-      <div class="hstat-source">Digibloq · SEO</div>
-    </div>
-    <div class="hstat">
-      <div class="hstat-num" data-target="200" data-suffix="+">200+</div>
-      <div class="hstat-label">Articles Published</div>
-      <div class="hstat-tag">SEO Content</div>
-      <div class="hstat-source">Teamology Media</div>
+      <div class="hstat-tag">↑ Technical SEO</div>
+      <div class="hstat-source">Digibloq · YoY Lift</div>
     </div>
   </div>
 </div>
@@ -557,27 +594,27 @@
 <!-- TICKER -->
 <div class="proof-bar">
   <div class="proof-track">
-    <div class="proof-item"><span>RunPlayGo</span> · Head of Marketing & Growth</div>
-    <div class="proof-item"><span>Makson Lifestyle</span> · Founder's Office & Shopify</div>
-    <div class="proof-item"><span>Seeds of Champa</span> · Project & Marketing Head</div>
-    <div class="proof-item"><span>Personiv</span> · Senior SEO & Content Analyst</div>
-    <div class="proof-item"><span>BlueFlowerCo</span> · Social Media, SEO & Web Dev</div>
-    <div class="proof-item"><span>BeingTopper</span> · Marketing & Creative Operations</div>
-    <div class="proof-item"><span>Henry Harvin</span> · Copywriter & Content Specialist</div>
-    <div class="proof-item"><span>Teamology Media</span> · Editorial Lead & SEO</div>
-    <div class="proof-item"><span>Digibloq</span> · Digital Marketing & SEO</div>
-    <div class="proof-item"><span>Vedic Math School</span> · Content & Video Strategist</div>
+    <div class="proof-item"><span>RunPlayGo</span> · Head of Marketing &amp; Growth</div>
+    <div class="proof-item"><span>Makson Lifestyle</span> · E-Commerce &amp; GTM Growth Lead</div>
+    <div class="proof-item"><span>Personiv</span> · Senior Analyst (Localsearch AU · UK · US)</div>
+    <div class="proof-item"><span>Seeds of Champa</span> · Founder's-Office Shopify Launch</div>
+    <div class="proof-item"><span>BlueFlowerCo</span> · Growth, SEO &amp; Web Ops</div>
+    <div class="proof-item"><span>Henry Harvin</span> · Launch Content &amp; Funnels</div>
+    <div class="proof-item"><span>Digibloq</span> · Technical SEO (+250% Traffic)</div>
+    <div class="proof-item"><span>Teamology Media</span> · 200+ SEO Articles</div>
+    <div class="proof-item"><span>Vedic Math School</span> · Content &amp; Video Strategy</div>
+    <div class="proof-item"><span>BeingTopper</span> · Marketing &amp; Creative Ops</div>
     <!-- loop -->
-    <div class="proof-item"><span>RunPlayGo</span> · Head of Marketing & Growth</div>
-    <div class="proof-item"><span>Makson Lifestyle</span> · Founder's Office & Shopify</div>
-    <div class="proof-item"><span>Seeds of Champa</span> · Project & Marketing Head</div>
-    <div class="proof-item"><span>Personiv</span> · Senior SEO & Content Analyst</div>
-    <div class="proof-item"><span>BlueFlowerCo</span> · Social Media, SEO & Web Dev</div>
-    <div class="proof-item"><span>BeingTopper</span> · Marketing & Creative Operations</div>
-    <div class="proof-item"><span>Henry Harvin</span> · Copywriter & Content Specialist</div>
-    <div class="proof-item"><span>Teamology Media</span> · Editorial Lead & SEO</div>
-    <div class="proof-item"><span>Digibloq</span> · Digital Marketing & SEO</div>
-    <div class="proof-item"><span>Vedic Math School</span> · Content & Video Strategist</div>
+    <div class="proof-item"><span>RunPlayGo</span> · Head of Marketing &amp; Growth</div>
+    <div class="proof-item"><span>Makson Lifestyle</span> · E-Commerce &amp; GTM Growth Lead</div>
+    <div class="proof-item"><span>Personiv</span> · Senior Analyst (Localsearch AU · UK · US)</div>
+    <div class="proof-item"><span>Seeds of Champa</span> · Founder's-Office Shopify Launch</div>
+    <div class="proof-item"><span>BlueFlowerCo</span> · Growth, SEO &amp; Web Ops</div>
+    <div class="proof-item"><span>Henry Harvin</span> · Launch Content &amp; Funnels</div>
+    <div class="proof-item"><span>Digibloq</span> · Technical SEO (+250% Traffic)</div>
+    <div class="proof-item"><span>Teamology Media</span> · 200+ SEO Articles</div>
+    <div class="proof-item"><span>Vedic Math School</span> · Content &amp; Video Strategy</div>
+    <div class="proof-item"><span>BeingTopper</span> · Marketing &amp; Creative Ops</div>
   </div>
 </div>
 
@@ -608,25 +645,28 @@
         </div>
         <div class="brand-stat-row">
           <div class="brand-stat">
+            <div class="brand-stat-val">2,653</div>
+            <div class="brand-stat-lbl">Regs (~4x)</div>
+          </div>
+          <div class="brand-stat">
             <div class="brand-stat-val">9.2M+</div>
-            <div class="brand-stat-lbl">Reach</div>
+            <div class="brand-stat-lbl">Reach (+320%)</div>
           </div>
           <div class="brand-stat">
-            <div class="brand-stat-val">14.6K+</div>
-            <div class="brand-stat-lbl">Followers</div>
-          </div>
-          <div class="brand-stat">
-            <div class="brand-stat-val">+320%</div>
-            <div class="brand-stat-lbl">Growth Lift</div>
+            <div class="brand-stat-val">7-Pod</div>
+            <div class="brand-stat-lbl">Team Led</div>
           </div>
         </div>
         <div class="brand-roles">
           <span class="role-tag">Head of Growth</span>
-          <span class="role-tag">Organic Distribution</span>
-          <span class="role-tag">Meta + Google Ads</span>
+          <span class="role-tag">Event GTM (~₹100 CPL)</span>
+          <span class="role-tag">Meta + YouTube Ads</span>
           <span class="role-tag">AI SOP Adoption</span>
         </div>
         <div class="brand-links">
+          <a href="#case-study" onclick="openCaseModal('runplaygo'); return false;" class="brand-link" style="color: var(--text-primary);">
+            Case Study →
+          </a>
           <a href="https://runplaygo.com/" target="_blank" class="brand-link">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
             Website
@@ -652,24 +692,28 @@
         </div>
         <div class="brand-stat-row">
           <div class="brand-stat">
-            <div class="brand-stat-val">Shopify</div>
-            <div class="brand-stat-lbl">Storefront Architecture</div>
+            <div class="brand-stat-val">-70%</div>
+            <div class="brand-stat-lbl">ACOS (19.9→5.9%)</div>
           </div>
           <div class="brand-stat">
-            <div class="brand-stat-val">Full-Stack</div>
-            <div class="brand-stat-lbl">Klaviyo, GA4, Odoo</div>
+            <div class="brand-stat-val">16.89x</div>
+            <div class="brand-stat-lbl">Blended ROAS</div>
+          </div>
+          <div class="brand-stat">
+            <div class="brand-stat-val">3.1x</div>
+            <div class="brand-stat-lbl">Same-Spend Rev</div>
           </div>
         </div>
         <div class="brand-roles">
-          <span class="role-tag">Project & Marketing Head</span>
-          <span class="role-tag">Shopify Storefront</span>
-          <span class="role-tag">Brand & Creative QA</span>
-          <span class="role-tag">Launch Operations</span>
+          <span class="role-tag">Amazon PPC Rebuild</span>
+          <span class="role-tag">SKU P&amp;L Audit</span>
+          <span class="role-tag">Shopify Liquid</span>
+          <span class="role-tag">Klaviyo · GA4 · Make</span>
         </div>
         <div class="brand-links">
-          <span class="brand-link" style="color: var(--text-muted);">
-            Founder's Office Portfolio Project
-          </span>
+          <a href="#case-study" onclick="openCaseModal('makson'); return false;" class="brand-link" style="color: var(--text-primary);">
+            View Verified PPC Turnaround →
+          </a>
         </div>
       </div>
 
@@ -686,10 +730,10 @@
           <div class="brand-industry">CPG E-Commerce & Natural Goods</div>
         </div>
         <div class="brand-roles">
-          <span class="role-tag">Project & Marketing Head</span>
-          <span class="role-tag">Shopify Architecture</span>
-          <span class="role-tag">Social Media Execution</span>
-          <span class="role-tag">Brand Communication</span>
+          <span class="role-tag">Founder's-Office Sprint</span>
+          <span class="role-tag">Shopify Liquid</span>
+          <span class="role-tag">GA4 · GTM · Klaviyo</span>
+          <span class="role-tag">Launch Comms</span>
         </div>
         <div class="brand-links">
           <span class="brand-link" style="color: var(--text-muted);">
@@ -707,13 +751,27 @@
         </div>
         <div>
           <div class="brand-name">Personiv</div>
-          <div class="brand-industry">Business Process Outsourcing</div>
+          <div class="brand-industry">International Digital Agency · Localsearch AU, UK &amp; US</div>
+        </div>
+        <div class="brand-stat-row">
+          <div class="brand-stat">
+            <div class="brand-stat-val">8–10/mo</div>
+            <div class="brand-stat-lbl">AU · UK · US Clients</div>
+          </div>
+          <div class="brand-stat">
+            <div class="brand-stat-val">3x</div>
+            <div class="brand-stat-lbl">Employee of Month</div>
+          </div>
+          <div class="brand-stat">
+            <div class="brand-stat-val">5–7K</div>
+            <div class="brand-stat-lbl">0→Followers / 90d</div>
+          </div>
         </div>
         <div class="brand-roles">
           <span class="role-tag">Senior Analyst</span>
-          <span class="role-tag">International SEO</span>
-          <span class="role-tag">AU/US/UK Markets</span>
-          <span class="role-tag">Email Acquisition</span>
+          <span class="role-tag">0-to-1 GTM Launches</span>
+          <span class="role-tag">AU/US/UK SEO</span>
+          <span class="role-tag">AI Content QA</span>
         </div>
         <div class="brand-links">
           <a href="https://www.personiv.com/" target="_blank" class="brand-link">
@@ -857,11 +915,11 @@
         <div class="brand-stat-row">
           <div class="brand-stat">
             <div class="brand-stat-val">+250%</div>
-            <div class="brand-stat-lbl">Organic Traffic</div>
+            <div class="brand-stat-lbl">Organic Traffic YoY</div>
           </div>
           <div class="brand-stat">
-            <div class="brand-stat-val">30+</div>
-            <div class="brand-stat-lbl">Ranked Keywords</div>
+            <div class="brand-stat-val">Technical</div>
+            <div class="brand-stat-lbl">SEO Architecture</div>
           </div>
         </div>
         <div class="brand-roles">
@@ -921,50 +979,50 @@
 <div class="section" id="skills">
   <div class="section-inner">
     <div class="reveal">
-      <div class="section-tag">Core Disciplines</div>
-      <h2>One Partner.<br>Full-Stack Brand Execution.</h2>
-      <p class="section-lead">Eliminating the friction between creative vision and commercial performance. Creative director, growth marketer, SEO architect, and AI orchestrator — all aligned under one system.</p>
+      <div class="section-tag">Core Disciplines · 70% GTM &amp; AI Ops · 30% D2C E-Commerce</div>
+      <h2>One Operator.<br>Full-Funnel Revenue Execution.</h2>
+      <p class="section-lead">Eliminating the handoff lag between growth strategy, technical execution, and commercial unit economics — combining a B.Tech CS (AI) background with hands-on GTM, paid/organic distribution, and D2C storefronts.</p>
     </div>
     <div class="skills-grid reveal">
       <div class="skill-card">
         <div class="skill-num">01 / PILLAR</div>
-        <div class="skill-title">Creative Direction & UI/UX</div>
-        <div class="skill-desc">Scripting, shoot direction, visual identity, and video editing supervision — crafting assets that stop the scroll and establish brand prestige.</div>
+        <div class="skill-title">Full-Funnel GTM &amp; Demand Gen</div>
+        <div class="skill-desc">Launch architecture, event &amp; product GTM, outbound lead acquisition, and multi-channel conversion funnels proven at ~4x registration scale.</div>
       </div>
       <div class="skill-card">
         <div class="skill-num">02 / PILLAR</div>
-        <div class="skill-title">Paid Acquisition (Meta + Google)</div>
-        <div class="skill-desc">Full-funnel paid campaign architecture, audience segmentation, creative testing protocols, and performance ROAS optimization.</div>
+        <div class="skill-title">Paid Acquisition &amp; Unit Economics</div>
+        <div class="skill-desc">Meta, Google, YouTube, and Amazon Sponsored Products built around contribution margin, SKU P&amp;L audits, and ROAS scale (16.89x blended / -70% ACOS).</div>
       </div>
       <div class="skill-card">
         <div class="skill-num">03 / PILLAR</div>
-        <div class="skill-title">Technical & Growth SEO</div>
-        <div class="skill-desc">Keyword mapping, search-intent architecture, front-end optimization, and technical rank tracking for sustained organic demand.</div>
+        <div class="skill-title">AI Workflow Ops &amp; Automation</div>
+        <div class="skill-desc">SOP-level Claude, Make, and Notion pipelines for research, scripting, creative QA, and reporting — accelerating team output without adding headcount.</div>
       </div>
       <div class="skill-card">
         <div class="skill-num">04 / PILLAR</div>
-        <div class="skill-title">AI Systems & Orchestration</div>
-        <div class="skill-desc">SOP-level AI workflows via Claude, Make, and automated pipelines that 5x creative velocity without diluting quality.</div>
+        <div class="skill-title">Organic &amp; Short-Form Distribution</div>
+        <div class="skill-desc">High-frequency content engines, hook testing, creator/pod management, and repeatable distribution loops (9.2M+ reach &amp; 71.8K clicks on &lt;₹3K/mo social spend).</div>
       </div>
       <div class="skill-card">
         <div class="skill-num">05 / PILLAR</div>
-        <div class="skill-title">Shopify & Web Architecture</div>
-        <div class="skill-desc">Custom Shopify Liquid storefront builds, conversion architecture, responsive UI, and speed optimization designed to turn visits into revenue.</div>
+        <div class="skill-title">Shopify &amp; E-Commerce Architecture</div>
+        <div class="skill-desc">Custom Shopify Liquid storefronts, CLI/Git deployments, Klaviyo lifecycle flows, and Odoo catalog operations built to convert paid and organic traffic.</div>
       </div>
       <div class="skill-card">
         <div class="skill-num">06 / PILLAR</div>
-        <div class="skill-title">Viral & Organic Distribution</div>
-        <div class="skill-desc">High-frequency short-form video systems, content engine distribution, and repeatable viral loops (proven by 9.2M organic reach).</div>
+        <div class="skill-title">International &amp; Technical SEO</div>
+        <div class="skill-desc">Multi-region local &amp; technical SEO (US, UK &amp; AU — 8–10 monthly clients), GBP optimization, front-end speed, and +250% organic search surges.</div>
       </div>
       <div class="skill-card">
         <div class="skill-num">07 / PILLAR</div>
-        <div class="skill-title">Brand Content & Copywriting</div>
-        <div class="skill-desc">High-conversion product copy, landing page messaging, email nurture sequences (Klaviyo), and PR editorial storytelling.</div>
+        <div class="skill-title">Analytics, Attribution &amp; CRO</div>
+        <div class="skill-desc">GA4, Google Tag Manager, Meta Pixel, Looker Studio dashboards, and Microsoft Clarity/Hotjar diagnostics that turn raw traffic into measurable revenue.</div>
       </div>
       <div class="skill-card">
         <div class="skill-num">08 / PILLAR</div>
-        <div class="skill-title">Analytics & CRO Infrastructure</div>
-        <div class="skill-desc">GA4, Google Tag Manager, Looker Studio dashboards, Meta Pixel tracking, and behavioral heatmaps converting traffic into buyers.</div>
+        <div class="skill-title">Creative Direction &amp; Launch Copy</div>
+        <div class="skill-desc">Conversion landing pages, product/editorial copy, email nurture sequences, and end-to-end shoot/video supervision aligned with commercial KPIs.</div>
       </div>
     </div>
   </div>
@@ -976,39 +1034,73 @@
 <div class="section" id="case-study">
   <div class="section-inner">
     <div class="reveal">
-      <div class="section-tag">Featured Case Study · RunPlayGo (Oct 2025 – Mar 2026)</div>
+      <div class="section-tag">Verified Case Studies · GTM Scale &amp; D2C P&amp;L Turnaround</div>
       <h2>The numbers that<br>speak loudest.</h2>
     </div>
     <div class="case-study-strip reveal">
       <div>
-        <div class="cs-tag">RunPlayGo · 6-Month Scale</div>
-        <div class="cs-title">9.2M Reach in 6 Months.</div>
-        <p class="cs-desc">RunPlayGo had early traction but lacked a scalable distribution system. I designed and led a multi-pillar content engine, integrated paid ads, and directed full-team AI adoption — compounding growth week over week.</p>
-        <div class="cs-quote">"This was not driven by viral luck. It was driven by an engineered system."</div>
-        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=zafeerkhanmalik@gmail.com&su=Case Study Request" target="_blank" class="btn-primary">Request Full Case Study →</a>
+        <div class="cs-tag">RunPlayGo · Event GTM &amp; 6-Month Organic Scale</div>
+        <div class="cs-title">2,653 Registrations (~4x Lift) &amp; 9.2M+ Reach.</div>
+        <p class="cs-desc">Scaled an annual event averaging 600–800 registrations to 2,653 registrations (₹1,500 standard ticket, ~₹100 avg CPL) while growing Instagram to 9.2M+ reach on &lt;₹3,000/month ongoing social spend — leading a 7-person pod and SOP-level AI workflows.</p>
+        <div class="cs-quote">"This wasn't viral luck — it was an engineered GTM system with unit-economics discipline."</div>
+        <div style="display:flex; gap:12px; flex-wrap:wrap;">
+          <button type="button" onclick="openCaseModal('runplaygo')" class="btn-primary" style="border:none; cursor:pointer;">Read RunPlayGo Breakdown →</button>
+          <button type="button" onclick="openCaseModal('makson')" class="btn-ghost">Read Makson PPC Turnaround →</button>
+        </div>
       </div>
       <div class="cs-metrics">
         <div class="cs-metric">
+          <div class="cs-metric-num">2,653</div>
+          <div class="cs-metric-label">Event Registrations</div>
+          <span class="cs-metric-growth">~4x · ~₹100 CPL</span>
+        </div>
+        <div class="cs-metric">
           <div class="cs-metric-num">9.2M+</div>
-          <div class="cs-metric-label">Total Reach</div>
-          <span class="cs-metric-growth">+320%</span>
+          <div class="cs-metric-label">Organic Reach (6 mos)</div>
+          <span class="cs-metric-growth">+320% · 71.8K Clicks</span>
         </div>
         <div class="cs-metric">
-          <div class="cs-metric-num">1.17M+</div>
-          <div class="cs-metric-label">Views</div>
-          <span class="cs-metric-growth">+210%</span>
+          <div class="cs-metric-num">-70%</div>
+          <div class="cs-metric-label">Makson Amazon ACOS</div>
+          <span class="cs-metric-growth">19.97% → 5.92% (14d)</span>
         </div>
         <div class="cs-metric">
-          <div class="cs-metric-num">71.8K+</div>
-          <div class="cs-metric-label">Link Clicks</div>
-          <span class="cs-metric-growth">+185%</span>
-        </div>
-        <div class="cs-metric">
-          <div class="cs-metric-num">14.6K+</div>
-          <div class="cs-metric-label">New Followers</div>
-          <span class="cs-metric-growth">+140%</span>
+          <div class="cs-metric-num">16.89x</div>
+          <div class="cs-metric-label">Makson Blended ROAS</div>
+          <span class="cs-metric-growth">3.4x Lift · 24.4x Peak</span>
         </div>
       </div>
+    </div>
+  </div>
+</div>
+
+<!-- CASE STUDY MODAL -->
+<div class="cs-modal-overlay" id="csModalOverlay" onclick="if(event.target===this) closeCaseModal()">
+  <div class="cs-modal">
+    <button class="cs-modal-close" onclick="closeCaseModal()" aria-label="Close">×</button>
+    <div class="cs-modal-tabs">
+      <button class="cs-tab active" id="tab-runplaygo" onclick="switchCaseTab('runplaygo')">RunPlayGo — 2,653 Event Regs</button>
+      <button class="cs-tab" id="tab-makson" onclick="switchCaseTab('makson')">Makson — Amazon PPC Turnaround</button>
+    </div>
+    <div class="cs-panel active" id="panel-runplaygo">
+      <h3>RunPlayGo: ~4x Event Scale &amp; 9.2M Reach</h3>
+      <p><strong>Mandate:</strong> Scale registrations for a flagship annual sports event (historical avg: 600–800) and build a repeatable digital growth engine on lean paid spend.</p>
+      <ul>
+        <li><strong>Event GTM Scale:</strong> Grew flagship annual registrations <strong>~4x</strong> from 600–800 historical avg to <strong>2,653 registrations</strong> (₹1,500 standard ticket) while holding paid acquisition to <strong>~₹100 avg CPL</strong>.</li>
+        <li><strong>Organic Distribution System:</strong> Scaled Instagram to <strong>9.2M+ reach (+320%)</strong>, <strong>1.17M+ views (+210%)</strong>, <strong>71.8K+ link clicks (+185%)</strong>, and <strong>14.6K+ new followers</strong> in 6 months on <strong>&lt;₹3,000/month</strong> ongoing social ad spend.</li>
+        <li><strong>Leadership &amp; AI Ops:</strong> Managed a <strong>7-person cross-functional pod</strong> (2 video editors, 1 content writer, 1 project manager, 2 on-ground ops, spokesperson) and embedded SOP-level AI workflows across scripting, QA, and reporting.</li>
+      </ul>
+      <a href="assets/docs/CaseStudy_02_RunPlayGo_Event_GTM_Scale.pdf" target="_blank" rel="noopener noreferrer" class="btn-primary">Download 5-Slide Visual Case Study (PDF) ↓</a>
+    </div>
+    <div class="cs-panel" id="panel-makson">
+      <h3>Makson Lifestyle: In-House Amazon PPC &amp; P&amp;L Turnaround</h3>
+      <p><strong>Mandate:</strong> Replace an underperforming external agency (19.97% ACOS, 5.01x ROAS, heavy sandal bleed) and prove profitable unit economics in 14 days.</p>
+      <ul>
+        <li><strong>Executive Turnaround:</strong> Audited <strong>1.1M+ impressions</strong> and rebuilt Sponsored Products in-house — growing daily ad revenue <strong>+45%</strong> on <strong>57% less daily spend</strong>, slashing ACOS by <strong>70% (19.97% → 5.92%)</strong>, lifting ROAS <strong>3.4x (to 16.89x; 24.4x peak on Manual Leather)</strong>, and cutting CPA <strong>60%</strong>.</li>
+        <li><strong>SKU Contribution-Margin Discipline:</strong> Audited referral fees, shipping, and COGS to pause 50.9% ACOS sandal bleed and shift budget into high-margin boots — generating <strong>3x orders</strong>, <strong>3.1x revenue (+209%)</strong>, and <strong>+35% AOV</strong> on identical spend.</li>
+        <li><strong>Technical PPC Architecture:</strong> Segmented Exact/Phrase/Auto campaigns with <strong>240+ negative exclusions</strong> and placement bid modifiers — lifting <strong>CTR +59% (0.39% → 0.62%)</strong>, <strong>CVR 2.3x (0.59% → 1.34%)</strong>, and winning competitor conquest sales at <strong>&lt;0.1% ACOS</strong>.</li>
+      </ul>
+      <a href="assets/docs/CaseStudy_01_Makson_Amazon_PPC_Turnaround.pdf" target="_blank" rel="noopener noreferrer" class="btn-primary">Download 5-Slide Visual Case Study (PDF) ↓</a>
     </div>
   </div>
 </div>
@@ -1019,11 +1111,12 @@
 <div class="section" id="contact">
   <div class="section-inner reveal">
     <div class="cta-block">
-      <div class="section-tag" style="text-align:center; margin-bottom:12px;">Founder's Office Collaboration</div>
-      <h2>Ready to build<br>your brand?</h2>
-      <p>I partner with select founders to lead creative direction, full-stack marketing, Shopify deployments, and growth distribution. Let's discuss your brand.</p>
+      <div class="section-tag" style="text-align:center; margin-bottom:12px;">GTM &amp; Growth Leadership · India &amp; Global Remote</div>
+      <h2>Ready to scale<br>predictable revenue?</h2>
+      <p>Open to high-ownership GTM Lead, Growth Marketing Manager, and Founder's Office roles across India and international remote teams. Let's talk numbers.</p>
       <div class="cta-btns">
         <a href="https://mail.google.com/mail/?view=cm&fs=1&to=zafeerkhanmalik@gmail.com" target="_blank" class="btn-primary">✉ zafeerkhanmalik@gmail.com</a>
+        <a href="assets/docs/Zafeer_Khan_Malik_GTM_Growth_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn-ghost">Download 1-Page Resume ↓</a>
         <a href="https://www.linkedin.com/in/zafeer-khan-malik/" target="_blank" rel="noopener noreferrer" class="btn-ghost">LinkedIn Profile →</a>
         <a href="tel:+919927031385" class="btn-ghost">📞 +91 99270 31385</a>
       </div>
@@ -1033,11 +1126,29 @@
 
 <!-- FOOTER -->
 <footer>
-  <p>© 2026 Zafeer Khan Malik · Founder's Office · Delhi NCR & Agra</p>
+  <p>© 2026 Zafeer Khan Malik · GTM &amp; Growth Lead · Delhi NCR (India &amp; Global Remote)</p>
   <a href="https://www.linkedin.com/in/zafeer-khan-malik/" target="_blank">linkedin.com/in/zafeer-khan-malik</a>
 </footer>
 
 <script>
+  // Case study modal
+  function openCaseModal(tab) {
+    document.getElementById('csModalOverlay').classList.add('open');
+    switchCaseTab(tab || 'runplaygo');
+  }
+  function closeCaseModal() {
+    document.getElementById('csModalOverlay').classList.remove('open');
+  }
+  function switchCaseTab(tab) {
+    document.querySelectorAll('.cs-tab').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.cs-panel').forEach(p => p.classList.remove('active'));
+    document.getElementById('tab-' + tab).classList.add('active');
+    document.getElementById('panel-' + tab).classList.add('active');
+  }
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') closeCaseModal();
+  });
+
   // Contact snippet toggle
   function toggleSnippet() {
     const s = document.getElementById('contactSnippet');
