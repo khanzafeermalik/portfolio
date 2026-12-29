@@ -339,7 +339,7 @@ var gf_legacy_multi = {"3":""};
 var gform_gravityforms = {"strings":{"invalid_file_extension":"This type of file is not allowed. Must be one of the following:","file_uploaded":"File uploaded","delete_file":"Delete this file","in_progress":"in progress","file_exceeds_limit":"File exceeds size limit","illegal_extension":"This type of file is not allowed.","max_reached":"Maximum number of files reached","unknown_error":"There was a problem while saving the file on the server","currently_uploading":"Please wait for the uploading to complete","cancel":"Cancel","cancel_upload":"Cancel this upload","cancelled":"Cancelled","error":"Error","message":"Message"},"vars":{"images_url":"/portfolio/princetonequity/wp-content/plugins/gravityforms/images"}};
 //# sourceURL=gform_gravityforms-js-extra
 </script>
-<script src="/portfolio/princetonequity/wp-content/plugins/gravityforms/js/gravityforms.min.js" defer></script><script src="https://www.google.com/recaptcha/api.js?hl=en&#038;&#038;ver=7.1.5#038;render=explicit" defer></script><script src="/portfolio/princetonequity/wp-content/plugins/gravityforms/assets/js/dist/utils.min.js" defer></script><script src="/portfolio/princetonequity/wp-content/plugins/Princeton-Equity-Group-Blocks/build/horizontal-rule/view.js" defer></script>
+<script src="/portfolio/princetonequity/wp-content/plugins/gravityforms/js/gravityforms.min.js" defer></script><script src="/portfolio/princetonequity/wp-content/plugins/gravityforms/assets/js/dist/utils.min.js" defer></script><script src="/portfolio/princetonequity/wp-content/plugins/Princeton-Equity-Group-Blocks/build/horizontal-rule/view.js" defer></script>
 
 <link rel="preload" href="https://use.typekit.net/vxp6apb.css" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://use.typekit.net/vxp6apb.css"></noscript><meta name="theme-color" content="#141E25">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -5294,10 +5294,9 @@ partnering with leading franchisor and multi-unit concepts.</p>
                         </div><form method='post' enctype='multipart/form-data' target='gform_ajax_frame_3' id='gform_3'  action='#gf_3' data-formid='3' novalidate>
                         <div class='gform-body gform_body'><div id='gform_fields_3' class='gform_fields top_label form_sublabel_below description_below validation_below' data-column-layout='fill'><div id="field_3_4" class="gfield gfield--type-honeypot gform_validation_container field_sublabel_below gfield--has-description field_description_below field_validation_below gfield_visibility_visible"><label id='gfield_label_3_4' class='gfield_label gform-field-label' for='input_3_4'><span class='gform-field-label__text'>Facebook</span></label><div class='ginput_container'><input name='input_4' id='input_3_4' type='text' value='' autocomplete='new-password'/></div><div class='gfield_description' id='gfield_description_3_4'>This field is for validation purposes and should be left unchanged.</div></div><div id="field_3_1" class="gfield gfield--type-email gfield--input-type-email gfield_contains_required field_sublabel_below gfield--no-description field_description_below hidden_label field_validation_below gfield_visibility_visible" data-group-id="e9cdbc8e" data-field-span="12"><label id='gfield_label_3_1' class='gfield_label gform-field-label' for='input_3_1'><span class='gform-field-label__text'>Email Address</span><span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class='ginput_container ginput_container_email'>
                             <input name='input_1' id='input_3_1' type='email' value='' class='large'   placeholder='Enter your email address' aria-required="true" aria-invalid="false"  />
-                        </div></div><div id="field_3_3" class="gfield gfield--type-captcha gfield--input-type-captcha gfield--captcha-invisible gfield--width-full field_sublabel_below gfield--no-description field_description_below hidden_label field_validation_below gfield_visibility_visible" data-group-id="88259463" data-field-span="12"><div id='input_3_3' class='ginput_container ginput_recaptcha' data-sitekey='6Le_RVksAAAAAEI7fi3znihpeUw8qC3YCCMGG2tH'  data-theme='light' data-tabindex='-1' data-size='invisible' data-badge='bottomright'></div></div></div></div><div class='gform-footer gform_footer top_label'> <div class="is-style-outline wp-block-blueprint-button">
+                        </div></div><div id="field_3_3" class="gfield gfield--type-captcha gfield--input-type-captcha gfield--captcha-invisible gfield--width-full field_sublabel_below gfield--no-description field_description_below hidden_label field_validation_below gfield_visibility_visible" data-group-id="88259463" data-field-span="12"><div id='input_3_3' class='ginput_container ginput_recaptcha_disabled' data-sitekey='6Le_RVksAAAAAEI7fi3znihpeUw8qC3YCCMGG2tH'  data-theme='light' data-tabindex='-1' data-size='invisible' data-badge='bottomright'></div></div></div></div><div class='gform-footer gform_footer top_label'> <div class="is-style-outline wp-block-blueprint-button">
         <button class="wp-element-button" 
         id="gform_submit_button_3" 
-        onclick="gform.submission.handleButtonClick(this);" 
         type="submit">
             <span class="wp-element-button__inner">
                 <span class="text">Submit</span>
@@ -7613,14 +7612,11 @@ gform.initializeOnLoaded( function() { jQuery(document).on('gform_post_render', 
 <script>
 gform.initializeOnLoaded( function() {jQuery(document).trigger("gform_pre_post_render", [{ formId: "3", currentPage: "1", abort: function() { this.preventDefault(); } }]);        if (event && event.defaultPrevented) {                return;        }        const gformWrapperDiv = document.getElementById( "gform_wrapper_3" );        if ( gformWrapperDiv ) {            const visibilitySpan = document.createElement( "span" );            visibilitySpan.id = "gform_visibility_test_3";            gformWrapperDiv.insertAdjacentElement( "afterend", visibilitySpan );        }        const visibilityTestDiv = document.getElementById( "gform_visibility_test_3" );        let postRenderFired = false;        function triggerPostRender() {            if ( postRenderFired ) {                return;            }            postRenderFired = true;            gform.core.triggerPostRenderEvents( 3, 1 );            if ( visibilityTestDiv ) {                visibilityTestDiv.parentNode.removeChild( visibilityTestDiv );            }        }        function debounce( func, wait, immediate ) {            var timeout;            return function() {                var context = this, args = arguments;                var later = function() {                    timeout = null;                    if ( !immediate ) func.apply( context, args );                };                var callNow = immediate && !timeout;                clearTimeout( timeout );                timeout = setTimeout( later, wait );                if ( callNow ) func.apply( context, args );            };        }        const debouncedTriggerPostRender = debounce( function() {            triggerPostRender();        }, 200 );        if ( visibilityTestDiv && visibilityTestDiv.offsetParent === null ) {            const observer = new MutationObserver( ( mutations ) => {                mutations.forEach( ( mutation ) => {                    if ( mutation.type === 'attributes' && visibilityTestDiv.offsetParent !== null ) {                        debouncedTriggerPostRender();                        observer.disconnect();                    }                });            });            observer.observe( document.body, {                attributes: true,                childList: false,                subtree: true,                attributeFilter: [ 'style', 'class' ],            });        } else {            triggerPostRender();        }    } );
 </script>
-<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"2423a6dec8ba4c48aad6aca2e1ca0a4b","spa":2}' crossorigin="anonymous"></script>
+
 <script data-static-demo-forms="true">
 (function () {
-  document.addEventListener('submit', function (e) {
-    var form = e.target;
-    if (!form || form.tagName !== 'FORM') return;
-    e.preventDefault();
-    e.stopImmediatePropagation();
+  function showDemoConfirmation(form) {
+    if (!form) return;
     var existing = form.querySelector('.static-demo-confirmation');
     if (existing) existing.remove();
     var msg = document.createElement('div');
@@ -7630,11 +7626,24 @@ gform.initializeOnLoaded( function() {jQuery(document).trigger("gform_pre_post_r
     msg.textContent = 'Thank you! Your request has been received (demo preview — form submission is simulated on static hosting).';
     var btn = form.querySelector('button[type="submit"], input[type="submit"]');
     if (btn && btn.parentNode) {
+      btn.disabled = false;
       btn.parentNode.insertBefore(msg, btn.nextSibling);
     } else {
       form.appendChild(msg);
     }
+    var spinner = form.querySelector('.gform_ajax_spinner');
+    if (spinner) spinner.remove();
+  }
+  window.addEventListener('submit', function (e) {
+    var form = e.target;
+    if (!form || form.tagName !== 'FORM') return;
+    e.preventDefault();
+    e.stopImmediatePropagation();
+    showDemoConfirmation(form);
   }, true);
+  HTMLFormElement.prototype.submit = function () {
+    showDemoConfirmation(this);
+  };
 })();
 </script>
 </body>
