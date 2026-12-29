@@ -1,0 +1,2289 @@
+<!doctype html>
+<html lang="en-US">
+<head><script>if(navigator.userAgent.match(/MSIE|Internet Explorer/i)||navigator.userAgent.match(/Trident\/7\..*?rv:11/i)){var href=document.location.href;if(!href.match(/[?&]nowprocket/)){if(href.indexOf("?")==-1){if(href.indexOf("#")==-1){document.location.href=href+"?nowprocket=1"}else{document.location.href=href.replace("#","?nowprocket=1#")}}else{if(href.indexOf("#")==-1){document.location.href=href+"&nowprocket=1"}else{document.location.href=href.replace("#","&nowprocket=1#")}}}}</script><script>class RocketLazyLoadScripts{constructor(e){this.triggerEvents=e,this.eventOptions={passive:!0},this.userEventListener=this.triggerListener.bind(this),this.delayedScripts={normal:[],async:[],defer:[]},this.allJQueries=[]}_addUserInteractionListener(e){this.triggerEvents.forEach((t=>window.addEventListener(t,e.userEventListener,e.eventOptions)))}_removeUserInteractionListener(e){this.triggerEvents.forEach((t=>window.removeEventListener(t,e.userEventListener,e.eventOptions)))}triggerListener(){this._removeUserInteractionListener(this),this._loadEverythingNow()}async _loadEverythingNow(){this._handleDocumentWrite(),this._registerAllDelayedScripts(),this._preloadAllScripts(),await this._loadScriptsFromList(this.delayedScripts.normal),await this._loadScriptsFromList(this.delayedScripts.defer),await this._loadScriptsFromList(this.delayedScripts.async),await this._triggerDOMContentLoaded(),await this._triggerWindowLoad(),window.dispatchEvent(new Event("rocket-allScriptsLoaded"))}_registerAllDelayedScripts(){document.querySelectorAll("script[type=rocketlazyloadscript]").forEach((e=>{e.hasAttribute("src")?e.hasAttribute("async")&&!1!==e.async?this.delayedScripts.async.push(e):e.hasAttribute("defer")&&!1!==e.defer||"module"===e.getAttribute("data-rocket-type")?this.delayedScripts.defer.push(e):this.delayedScripts.normal.push(e):this.delayedScripts.normal.push(e)}))}async _transformScript(e){return await this._requestAnimFrame(),new Promise((t=>{var n=document.createElement("script");[...e.attributes].forEach((e=>{let t=e.nodeName;"type"!==t&&("data-rocket-type"===t&&(t="type"),n.setAttribute(t,e.nodeValue))})),e.hasAttribute("src")?(n.addEventListener("load",t),n.addEventListener("error",t)):(n.text=e.text,t()),e.parentNode.replaceChild(n,e)}))}async _loadScriptsFromList(e){const t=e.shift();return t?(await this._transformScript(t),this._loadScriptsFromList(e)):Promise.resolve()}_preloadAllScripts(){var e=document.createDocumentFragment();[...this.delayedScripts.normal,...this.delayedScripts.defer,...this.delayedScripts.async].forEach((t=>{const n=t.getAttribute("src");if(n){const t=document.createElement("link");t.href=n,t.rel="preload",t.as="script",e.appendChild(t)}})),document.head.appendChild(e)}_delayEventListeners(){let e={};function t(t,n){!function(t){function n(n){return e[t].eventsToRewrite.indexOf(n)>=0?"rocket-"+n:n}e[t]||(e[t]={originalFunctions:{add:t.addEventListener,remove:t.removeEventListener},eventsToRewrite:[]},t.addEventListener=function(){arguments[0]=n(arguments[0]),e[t].originalFunctions.add.apply(t,arguments)},t.removeEventListener=function(){arguments[0]=n(arguments[0]),e[t].originalFunctions.remove.apply(t,arguments)})}(t),e[t].eventsToRewrite.push(n)}function n(e,t){const n=e[t];Object.defineProperty(e,t,{get:n||function(){},set:n=>{e["rocket"+t]=n}})}t(document,"DOMContentLoaded"),t(window,"DOMContentLoaded"),t(window,"load"),t(window,"pageshow"),t(document,"readystatechange"),n(document,"onreadystatechange"),n(window,"onload"),n(window,"onpageshow")}_delayJQueryReady(e){let t;Object.defineProperty(window,"jQuery",{get:()=>t,set(n){if(n&&n.fn&&!e.allJQueries.includes(n)){n.fn.ready=n.fn.init.prototype.ready=function(t){e.domReadyFired?t.bind(document)(n):document.addEventListener("rocket-DOMContentLoaded",(()=>t.bind(document)(n)))};const t=n.fn.on;n.fn.on=n.fn.init.prototype.on=function(){if(this[0]===window){function e(e){return e.split(" ").map((e=>"load"===e?"rocket-load":e)).join(" ")}"string"==typeof arguments[0]||arguments[0]instanceof String?arguments[0]=e(arguments[0]):"object"==typeof arguments[0]&&Object.keys(arguments[0]).forEach((t=>{delete Object.assign(arguments[0],{[e(t)]:arguments[0][t]})[t]}))}return t.apply(this,arguments),this},e.allJQueries.push(n)}t=n}})}async _triggerDOMContentLoaded(){this.domReadyFired=!0,await this._requestAnimFrame(),document.dispatchEvent(new Event("rocket-DOMContentLoaded")),await this._requestAnimFrame(),window.dispatchEvent(new Event("rocket-DOMContentLoaded")),await this._requestAnimFrame(),document.dispatchEvent(new Event("rocket-readystatechange")),await this._requestAnimFrame(),document.rocketonreadystatechange&&document.rocketonreadystatechange()}async _triggerWindowLoad(){await this._requestAnimFrame(),window.dispatchEvent(new Event("rocket-load")),await this._requestAnimFrame(),window.rocketonload&&window.rocketonload(),await this._requestAnimFrame(),this.allJQueries.forEach((e=>e(window).trigger("rocket-load"))),window.dispatchEvent(new Event("rocket-pageshow")),await this._requestAnimFrame(),window.rocketonpageshow&&window.rocketonpageshow()}_handleDocumentWrite(){const e=new Map;document.write=document.writeln=function(t){const n=document.currentScript,r=document.createRange(),i=n.parentElement;let o=e.get(n);void 0===o&&(o=n.nextSibling,e.set(n,o));const a=document.createDocumentFragment();r.setStart(a,0),a.appendChild(r.createContextualFragment(t)),i.insertBefore(a,o)}}async _requestAnimFrame(){return new Promise((e=>requestAnimationFrame(e)))}static run(){const e=new RocketLazyLoadScripts(["keydown","mouseover","touchmove","touchstart","wheel"]);e._delayEventListeners(),e._delayJQueryReady(e),e._addUserInteractionListener(e)}}RocketLazyLoadScripts.run();
+</script>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="profile" href="https://gmpg.org/xfn/11">
+	<title>Gentle Dental Care</title><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Manrope%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic%7CInter%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic%7CDM%20Mono%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic%7CDM%20Sans%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic&#038;display=swap" />
+<meta name='robots' content='max-image-preview:large' />
+<link href='https://fonts.gstatic.com' crossorigin rel='preconnect' />
+
+
+
+
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}:root { --wp--style--global--content-size: 800px;--wp--style--global--wide-size: 1200px; }:where(body) { margin: 0; }.wp-site-blocks > .alignleft { float: left; margin-right: 2em; }.wp-site-blocks > .alignright { float: right; margin-left: 2em; }.wp-site-blocks > .aligncenter { justify-content: center; margin-left: auto; margin-right: auto; }:where(.wp-site-blocks) > * { margin-block-start: 24px; margin-block-end: 0; }:where(.wp-site-blocks) > :first-child { margin-block-start: 0; }:where(.wp-site-blocks) > :last-child { margin-block-end: 0; }:root { --wp--style--block-gap: 24px; }:root :where(.is-layout-flow) > :first-child{margin-block-start: 0;}:root :where(.is-layout-flow) > :last-child{margin-block-end: 0;}:root :where(.is-layout-flow) > *{margin-block-start: 24px;margin-block-end: 0;}:root :where(.is-layout-constrained) > :first-child{margin-block-start: 0;}:root :where(.is-layout-constrained) > :last-child{margin-block-end: 0;}:root :where(.is-layout-constrained) > *{margin-block-start: 24px;margin-block-end: 0;}:root :where(.is-layout-flex){gap: 24px;}:root :where(.is-layout-grid){gap: 24px;}.is-layout-flow > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-flow > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-flow > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-constrained > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-constrained > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)){max-width: var(--wp--style--global--content-size);margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignwide{max-width: var(--wp--style--global--wide-size);}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+:root :where(.wp-block-icon svg){width: 24px;}
+:root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+<link rel='stylesheet' id='hello-elementor-css' href='/portfolio/dental/wp-content/themes/hello-elementor/assets/css/reset.css' media='all' />
+<link rel='stylesheet' id='hello-elementor-theme-style-css' href='/portfolio/dental/wp-content/themes/hello-elementor/assets/css/theme.css' media='all' />
+<link rel='stylesheet' id='hello-elementor-header-footer-css' href='/portfolio/dental/wp-content/themes/hello-elementor/assets/css/header-footer.css' media='all' />
+<link rel='stylesheet' id='elementor-frontend-css' href='/portfolio/dental/wp-content/plugins/elementor/assets/css/frontend.min.css' media='all' />
+<link rel='stylesheet' id='elementor-post-9-css' href='/portfolio/dental/wp-content/uploads/elementor/css/post-9.css' media='all' />
+<link rel='stylesheet' id='widget-image-css' href='/portfolio/dental/wp-content/plugins/elementor/assets/css/widget-image.min.css' media='all' />
+<link rel='stylesheet' id='widget-nav-menu-css' href='/portfolio/dental/wp-content/plugins/elementor-pro/assets/css/widget-nav-menu.min.css' media='all' />
+<link rel='stylesheet' id='e-animation-zoomIn-css' href='/portfolio/dental/wp-content/plugins/elementor/assets/lib/animations/styles/zoomIn.min.css' media='all' />
+<link rel='stylesheet' id='widget-icon-list-css' href='/portfolio/dental/wp-content/plugins/elementor/assets/css/widget-icon-list.min.css' media='all' />
+<link rel='stylesheet' id='widget-heading-css' href='/portfolio/dental/wp-content/plugins/elementor/assets/css/widget-heading.min.css' media='all' />
+<link rel='stylesheet' id='widget-image-box-css' href='/portfolio/dental/wp-content/plugins/elementor/assets/css/widget-image-box.min.css' media='all' />
+<link rel='stylesheet' id='e-animation-fadeInDown-css' href='/portfolio/dental/wp-content/plugins/elementor/assets/lib/animations/styles/fadeInDown.min.css' media='all' />
+<link rel='stylesheet' id='e-animation-fadeIn-css' href='/portfolio/dental/wp-content/plugins/elementor/assets/lib/animations/styles/fadeIn.min.css' media='all' />
+<link rel='stylesheet' id='e-motion-fx-css' href='/portfolio/dental/wp-content/plugins/elementor-pro/assets/css/modules/motion-fx.min.css' media='all' />
+<link rel='stylesheet' id='swiper-css' href='/portfolio/dental/wp-content/plugins/elementor/assets/lib/swiper/v8/css/swiper.min.css' media='all' />
+<link rel='stylesheet' id='e-swiper-css' href='/portfolio/dental/wp-content/plugins/elementor/assets/css/conditionals/e-swiper.min.css' media='all' />
+<link rel='stylesheet' id='widget-nested-carousel-css' href='/portfolio/dental/wp-content/plugins/elementor-pro/assets/css/widget-nested-carousel.min.css' media='all' />
+<link rel='stylesheet' id='e-animation-bounceIn-css' href='/portfolio/dental/wp-content/plugins/elementor/assets/lib/animations/styles/bounceIn.min.css' media='all' />
+<link rel='stylesheet' id='e-animation-bounce-in-css' href='/portfolio/dental/wp-content/plugins/elementor/assets/lib/animations/styles/e-animation-bounce-in.min.css' media='all' />
+<link rel='stylesheet' id='e-animation-bounce-css' href='/portfolio/dental/wp-content/plugins/elementor/assets/lib/animations/styles/bounce.min.css' media='all' />
+<link rel='stylesheet' id='widget-rating-css' href='/portfolio/dental/wp-content/plugins/elementor/assets/css/widget-rating.min.css' media='all' />
+<link rel='stylesheet' id='elementor-post-6-css' href='/portfolio/dental/wp-content/uploads/elementor/css/post-6.css' media='all' />
+<link rel='stylesheet' id='elementor-post-162-css' href='/portfolio/dental/wp-content/uploads/elementor/css/post-162.css' media='all' />
+<link rel='stylesheet' id='elementor-post-169-css' href='/portfolio/dental/wp-content/uploads/elementor/css/post-169.css' media='all' />
+
+
+
+
+<script type="rocketlazyloadscript" id="jquery-core-js" src="/portfolio/dental/wp-includes/js/jquery/jquery.min.js"></script>
+<script type="rocketlazyloadscript" id="jquery-migrate-js" src="/portfolio/dental/wp-includes/js/jquery/jquery-migrate.min.js"></script>
+
+<meta name="generator" content="WordPress 7.0.9" />
+<link rel="canonical" href="https://khanzafeermalik.github.io/portfolio/dental/" />
+
+<meta name="generator" content="Elementor 4.4.4; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap">
+			<style>
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload),
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload) * {
+					background-image: none !important;
+				}
+				@media screen and (max-height: 1024px) {
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+				@media screen and (max-height: 640px) {
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+			</style>
+			<script type="rocketlazyloadscript">document.addEventListener('DOMContentLoaded', function(){
+  var bars = document.querySelectorAll('[data-bar]');
+  if(!bars.length) return;
+
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function clamp(v, min, max){ return Math.max(min, Math.min(max, v)); }
+  function ease(t){ return t < 0.5 ? 4*t*t*t : 1 - Math.pow(-2*t+2, 3)/2; }
+
+  var ticking = false;
+  var fadeDistance = window.innerHeight * 0.6; // how much scrolling = fully faded
+
+  function update(){
+    var scrollY = window.scrollY || window.pageYOffset;
+    var progress = 1 - clamp(scrollY / fadeDistance, 0, 1);
+    progress = ease(progress);
+
+    bars.forEach(function(bar){
+      bar.style.transform = 'scaleX(' + progress + ')';
+    });
+
+    ticking = false;
+  }
+
+  function onScroll(){
+    if(!ticking){
+      requestAnimationFrame(update);
+      ticking = true;
+    }
+  }
+
+  if(reduceMotion){
+    bars.forEach(function(bar){ bar.style.transform = 'scaleX(1)'; });
+  } else {
+    window.addEventListener('scroll', onScroll, { passive:true });
+    window.addEventListener('resize', function(){
+      fadeDistance = window.innerHeight * 0.6;
+      update();
+    });
+    update();
+  }
+});
+</script><link rel="icon" href="/portfolio/dental/wp-content/uploads/2026/09/cropped-Untitled-design-16-32x32.webp" sizes="32x32" />
+<link rel="icon" href="/portfolio/dental/wp-content/uploads/2026/09/cropped-Untitled-design-16-192x192.webp" sizes="192x192" />
+<link rel="apple-touch-icon" href="/portfolio/dental/wp-content/uploads/2026/09/cropped-Untitled-design-16-180x180.webp" />
+<meta name="msapplication-TileImage" content="/portfolio/dental/wp-content/uploads/2026/09/cropped-Untitled-design-16-270x270.webp" />
+<style id="wp-custom-css">
+html{
+overflow-x:hidden;
+}
+
+body{
+margin:0;
+padding:0;
+overflow-x:hidden;
+}
+
+img,
+video,
+iframe{
+max-width:100%;
+height:auto;
+}
+
+*{
+box-sizing:border-box;
+}
+
+
+/* scroll anim */
+
+/* === Faster Scroll-Driven Rotating Badge === */
+
+.srv-scroll-badge {
+  animation: srv-badge-rotate linear both;
+  animation-timeline: scroll(root);
+
+  /* Complete the animation in the first 20% of the page scroll */
+  animation-range: 0% 20%;
+}
+
+@keyframes srv-badge-rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(720deg);
+  }
+}
+
+
+</style>
+</head>
+<body class="home wp-singular page-template-default page page-id-6 wp-embed-responsive wp-theme-hello-elementor hello-elementor-default elementor-default elementor-kit-9 elementor-page elementor-page-6">
+
+
+<a class="skip-link screen-reader-text" href="#content">Skip to content</a>
+
+		<header data-elementor-type="header" data-elementor-id="162" class="elementor elementor-162 elementor-location-header" data-elementor-post-type="elementor_library">
+			<div class="elementor-element elementor-element-8cf1309 e-flex e-con-boxed e-con e-parent" data-id="8cf1309" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-39f667f elementor-widget elementor-widget-image" data-id="39f667f" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img width="158" height="34" src="/portfolio/dental/wp-content/uploads/2026/06/Link-mellodental.hummingflow.digital.png" class="attachment-large size-large wp-image-166" alt="" />															</div>
+				<div class="elementor-element elementor-element-66e2765 elementor-nav-menu__align-end elementor-nav-menu--stretch elementor-nav-menu--dropdown-tablet elementor-nav-menu__text-align-aside elementor-nav-menu--toggle elementor-nav-menu--burger elementor-widget elementor-widget-nav-menu" data-id="66e2765" data-element_type="widget" data-e-type="widget" data-settings="{&quot;full_width&quot;:&quot;stretch&quot;,&quot;layout&quot;:&quot;horizontal&quot;,&quot;submenu_icon&quot;:{&quot;value&quot;:&quot;&lt;svg aria-hidden=\&quot;true\&quot; class=\&quot;e-font-icon-svg e-fas-caret-down\&quot; viewBox=\&quot;0 0 320 512\&quot; xmlns=\&quot;http:\/\/www.w3.org\/2000\/svg\&quot;&gt;&lt;path d=\&quot;M31.3 192h257.3c17.8 0 26.7 21.5 14.1 34.1L174.1 354.8c-7.8 7.8-20.5 7.8-28.3 0L17.2 226.1C4.6 213.5 13.5 192 31.3 192z\&quot;&gt;&lt;\/path&gt;&lt;\/svg&gt;&quot;,&quot;library&quot;:&quot;fa-solid&quot;},&quot;toggle&quot;:&quot;burger&quot;}" data-widget_type="nav-menu.default">
+								<nav aria-label="Menu" class="elementor-nav-menu--main elementor-nav-menu__container elementor-nav-menu--layout-horizontal e--pointer-none">
+				<ul id="menu-1-66e2765" class="elementor-nav-menu"><li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-163"><a href="#services" class="elementor-item elementor-item-anchor">Services</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-164"><a href="#about" class="elementor-item elementor-item-anchor">About</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-165"><a href="#contact" class="elementor-item elementor-item-anchor">Contact</a></li>
+</ul>			</nav>
+					<div class="elementor-menu-toggle" role="button" tabindex="0" aria-label="Menu Toggle" aria-expanded="false">
+			<svg aria-hidden="true" role="presentation" class="elementor-menu-toggle__icon--open e-font-icon-svg e-eicon-menu-bar" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M104 333H896C929 333 958 304 958 271S929 208 896 208H104C71 208 42 237 42 271S71 333 104 333ZM104 583H896C929 583 958 554 958 521S929 458 896 458H104C71 458 42 487 42 521S71 583 104 583ZM104 833H896C929 833 958 804 958 771S929 708 896 708H104C71 708 42 737 42 771S71 833 104 833Z"></path></svg><svg aria-hidden="true" role="presentation" class="elementor-menu-toggle__icon--close e-font-icon-svg e-eicon-close" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M742 167L500 408 258 167C246 154 233 150 217 150 196 150 179 158 167 167 154 179 150 196 150 212 150 229 154 242 171 254L408 500 167 742C138 771 138 800 167 829 196 858 225 858 254 829L496 587 738 829C750 842 767 846 783 846 800 846 817 842 829 829 842 817 846 804 846 783 846 767 842 750 829 737L588 500 833 258C863 229 863 200 833 171 804 137 775 137 742 167Z"></path></svg>		</div>
+					<nav class="elementor-nav-menu--dropdown elementor-nav-menu__container" aria-hidden="true">
+				<ul id="menu-2-66e2765" class="elementor-nav-menu"><li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-163"><a href="#services" class="elementor-item elementor-item-anchor" tabindex="-1">Services</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-164"><a href="#about" class="elementor-item elementor-item-anchor" tabindex="-1">About</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-165"><a href="#contact" class="elementor-item elementor-item-anchor" tabindex="-1">Contact</a></li>
+</ul>			</nav>
+						</div>
+					</div>
+				</div>
+				</header>
+		
+<main id="content" class="site-main post-6 page type-page status-publish hentry">
+
+	
+	<div class="page-content">
+				<div data-elementor-type="wp-page" data-elementor-id="6" class="elementor elementor-6" data-elementor-post-type="page">
+				<div class="elementor-element elementor-element-22c2ed7 e-flex e-con-boxed elementor-invisible e-con e-parent" data-id="22c2ed7" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;animation&quot;:&quot;fadeIn&quot;,&quot;motion_fx_motion_fx_scrolling&quot;:&quot;yes&quot;,&quot;motion_fx_devices&quot;:[&quot;desktop&quot;,&quot;tablet&quot;,&quot;mobile&quot;]}">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-7bcdce7 elementor-widget__width-auto srv-scroll-badge e-transform elementor-widget-mobile__width-auto elementor-widget elementor-widget-image-box" data-id="7bcdce7" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_transform_rotateZ_effect&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:15,&quot;sizes&quot;:[]},&quot;_transform_rotateZ_effect_mobile&quot;:{&quot;unit&quot;:&quot;deg&quot;,&quot;size&quot;:15,&quot;sizes&quot;:[]},&quot;_transform_rotateZ_effect_tablet&quot;:{&quot;unit&quot;:&quot;deg&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]}}" data-widget_type="image-box.default">
+					<div class="elementor-image-box-wrapper"><div class="elementor-image-box-content"><h3 class="elementor-image-box-title">12</h3><p class="elementor-image-box-description">Years of <br>Experience</p></div></div>				</div>
+		<div class="elementor-element elementor-element-f73e3bf e-con-full e-flex e-con e-child" data-id="f73e3bf" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-98ee164 animated-fast elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-invisible elementor-widget elementor-widget-icon-list" data-id="98ee164" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;fadeInDown&quot;}" data-widget_type="icon-list.default">
+							<ul class="elementor-icon-list-items">
+							<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg aria-hidden="true" class="e-font-icon-svg e-fas-circle" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M256 8C119 8 8 119 8 256s111 248 248 248 248-111 248-248S393 8 256 8z"></path></svg>						</span>
+										<span class="elementor-icon-list-text">Dentistry, but kinder</span>
+									</li>
+						</ul>
+						</div>
+				<div class="elementor-element elementor-element-07b25ad animated-fast elementor-invisible elementor-widget elementor-widget-heading" data-id="07b25ad" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;fadeInDown&quot;}" data-widget_type="heading.default">
+					<h1 class="elementor-heading-title elementor-size-default">Gentle <br>Dental Care</h1>				</div>
+				</div>
+		<div class="elementor-element elementor-element-474bd31 e-con-full animated-fast e-flex elementor-invisible e-con e-child" data-id="474bd31" data-element_type="container" data-e-type="container" data-settings="{&quot;animation&quot;:&quot;fadeInDown&quot;}">
+				<div class="elementor-element elementor-element-f7c1a67 elementor-widget elementor-widget-text-editor" data-id="f7c1a67" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>Thoughtful treatment, modern technology, and a team<br />that really listens.</p>								</div>
+				<div class="elementor-element elementor-element-49f8f95 elementor-widget elementor-widget-html" data-id="49f8f95" data-element_type="widget" data-e-type="widget" data-widget_type="html.default">
+					<!-- Request a Visit Button -->
+<style>
+  .pax-reqvisit-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    padding: 10px 10px 10px 24px;
+    background: #D7FF38;
+    border-radius: 50px;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    position: relative;
+    overflow: hidden;
+    transition: background 0.4s ease;
+  }
+  .pax-reqvisit-btn::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: #905AFF;
+    border-radius: 50px;
+    transform: scaleX(0);
+    transform-origin: left center;
+    transition: transform 0.45s cubic-bezier(0.4, 0, 0.2, 1);
+    z-index: 0;
+  }
+  .pax-reqvisit-btn:hover::before {
+    transform: scaleX(1);
+  }
+  .pax-reqvisit-btn__text {
+    font-size: 15px;
+    font-weight: 600;
+    color: #000;
+    letter-spacing: 0.01em;
+    position: relative;
+    z-index: 1;
+    white-space: nowrap;
+    transition: color 0.3s ease;
+  }
+  .pax-reqvisit-btn__icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: #241C19;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 1;
+    flex-shrink: 0;
+    transition: background 0.4s ease;
+    overflow: hidden;
+  }
+  .pax-reqvisit-btn__icon::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    background: #ffffff;
+    transform: scale(0);
+    transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    z-index: 0;
+  }
+  .pax-reqvisit-btn:hover .pax-reqvisit-btn__icon::before {
+    transform: scale(1);
+  }
+  .pax-reqvisit-btn__arrow-default,
+  .pax-reqvisit-btn__arrow-hover {
+    position: absolute;
+    z-index: 1;
+    transition: opacity 0.3s ease, transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  .pax-reqvisit-btn__arrow-default {
+    opacity: 1;
+    transform: translate(0, 0);
+  }
+  .pax-reqvisit-btn__arrow-hover {
+    opacity: 0;
+    transform: translate(-6px, 6px);
+  }
+  .pax-reqvisit-btn:hover .pax-reqvisit-btn__arrow-default {
+    opacity: 0;
+    transform: translate(6px, -6px);
+  }
+  .pax-reqvisit-btn:hover .pax-reqvisit-btn__arrow-hover {
+    opacity: 1;
+    transform: translate(0, 0);
+  }
+  .pax-reqvisit-btn:hover .pax-reqvisit-btn__icon {
+    background: transparent;
+  }
+</style>
+<a href="#" class="pax-reqvisit-btn" aria-label="Request a visit">
+  <span class="pax-reqvisit-btn__text">Request a visit</span>
+  <span class="pax-reqvisit-btn__icon" aria-hidden="true">
+    <svg class="pax-reqvisit-btn__arrow-default" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="7" y1="17" x2="17" y2="7"></line>
+      <polyline points="7 7 17 7 17 17"></polyline>
+    </svg>
+    <svg class="pax-reqvisit-btn__arrow-hover" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#B9A3E6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="7" y1="17" x2="17" y2="7"></line>
+      <polyline points="7 7 17 7 17 17"></polyline>
+    </svg>
+  </span>
+</a>				</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-b3d3df6 e-flex e-con-boxed elementor-invisible e-con e-parent" data-id="b3d3df6" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;animation&quot;:&quot;fadeIn&quot;}">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-d6353ee e-con-full e-flex elementor-invisible e-con e-child" data-id="d6353ee" data-element_type="container" data-e-type="container" data-settings="{&quot;animation&quot;:&quot;fadeIn&quot;}">
+				<div class="elementor-element elementor-element-372f5b5 elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="372f5b5" data-element_type="widget" data-e-type="widget" data-widget_type="icon-list.default">
+							<ul class="elementor-icon-list-items">
+							<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg aria-hidden="true" class="e-font-icon-svg e-fas-circle" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M256 8C119 8 8 119 8 256s111 248 248 248 248-111 248-248S393 8 256 8z"></path></svg>						</span>
+										<span class="elementor-icon-list-text">Our approach</span>
+									</li>
+						</ul>
+						</div>
+				<div class="elementor-element elementor-element-cf2eb25 elementor-widget-mobile__width-initial elementor-widget elementor-widget-text-editor" data-id="cf2eb25" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>Thoughtful treatment, modern technology, and a team<br />that really listens.</p>								</div>
+				</div>
+		<div class="elementor-element elementor-element-1870c66 e-con-full e-flex e-con e-child" data-id="1870c66" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-b3cc7d6 e-con-full e-flex e-con e-child" data-id="b3cc7d6" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-6dfc3f0 elementor-invisible elementor-widget elementor-widget-html" data-id="6dfc3f0" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;fadeIn&quot;}" data-widget_type="html.default">
+					<style>
+#heading-wrap .row{
+  display:block;
+  margin:0;
+}
+#heading-wrap .line{
+  position:relative;
+  display:inline-block;
+  line-height:1.04;
+  white-space:nowrap;
+}
+#heading-wrap .line .text{
+  position:relative;
+  z-index:1;
+  color: #fff;
+  font-size: 75px;
+  font-weight: 600px;
+}
+/* Mobile */
+@media (max-width: 767px) {
+  #heading-wrap .line .text {
+    font-size: 30px;
+    line-height: 1em !important;
+    font-weight: 600;
+  }
+  
+}
+@media (max-width: 767px){
+  #heading-wrap .row{
+    font-size:36px;
+    line-height:1.2em  /* was 1 — lower this to tighten spacing further */
+  }
+}
+#heading-wrap .row.is-lime .text{ color:#D7FF38; }
+
+#heading-wrap .highlight{
+  position:absolute;
+  left:0;
+  bottom:8%;
+  height:20%;
+  width:0%;
+  z-index:0;
+  pointer-events:none;
+}
+#heading-wrap .highlight.is-lime{ background:#D7FF38; }
+#heading-wrap .highlight.is-purple{ background:#AEA5F4; }
+</style>
+
+<div id="heading-wrap">
+  <h1 class="row is-white">
+    <span class="line">
+      <span class="highlight is-lime" data-hl></span>
+      <span class="text">State-of-the-art care.</span>
+    </span>
+  </h1>
+  <h1 class="row is-lime">
+    <span class="line">
+      <span class="text">Old-fashioned</span>
+    </span>
+  </h1>
+  <h1 class="row is-lime">
+    <span class="line">
+      <span class="highlight is-purple" data-hl></span>
+      <span class="text">kindness.</span>
+    </span>
+  </h1>
+</div>
+
+<script type="rocketlazyloadscript">
+(function(){
+  const hero = document.getElementById('heading-wrap');
+  if(!hero) return;
+  const bars = Array.from(hero.querySelectorAll('[data-hl]'));
+
+  let triggerY = 0;
+  let scrollDistance = 1;
+  let armed = false;
+
+  function recalc(){
+    const rect = hero.getBoundingClientRect();
+    const scrollY = window.scrollY || window.pageYOffset;
+    triggerY = rect.top + scrollY - window.innerHeight * 0.75;
+    scrollDistance = Math.max(200, window.innerHeight * 0.6);
+  }
+
+  function update(){
+    if (!armed) return;
+    const scrollY = window.scrollY || window.pageYOffset;
+    const progress = Math.min(1, Math.max(0, (scrollY - triggerY) / scrollDistance));
+    const pct = (progress * 100).toFixed(2) + '%';
+    bars.forEach(bar => bar.style.width = pct);
+  }
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting && !armed) {
+        armed = true;
+        recalc();
+        update();
+      }
+    });
+  }, { threshold: 0 });
+  observer.observe(hero);
+
+  let ticking = false;
+  function onScroll(){
+    if (!ticking){
+      requestAnimationFrame(() => { update(); ticking = false; });
+      ticking = true;
+    }
+  }
+
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', () => { if (armed) recalc(); update(); });
+})();
+</script>				</div>
+				<div class="elementor-element elementor-element-0f9114d elementor-widget__width-initial srv-scroll-badge elementor-hidden-mobile elementor-widget elementor-widget-image" data-id="0f9114d" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img fetchpriority="high" decoding="async" width="311" height="312" src="/portfolio/dental/wp-content/uploads/2026/06/Group-1321321200.png" class="attachment-large size-large wp-image-35" alt="" srcset="/portfolio/dental/wp-content/uploads/2026/06/Group-1321321200.png 311w, /portfolio/dental/wp-content/uploads/2026/06/Group-1321321200-300x300.png 300w, /portfolio/dental/wp-content/uploads/2026/06/Group-1321321200-150x150.png 150w" sizes="(max-width: 311px) 100vw, 311px" />															</div>
+				</div>
+		<div class="elementor-element elementor-element-878d77f e-con-full e-flex e-con e-child" data-id="878d77f" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-b699d7c elementor-widget__width-initial elementor-widget-mobile__width-inherit elementor-invisible elementor-widget elementor-widget-text-editor" data-id="b699d7c" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;fadeIn&quot;}" data-widget_type="text-editor.default">
+									<p>We pair advanced dentistry with unhurried appointments, honest advice, and a lighter touch. No mystery. No pressure. Just care designed around you.</p>								</div>
+				<div class="elementor-element elementor-element-d71f5a4 elementor-widget__width-initial elementor-widget-mobile__width-inherit elementor-invisible elementor-widget elementor-widget-heading" data-id="d71f5a4" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;fadeIn&quot;}" data-widget_type="heading.default">
+					<p class="elementor-heading-title elementor-size-default"><a href="tel:(212)%20555-0184">Call at: (212) 555-0184</a></p>				</div>
+				<div class="elementor-element elementor-element-a3a3876 elementor-widget-mobile__width-initial srv-scroll-badge elementor-hidden-desktop elementor-hidden-tablet elementor-widget elementor-widget-image" data-id="a3a3876" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img fetchpriority="high" decoding="async" width="311" height="312" src="/portfolio/dental/wp-content/uploads/2026/06/Group-1321321200.png" class="attachment-large size-large wp-image-35" alt="" srcset="/portfolio/dental/wp-content/uploads/2026/06/Group-1321321200.png 311w, /portfolio/dental/wp-content/uploads/2026/06/Group-1321321200-300x300.png 300w, /portfolio/dental/wp-content/uploads/2026/06/Group-1321321200-150x150.png 150w" sizes="(max-width: 311px) 100vw, 311px" />															</div>
+				</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-ac69f97 e-flex e-con-boxed e-con e-parent" data-id="ac69f97" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-76be965 e-con-full e-flex e-con e-child" data-id="76be965" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-7d72fdb elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="7d72fdb" data-element_type="widget" data-e-type="widget" data-widget_type="icon-list.default">
+							<ul class="elementor-icon-list-items">
+							<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg aria-hidden="true" class="e-font-icon-svg e-fas-circle" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M256 8C119 8 8 119 8 256s111 248 248 248 248-111 248-248S393 8 256 8z"></path></svg>						</span>
+										<span class="elementor-icon-list-text">Our services</span>
+									</li>
+						</ul>
+						</div>
+				<div class="elementor-element elementor-element-2814de3 elementor-widget-mobile__width-initial elementor-widget elementor-widget-text-editor" data-id="2814de3" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>For every chapter of your smile</p>								</div>
+				</div>
+				<div class="elementor-element elementor-element-8b33609 elementor-widget elementor-widget-html" data-id="8b33609" data-element_type="widget" data-e-type="widget" data-widget_type="html.default">
+					<style>
+  .srv-marquee-wrapper {
+    background-color: transparent;
+    padding: 40px 20px;
+    overflow: hidden;
+    position: relative;
+    width: 100%;
+  }
+
+  .srv-marquee-track {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    will-change: transform;
+  }
+
+  .srv-marquee-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-shrink: 0;
+  }
+
+  .srv-marquee-text {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 150px;
+    font-weight: 600;
+    letter-spacing: -2px;
+    white-space: nowrap;
+  }
+
+  .srv-marquee-text .srv-black { color: #000; }
+  .srv-marquee-text .srv-purple { color: #AA8DE2; }
+
+  .srv-icon-wrapper {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100px;
+    height: 100px;
+  }
+
+  .srv-icon-el {
+    width: 100%;
+    height: 100%;
+    display: block;
+    will-change: transform;
+    /* NO auto-rotation - JS controlled only */
+  }
+
+  /* Flash light streak */
+  .srv-flash-bar {
+    position: absolute;
+    top: -10%;
+    left: 0;
+    width: 55px;
+    height: 120%;
+    background: linear-gradient(
+      90deg,
+      transparent 0%,
+      rgba(255, 255, 255, 0.95) 50%,
+      transparent 100%
+    );
+    pointer-events: none;
+    z-index: 10;
+    opacity: 0;
+    transform: translateX(-100px) skewX(-10deg);
+  }
+
+  .srv-flash-bar.srv-flashing {
+    animation: srvFlashZip 0.38s cubic-bezier(0.3, 0, 0.7, 1) forwards;
+  }
+
+  @keyframes srvFlashZip {
+    0% {
+      transform: translateX(-100px) skewX(-10deg);
+      opacity: 1;
+    }
+    85% {
+      opacity: 1;
+    }
+    100% {
+      transform: translateX(calc(100vw + 120px)) skewX(-10deg);
+      opacity: 0;
+    }
+  }
+
+  /* Mobile */
+  @media (max-width: 768px) {
+    .srv-marquee-wrapper { padding: 30px 15px; }
+    .srv-marquee-item { gap: 12px; }
+    .srv-marquee-track { gap: 20px; }
+    .srv-marquee-text { font-size: 36px; letter-spacing: -1px; }
+    .srv-icon-wrapper { width: 50px; height: 50px; }
+  }
+
+  @media (max-width: 480px) {
+    .srv-marquee-wrapper { padding: 25px 12px; }
+    .srv-marquee-item { gap: 10px; }
+    .srv-marquee-track { gap: 15px; }
+    .srv-marquee-text { font-size: 28px; }
+    .srv-icon-wrapper { width: 40px; height: 40px; }
+  }
+</style>
+
+<div class="srv-marquee-wrapper">
+  <div class="srv-flash-bar" id="srvFlashBar"></div>
+  <div class="srv-marquee-track" id="srvMarqueeTrack">
+    <div class="srv-marquee-item">
+      <div class="srv-marquee-text">
+        <span class="srv-black">OUR</span>
+        <span class="srv-purple">SERVICES</span>
+      </div>
+      <div class="srv-icon-wrapper">
+        <svg
+          class="srv-icon-el"
+          viewBox="0 0 100 100"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <image
+            href="/portfolio/dental/wp-content/uploads/2026/06/Group-1321321237.svg"
+            width="100"
+            height="100"
+            x="0"
+            y="0"
+          />
+        </svg>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script type="rocketlazyloadscript">
+(function () {
+  const track    = document.getElementById('srvMarqueeTrack');
+  const flashBar = document.getElementById('srvFlashBar');
+
+  // Clone items so content fills the screen in both scroll directions
+  const original = track.querySelector('.srv-marquee-item');
+  for (let i = 0; i < 13; i++) {
+    track.appendChild(original.cloneNode(true));
+  }
+
+  // Collect all icon SVGs after cloning
+  const icons = track.querySelectorAll('.srv-icon-el');
+
+  let lastScrollY  = window.scrollY;
+  let currentX     = 0;
+  let iconDeg      = 0;
+  let lastFlashAt  = 0;
+  let rafPending   = false;
+
+  const SCROLL_SPEED    = 1.3;   // px of horizontal move per px of vertical scroll
+  const ROT_SPEED       = 1.5;   // degrees of icon rotation per px of vertical scroll
+  const FLASH_INTERVAL  = 950;   // ms minimum between flashes
+
+  // --- Flash ---
+  function triggerFlash() {
+    flashBar.classList.remove('srv-flashing');
+    void flashBar.offsetWidth; // force reflow to restart animation
+    flashBar.classList.add('srv-flashing');
+    flashBar.addEventListener('animationend', () => {
+      flashBar.classList.remove('srv-flashing');
+    }, { once: true });
+  }
+
+  // --- Render (called via rAF) ---
+  function render() {
+    track.style.transform = `translateX(${currentX}px)`;
+    icons.forEach(icon => {
+      icon.style.transform = `rotate(${iconDeg}deg)`;
+    });
+    rafPending = false;
+  }
+
+  // --- Scroll handler ---
+  window.addEventListener('scroll', function () {
+    const scrollY = window.scrollY;
+    const delta   = scrollY - lastScrollY;
+    lastScrollY   = scrollY;
+
+    // Move track: down → left (−), up → right (+)
+    currentX -= delta * SCROLL_SPEED;
+
+    // Rotate icons: down → clockwise (+), up → counter-clockwise (−)
+    iconDeg += delta * ROT_SPEED;
+
+    // Trigger flash while scrolling (throttled)
+    const now = Date.now();
+    if (Math.abs(delta) > 1 && now - lastFlashAt > FLASH_INTERVAL) {
+      triggerFlash();
+      lastFlashAt = now;
+    }
+
+    // Batch DOM updates with rAF
+    if (!rafPending) {
+      rafPending = true;
+      requestAnimationFrame(render);
+    }
+  }, { passive: true });
+
+  // Intro flash on page load
+  setTimeout(triggerFlash, 700);
+})();
+</script>				</div>
+				<div class="elementor-element elementor-element-4ef2868 elementor-widget elementor-widget-html" data-id="4ef2868" data-element_type="widget" data-e-type="widget" data-widget_type="html.default">
+					<!-- PAX Services Accordion Section -->
+<!-- Paste this into an Elementor HTML widget -->
+
+<style>
+.pax-dsa-wrap.pax-no-transition *,
+.pax-dsa-wrap.pax-no-transition *::before,
+.pax-dsa-wrap.pax-no-transition *::after {
+  transition: none !important;
+}
+
+.pax-dsa-wrap {
+  width: 100%;
+  font-family: inherit;
+}
+
+.pax-dsa-item {
+  border-top: 1px solid #010101;
+  overflow: hidden;
+  cursor: pointer;
+  transition: background-color 0.35s ease;
+}
+
+.pax-dsa-item:hover {
+  background-color: #B4E717;
+}
+
+.pax-dsa-item:last-child {
+  border-bottom: none;
+}
+
+.pax-dsa-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 28px 0;
+  gap: 32px;
+}
+
+.pax-dsa-left {
+  flex: 1;
+  min-width: 0;
+}
+
+.pax-dsa-heading {
+  color: #010101;
+  font-weight: 600;
+  font-size: 48px;
+  line-height: 1.1;
+  margin: 30px;
+  font-family: inherit;
+  letter-spacing: -0.01em;
+}
+
+.pax-dsa-desc {
+  color: #000;
+  font-size: 20px;
+  line-height: 1.6;
+  font-family: inherit;
+  margin: 30px;
+  max-width: 480px;
+  opacity: 0;
+  max-height: 0;
+  overflow: hidden;
+  transition: opacity 0.4s ease 0.1s, max-height 0.45s ease, margin 0.3s ease;
+}
+
+.pax-dsa-item.pax-is-active .pax-dsa-desc {
+  opacity: 1;
+  max-height: 300px;
+  margin-top: 20px;
+}
+
+.pax-dsa-img-wrap {
+  flex-shrink: 0;
+  overflow: hidden;
+  border-radius: 6px;
+  margin: 0 30px;
+  width: 390px;
+  height: 197px;
+  transition: width 0.55s cubic-bezier(0.34, 1.2, 0.64, 1),
+              height 0.55s cubic-bezier(0.34, 1.2, 0.64, 1),
+              border-radius 0.4s ease;
+}
+
+.pax-dsa-item.pax-is-active .pax-dsa-img-wrap {
+  width: 650px;
+  height: 300px;
+  border-radius: 8px;
+}
+
+.pax-dsa-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.pax-dsa-item:hover .pax-dsa-img-wrap img {
+  transform: scale(1.04);
+}
+
+.pax-dsa-item.pax-is-active .pax-dsa-img-wrap img {
+  transform: scale(1);
+}
+
+.pax-dsa-arrow {
+  display: none;
+}
+
+/* Mobile layout */
+@media (max-width: 768px) {
+
+  .pax-dsa-item {
+    border-top: 1px solid #604B33;
+    margin-bottom: 20px;
+  }
+
+  .pax-dsa-item:last-child {
+    margin-bottom: 20px;
+  }
+
+  .pax-dsa-row {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 0;
+    gap: 0;
+  }
+
+  .pax-dsa-top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+  }
+
+  .pax-dsa-heading {
+    font-size: 30px;
+    letter-spacing: 0;
+    margin: 0 0 10px 0;
+  }
+
+  .pax-dsa-arrow {
+    display: flex;
+    flex-shrink: 0;
+    width: 30px;
+    height: 30px;
+    align-items: center;
+    justify-content: center;
+    border: 1.5px solid #852C0E;
+    border-radius: 50%;
+    color: #852C0E;
+    font-size: 18px;
+    font-weight: 300;
+    line-height: 1;
+    transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1),
+                background 0.3s ease,
+                color 0.3s ease;
+    user-select: none;
+  }
+
+  .pax-dsa-item.pax-is-active .pax-dsa-arrow {
+    transform: rotate(45deg);
+    background: #852C0E;
+    color: #fff;
+  }
+
+  .pax-dsa-img-wrap {
+    width: 100% !important;
+    height: 0 !important;
+    opacity: 0;
+    overflow: hidden;
+    border-radius: 6px;
+    margin: 0;
+    transition: height 0.45s ease,
+                opacity 0.35s ease 0.1s,
+                margin-top 0.35s ease;
+  }
+
+  .pax-dsa-item.pax-is-active .pax-dsa-img-wrap {
+    height: 220px !important;
+    opacity: 1;
+    margin-top: 16px;
+  }
+
+  .pax-dsa-desc {
+    font-size: 17px;
+    max-width: 100%;
+    margin: 0;
+  }
+
+  .pax-dsa-item.pax-is-active .pax-dsa-desc {
+    margin-top: 14px;
+  }
+}
+
+/* Tablet layout */
+@media (min-width: 769px) and (max-width: 1100px) {
+  .pax-dsa-img-wrap {
+    width: 300px;
+    height: 160px;
+  }
+
+  .pax-dsa-item.pax-is-active .pax-dsa-img-wrap {
+    width: 460px;
+    height: 230px;
+  }
+}
+</style>
+
+<div class="pax-dsa-wrap pax-no-transition" id="paxDsaWrap">
+
+  <div class="pax-dsa-item pax-is-active" tabindex="0" role="button" aria-expanded="true">
+    <div class="pax-dsa-row">
+      <div class="pax-dsa-left">
+        <div class="pax-dsa-top-bar">
+          <div class="pax-dsa-heading">Fillings &amp; Repair</div>
+          <div class="pax-dsa-arrow" aria-hidden="true">+</div>
+        </div>
+        <div class="pax-dsa-desc">Natural-looking restorations that preserve more of your tooth. Restorations that blend seamlessly while conserving healthy tooth structure.</div>
+      </div>
+      <div class="pax-dsa-img-wrap">
+        <img decoding="async" src="/portfolio/dental/wp-content/uploads/2026/06/unsplash_8CGZDqNncAQ.png" alt="Fillings and repair procedure" loading="lazy" />
+      </div>
+    </div>
+  </div>
+
+  <div class="pax-dsa-item" tabindex="0" role="button" aria-expanded="false">
+    <div class="pax-dsa-row">
+      <div class="pax-dsa-left">
+        <div class="pax-dsa-top-bar">
+          <div class="pax-dsa-heading">Whitening</div>
+          <div class="pax-dsa-arrow" aria-hidden="true">+</div>
+        </div>
+        <div class="pax-dsa-desc">Professional whitening treatments tailored to your smile. Fast, effective results that are safe on enamel and long-lasting.</div>
+      </div>
+      <div class="pax-dsa-img-wrap">
+        <img decoding="async" src="/portfolio/dental/wp-content/uploads/2026/06/Group-1321321236.png" alt="Teeth whitening treatment" loading="lazy" />
+      </div>
+    </div>
+  </div>
+
+  <div class="pax-dsa-item" tabindex="0" role="button" aria-expanded="false">
+    <div class="pax-dsa-row">
+      <div class="pax-dsa-left">
+        <div class="pax-dsa-top-bar">
+          <div class="pax-dsa-heading">Oral Surgery</div>
+          <div class="pax-dsa-arrow" aria-hidden="true">+</div>
+        </div>
+        <div class="pax-dsa-desc">Precise surgical procedures performed with care and expertise. From extractions to complex interventions, your comfort comes first.</div>
+      </div>
+      <div class="pax-dsa-img-wrap">
+        <img decoding="async" src="/portfolio/dental/wp-content/uploads/2026/06/unsplash_8CGZDqNncAQ-1.png" alt="Oral surgery procedure" loading="lazy" />
+      </div>
+    </div>
+  </div>
+
+  <div class="pax-dsa-item" tabindex="0" role="button" aria-expanded="false">
+    <div class="pax-dsa-row">
+      <div class="pax-dsa-left">
+        <div class="pax-dsa-top-bar">
+          <div class="pax-dsa-heading">Implants</div>
+          <div class="pax-dsa-arrow" aria-hidden="true">+</div>
+        </div>
+        <div class="pax-dsa-desc">Permanent, natural-feeling tooth replacements anchored directly to the jawbone. Restore your confidence with a solution built to last a lifetime.</div>
+      </div>
+      <div class="pax-dsa-img-wrap">
+        <img decoding="async" src="/portfolio/dental/wp-content/uploads/2026/06/unsplash_8CGZDqNncAQ-2.png" alt="Dental implants" loading="lazy" />
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script type="rocketlazyloadscript">
+(function() {
+  var wrap = document.getElementById('paxDsaWrap');
+  if (!wrap) return;
+
+  var items = wrap.querySelectorAll('.pax-dsa-item');
+  var activeItem = null;
+
+  function activate(item) {
+    if (activeItem && activeItem !== item) {
+      activeItem.classList.remove('pax-is-active');
+      activeItem.setAttribute('aria-expanded', 'false');
+    }
+
+    if (activeItem === item) {
+      item.classList.remove('pax-is-active');
+      item.setAttribute('aria-expanded', 'false');
+      activeItem = null;
+    } else {
+      item.classList.add('pax-is-active');
+      item.setAttribute('aria-expanded', 'true');
+      activeItem = item;
+    }
+  }
+
+  items.forEach(function(item) {
+    item.addEventListener('click', function() {
+      activate(item);
+    });
+
+    item.addEventListener('keydown', function(e) {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        activate(item);
+      }
+    });
+  });
+
+  activeItem = items[0];
+
+  requestAnimationFrame(function() {
+    requestAnimationFrame(function() {
+      wrap.classList.remove('pax-no-transition');
+    });
+  });
+})();
+</script>				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-e5c46cd e-flex e-con-boxed e-con e-parent" data-id="e5c46cd" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-7ca085f e-con-full e-flex elementor-invisible e-con e-child" data-id="7ca085f" data-element_type="container" data-e-type="container" data-settings="{&quot;animation&quot;:&quot;fadeIn&quot;}">
+				<div class="elementor-element elementor-element-eb779ab elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="eb779ab" data-element_type="widget" data-e-type="widget" data-widget_type="icon-list.default">
+							<ul class="elementor-icon-list-items">
+							<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg aria-hidden="true" class="e-font-icon-svg e-fas-circle" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M256 8C119 8 8 119 8 256s111 248 248 248 248-111 248-248S393 8 256 8z"></path></svg>						</span>
+										<span class="elementor-icon-list-text">Meet The Team</span>
+									</li>
+						</ul>
+						</div>
+				<div class="elementor-element elementor-element-64b87e6 elementor-widget-mobile__width-initial elementor-widget elementor-widget-text-editor" data-id="64b87e6" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>people, who know teeth</p>								</div>
+				</div>
+				<div class="elementor-element elementor-element-bc5799b elementor-invisible elementor-widget elementor-widget-heading" data-id="bc5799b" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;fadeIn&quot;}" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Your smile is in <br><span class="wht">Good  Hands.</span></h2>				</div>
+				<div class="elementor-element elementor-element-4435b1c elementor-arrows-position-inside elementor-widget elementor-widget-n-carousel" data-id="4435b1c" data-element_type="widget" data-e-type="widget" data-settings="{&quot;carousel_items&quot;:[{&quot;slide_title&quot;:&quot;Slide #1&quot;,&quot;_id&quot;:&quot;6ea0954&quot;},{&quot;slide_title&quot;:&quot;Slide #1&quot;,&quot;_id&quot;:&quot;90e167d&quot;},{&quot;slide_title&quot;:&quot;Slide #1&quot;,&quot;_id&quot;:&quot;f2cc197&quot;},{&quot;slide_title&quot;:&quot;Slide #1&quot;,&quot;_id&quot;:&quot;79b34b0&quot;}],&quot;slides_to_show&quot;:&quot;4&quot;,&quot;slides_to_scroll&quot;:&quot;1&quot;,&quot;motion_fx_motion_fx_scrolling&quot;:&quot;yes&quot;,&quot;motion_fx_translateX_effect&quot;:&quot;yes&quot;,&quot;motion_fx_scale_effect&quot;:&quot;yes&quot;,&quot;motion_fx_scale_speed&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:2,&quot;sizes&quot;:[]},&quot;slides_to_show_tablet&quot;:&quot;2&quot;,&quot;slides_to_show_mobile&quot;:&quot;1&quot;,&quot;autoplay&quot;:&quot;yes&quot;,&quot;autoplay_speed&quot;:5000,&quot;pause_on_hover&quot;:&quot;yes&quot;,&quot;pause_on_interaction&quot;:&quot;yes&quot;,&quot;infinite&quot;:&quot;yes&quot;,&quot;speed&quot;:500,&quot;offset_sides&quot;:&quot;none&quot;,&quot;arrows&quot;:&quot;yes&quot;,&quot;image_spacing_custom&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:10,&quot;sizes&quot;:[]},&quot;image_spacing_custom_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;image_spacing_custom_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;motion_fx_translateX_speed&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:4,&quot;sizes&quot;:[]},&quot;motion_fx_translateX_affectedRange&quot;:{&quot;unit&quot;:&quot;%&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:{&quot;start&quot;:0,&quot;end&quot;:100}},&quot;motion_fx_scale_direction&quot;:&quot;out-in&quot;,&quot;motion_fx_scale_range&quot;:{&quot;unit&quot;:&quot;%&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:{&quot;start&quot;:20,&quot;end&quot;:80}},&quot;motion_fx_devices&quot;:[&quot;desktop&quot;,&quot;tablet&quot;,&quot;mobile&quot;]}" data-widget_type="nested-carousel.default">
+							<div class="e-n-carousel swiper" role="region" aria-roledescription="carousel" aria-label="Carousel" dir="ltr">
+			<div class="swiper-wrapper" aria-live="off">
+										<div class="swiper-slide" data-slide="1" role="group" aria-roledescription="slide" aria-label="1 of 4">
+							<div class="elementor-element elementor-element-6aaddef e-flex e-con-boxed e-con e-child" data-id="6aaddef" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-5e3954b elementor-widget elementor-widget-image" data-id="5e3954b" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img decoding="async" width="289" height="305" src="/portfolio/dental/wp-content/uploads/2026/06/ChatGPT-Image-Jun-23-2026-11_52_31-AM-1.png" class="attachment-large size-large wp-image-88" alt="" srcset="/portfolio/dental/wp-content/uploads/2026/06/ChatGPT-Image-Jun-23-2026-11_52_31-AM-1.png 289w, /portfolio/dental/wp-content/uploads/2026/06/ChatGPT-Image-Jun-23-2026-11_52_31-AM-1-284x300.png 284w" sizes="(max-width: 289px) 100vw, 289px" />															</div>
+				<div class="elementor-element elementor-element-4195123 elementor-widget elementor-widget-image-box" data-id="4195123" data-element_type="widget" data-e-type="widget" data-widget_type="image-box.default">
+					<div class="elementor-image-box-wrapper"><div class="elementor-image-box-content"><h3 class="elementor-image-box-title">Dr. Maya Chen</h3><p class="elementor-image-box-description">Cosmetic &amp; restorative</p></div></div>				</div>
+					</div>
+				</div>
+								</div>
+											<div class="swiper-slide" data-slide="2" role="group" aria-roledescription="slide" aria-label="2 of 4">
+							<div class="elementor-element elementor-element-262e4b5 e-flex e-con-boxed e-con e-child" data-id="262e4b5" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-3a65ac5 elementor-widget elementor-widget-image" data-id="3a65ac5" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img loading="lazy" decoding="async" width="289" height="305" src="/portfolio/dental/wp-content/uploads/2026/06/ChatGPT-Image-Jun-23-2026-11_52_31-AM-1-1.png" class="attachment-large size-large wp-image-87" alt="" srcset="/portfolio/dental/wp-content/uploads/2026/06/ChatGPT-Image-Jun-23-2026-11_52_31-AM-1-1.png 289w, /portfolio/dental/wp-content/uploads/2026/06/ChatGPT-Image-Jun-23-2026-11_52_31-AM-1-1-284x300.png 284w" sizes="(max-width: 289px) 100vw, 289px" />															</div>
+				<div class="elementor-element elementor-element-97e156c elementor-widget elementor-widget-image-box" data-id="97e156c" data-element_type="widget" data-e-type="widget" data-widget_type="image-box.default">
+					<div class="elementor-image-box-wrapper"><div class="elementor-image-box-content"><h3 class="elementor-image-box-title">Dr. Noah Williams</h3><p class="elementor-image-box-description">Family &amp; pediatric</p></div></div>				</div>
+					</div>
+				</div>
+								</div>
+											<div class="swiper-slide" data-slide="3" role="group" aria-roledescription="slide" aria-label="3 of 4">
+							<div class="elementor-element elementor-element-8f56c08 e-flex e-con-boxed e-con e-child" data-id="8f56c08" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-0a42846 elementor-widget elementor-widget-image" data-id="0a42846" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img loading="lazy" decoding="async" width="289" height="305" src="/portfolio/dental/wp-content/uploads/2026/06/ChatGPT-Image-Jun-23-2026-11_52_31-AM-1-2.png" class="attachment-large size-large wp-image-86" alt="" srcset="/portfolio/dental/wp-content/uploads/2026/06/ChatGPT-Image-Jun-23-2026-11_52_31-AM-1-2.png 289w, /portfolio/dental/wp-content/uploads/2026/06/ChatGPT-Image-Jun-23-2026-11_52_31-AM-1-2-284x300.png 284w" sizes="(max-width: 289px) 100vw, 289px" />															</div>
+				<div class="elementor-element elementor-element-aa20074 elementor-widget elementor-widget-image-box" data-id="aa20074" data-element_type="widget" data-e-type="widget" data-widget_type="image-box.default">
+					<div class="elementor-image-box-wrapper"><div class="elementor-image-box-content"><h3 class="elementor-image-box-title">Dr. Lena Ortiz</h3><p class="elementor-image-box-description">Family &amp; pediatric</p></div></div>				</div>
+					</div>
+				</div>
+								</div>
+											<div class="swiper-slide" data-slide="4" role="group" aria-roledescription="slide" aria-label="4 of 4">
+							<div class="elementor-element elementor-element-fe65bc9 e-flex e-con-boxed e-con e-child" data-id="fe65bc9" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-7722c6b elementor-widget elementor-widget-image" data-id="7722c6b" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img loading="lazy" decoding="async" width="289" height="305" src="/portfolio/dental/wp-content/uploads/2026/06/ChatGPT-Image-Jun-23-2026-11_52_31-AM-1-3.png" class="attachment-large size-large wp-image-85" alt="" srcset="/portfolio/dental/wp-content/uploads/2026/06/ChatGPT-Image-Jun-23-2026-11_52_31-AM-1-3.png 289w, /portfolio/dental/wp-content/uploads/2026/06/ChatGPT-Image-Jun-23-2026-11_52_31-AM-1-3-284x300.png 284w" sizes="(max-width: 289px) 100vw, 289px" />															</div>
+				<div class="elementor-element elementor-element-ad01a1d elementor-widget elementor-widget-image-box" data-id="ad01a1d" data-element_type="widget" data-e-type="widget" data-widget_type="image-box.default">
+					<div class="elementor-image-box-wrapper"><div class="elementor-image-box-content"><h3 class="elementor-image-box-title">Dr. Jamie Brooks</h3><p class="elementor-image-box-description">Preventive care</p></div></div>				</div>
+					</div>
+				</div>
+								</div>
+								</div>
+		</div>
+					<div class="elementor-swiper-button elementor-swiper-button-prev" role="button" tabindex="0" aria-label="Previous">
+				<svg aria-hidden="true" class="e-font-icon-svg e-fas-arrow-left" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M257.5 445.1l-22.2 22.2c-9.4 9.4-24.6 9.4-33.9 0L7 273c-9.4-9.4-9.4-24.6 0-33.9L201.4 44.7c9.4-9.4 24.6-9.4 33.9 0l22.2 22.2c9.5 9.5 9.3 25-.4 34.3L136.6 216H424c13.3 0 24 10.7 24 24v32c0 13.3-10.7 24-24 24H136.6l120.5 114.8c9.8 9.3 10 24.8.4 34.3z"></path></svg>			</div>
+			<div class="elementor-swiper-button elementor-swiper-button-next" role="button" tabindex="0" aria-label="Next">
+				<svg aria-hidden="true" class="e-font-icon-svg e-fas-arrow-right" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M190.5 66.9l22.2-22.2c9.4-9.4 24.6-9.4 33.9 0L441 239c9.4 9.4 9.4 24.6 0 33.9L246.6 467.3c-9.4 9.4-24.6 9.4-33.9 0l-22.2-22.2c-9.5-9.5-9.3-25 .4-34.3L311.4 296H24c-13.3 0-24-10.7-24-24v-32c0-13.3 10.7-24 24-24h287.4L190.9 101.2c-9.8-9.3-10-24.8-.4-34.3z"></path></svg>			</div>
+						</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-0885225 e-flex e-con-boxed e-con e-parent" data-id="0885225" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-dac3707 e-con-full elementor-hidden-mobile e-flex elementor-invisible e-con e-child" data-id="dac3707" data-element_type="container" data-e-type="container" data-settings="{&quot;animation&quot;:&quot;fadeIn&quot;}">
+				<div class="elementor-element elementor-element-47c74ae elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="47c74ae" data-element_type="widget" data-e-type="widget" data-widget_type="icon-list.default">
+							<ul class="elementor-icon-list-items">
+							<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg aria-hidden="true" class="e-font-icon-svg e-fas-circle" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M256 8C119 8 8 119 8 256s111 248 248 248 248-111 248-248S393 8 256 8z"></path></svg>						</span>
+										<span class="elementor-icon-list-text">Complimentary consultation</span>
+									</li>
+						</ul>
+						</div>
+				<div class="elementor-element elementor-element-574e454 elementor-widget elementor-widget-text-editor" data-id="574e454" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>Thoughtful treatment, modern technology, and a team<br />that really listens.</p>								</div>
+				</div>
+		<div class="elementor-element elementor-element-b5cc2ec e-con-full e-flex e-con e-child" data-id="b5cc2ec" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-40e9f9b e-con-full e-flex elementor-invisible e-con e-child" data-id="40e9f9b" data-element_type="container" data-e-type="container" data-settings="{&quot;animation&quot;:&quot;fadeIn&quot;}">
+				<div class="elementor-element elementor-element-b0ed342 elementor-hidden-desktop elementor-hidden-tablet elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="b0ed342" data-element_type="widget" data-e-type="widget" data-widget_type="icon-list.default">
+							<ul class="elementor-icon-list-items">
+							<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg aria-hidden="true" class="e-font-icon-svg e-fas-circle" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M256 8C119 8 8 119 8 256s111 248 248 248 248-111 248-248S393 8 256 8z"></path></svg>						</span>
+										<span class="elementor-icon-list-text">Complimentary consultation</span>
+									</li>
+						</ul>
+						</div>
+				<div class="elementor-element elementor-element-bed2cb9 elementor-widget elementor-widget-heading" data-id="bed2cb9" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Questions first. <br><span class="lime-green">Treatment later.</span></h2>				</div>
+				<div class="elementor-element elementor-element-b9d2090 elementor-widget__width-initial elementor-widget-mobile__width-inherit elementor-widget elementor-widget-text-editor" data-id="b9d2090" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>Meet a dentist, talk through what is bothering you, and leave with a clear plan. A consultation is a conversations not a commitment.</p>								</div>
+				<div class="elementor-element elementor-element-8f199b8 elementor-widget elementor-widget-html" data-id="8f199b8" data-element_type="widget" data-e-type="widget" data-widget_type="html.default">
+					<!-- Request a Visit Button -->
+<style>
+  .rvb-visit-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    padding: 10px 10px 10px 24px;
+    background: #D7FF38;
+    border-radius: 50px;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    position: relative;
+    overflow: hidden;
+    transition: background 0.4s ease;
+  }
+  .rvb-visit-btn::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: #B9A3E6;
+    border-radius: 50px;
+    transform: scaleX(0);
+    transform-origin: left center;
+    transition: transform 0.45s cubic-bezier(0.4, 0, 0.2, 1);
+    z-index: 0;
+  }
+  .rvb-visit-btn:hover::before {
+    transform: scaleX(1);
+  }
+  .rvb-visit-btn__text {
+    font-size: 15px;
+    font-weight: 600;
+    color: #241C19;
+    letter-spacing: 0.01em;
+    position: relative;
+    z-index: 1;
+    white-space: nowrap;
+    transition: color 0.3s ease;
+  }
+  .rvb-visit-btn__icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: #241C19;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 1;
+    flex-shrink: 0;
+    transition: background 0.4s ease;
+    overflow: hidden;
+  }
+  .rvb-visit-btn__icon::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    background: #ffffff;
+    transform: scale(0);
+    transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    z-index: 0;
+  }
+  .rvb-visit-btn:hover .rvb-visit-btn__icon::before {
+    transform: scale(1);
+  }
+  .rvb-visit-btn__arrow-default,
+  .rvb-visit-btn__arrow-hover {
+    position: absolute;
+    z-index: 1;
+    transition: opacity 0.3s ease, transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  .rvb-visit-btn__arrow-default {
+    opacity: 1;
+    transform: translate(0, 0);
+  }
+  .rvb-visit-btn__arrow-hover {
+    opacity: 0;
+    transform: translate(-6px, 6px);
+  }
+  .rvb-visit-btn:hover .rvb-visit-btn__arrow-default {
+    opacity: 0;
+    transform: translate(6px, -6px);
+  }
+  .rvb-visit-btn:hover .rvb-visit-btn__arrow-hover {
+    opacity: 1;
+    transform: translate(0, 0);
+  }
+  .rvb-visit-btn:hover .rvb-visit-btn__icon {
+    background: transparent;
+  }
+</style>
+
+<a href="#" class="rvb-visit-btn" aria-label="Request a visit">
+  <span class="rvb-visit-btn__text">Book Your Appointment</span>
+  <span class="rvb-visit-btn__icon" aria-hidden="true">
+    <!-- Default arrow (white on orange) -->
+    <svg class="rvb-visit-btn__arrow-default" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="7" y1="17" x2="17" y2="7"></line>
+      <polyline points="7 7 17 7 17 17"></polyline>
+    </svg>
+    <!-- Hover arrow (orange on white) -->
+    <svg class="rvb-visit-btn__arrow-hover" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#241C19" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="7" y1="17" x2="17" y2="7"></line>
+      <polyline points="7 7 17 7 17 17"></polyline>
+    </svg>
+  </span>
+</a>				</div>
+				</div>
+		<div class="elementor-element elementor-element-ec667c8 e-con-full e-flex e-con e-child" data-id="ec667c8" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-01638c2 elementor-invisible elementor-widget elementor-widget-image" data-id="01638c2" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;bounceIn&quot;}" data-widget_type="image.default">
+															<img loading="lazy" decoding="async" width="502" height="740" src="/portfolio/dental/wp-content/uploads/2026/06/Group-1321321208.png" class="attachment-large size-large wp-image-102" alt="" srcset="/portfolio/dental/wp-content/uploads/2026/06/Group-1321321208.png 502w, /portfolio/dental/wp-content/uploads/2026/06/Group-1321321208-204x300.png 204w" sizes="(max-width: 502px) 100vw, 502px" />															</div>
+				<div class="elementor-element elementor-element-8ea896d elementor-absolute elementor-widget-mobile__width-initial elementor-widget__width-initial e-transform elementor-invisible elementor-widget elementor-widget-image" data-id="8ea896d" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_position&quot;:&quot;absolute&quot;,&quot;motion_fx_motion_fx_scrolling&quot;:&quot;yes&quot;,&quot;motion_fx_rotateZ_effect&quot;:&quot;yes&quot;,&quot;motion_fx_rotateZ_speed&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:2.3,&quot;sizes&quot;:[]},&quot;motion_fx_rotateZ_affectedRange&quot;:{&quot;unit&quot;:&quot;%&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:{&quot;start&quot;:14,&quot;end&quot;:85}},&quot;_animation&quot;:&quot;bounceIn&quot;,&quot;_transform_rotateZ_effect_hover&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:179,&quot;sizes&quot;:[]},&quot;motion_fx_devices&quot;:[&quot;desktop&quot;,&quot;tablet&quot;,&quot;mobile&quot;],&quot;_transform_rotateZ_effect_hover_tablet&quot;:{&quot;unit&quot;:&quot;deg&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_rotateZ_effect_hover_mobile&quot;:{&quot;unit&quot;:&quot;deg&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]}}" data-widget_type="image.default">
+															<img loading="lazy" decoding="async" width="202" height="202" src="/portfolio/dental/wp-content/uploads/2026/06/Group-1321321206-e1782562221289.png" class="elementor-animation-bounce-in attachment-large size-large wp-image-103" alt="" srcset="/portfolio/dental/wp-content/uploads/2026/06/Group-1321321206-e1782562221289.png 202w, /portfolio/dental/wp-content/uploads/2026/06/Group-1321321206-e1782562221289-150x150.png 150w" sizes="(max-width: 202px) 100vw, 202px" />															</div>
+				</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-717aa22 e-flex e-con-boxed elementor-invisible e-con e-parent" data-id="717aa22" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;animation&quot;:&quot;fadeIn&quot;}">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-70e2ed5 elementor-invisible elementor-widget elementor-widget-heading" data-id="70e2ed5" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;fadeIn&quot;}" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Dentistry for <br><span class="dark-pur">real life.</span></h2>				</div>
+		<div class="elementor-element elementor-element-7384492 e-con-full e-grid e-con e-child" data-id="7384492" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-f2aec40 e-con-full real-life  e-transform e-flex e-con e-child" data-id="f2aec40" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;_transform_translateY_effect_hover&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:-15,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_hover&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_hover_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_hover_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_hover_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_hover_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]}}">
+				<div class="elementor-element elementor-element-18cd178 img-real elementor-invisible elementor-widget elementor-widget-image" data-id="18cd178" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;bounce&quot;,&quot;motion_fx_motion_fx_scrolling&quot;:&quot;yes&quot;,&quot;motion_fx_devices&quot;:[&quot;desktop&quot;,&quot;tablet&quot;,&quot;mobile&quot;]}" data-widget_type="image.default">
+															<img loading="lazy" decoding="async" width="300" height="294" src="/portfolio/dental/wp-content/uploads/2026/06/Mask-group-9.png" class="attachment-large size-large wp-image-108" alt="" />															</div>
+				<div class="elementor-element elementor-element-3ef156f elementor-widget elementor-widget-image-box" data-id="3ef156f" data-element_type="widget" data-e-type="widget" data-widget_type="image-box.default">
+					<div class="elementor-image-box-wrapper"><div class="elementor-image-box-content"><h3 class="elementor-image-box-title">Kids</h3><p class="elementor-image-box-description">Gentle first visits and happy habits, without the scary stuff.</p></div></div>				</div>
+				</div>
+		<div class="elementor-element elementor-element-e318c13 e-con-full real-life e-transform e-flex e-con e-child" data-id="e318c13" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;_transform_translateY_effect_hover&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:-15,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_hover&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_hover_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_hover_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_hover_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_hover_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]}}">
+				<div class="elementor-element elementor-element-a41696b img-real elementor-invisible elementor-widget elementor-widget-image" data-id="a41696b" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;bounce&quot;}" data-widget_type="image.default">
+															<img loading="lazy" decoding="async" width="282" height="291" src="/portfolio/dental/wp-content/uploads/2026/06/Mask-group-10.png" class="attachment-large size-large wp-image-110" alt="" />															</div>
+				<div class="elementor-element elementor-element-1cd142d elementor-widget elementor-widget-image-box" data-id="1cd142d" data-element_type="widget" data-e-type="widget" data-widget_type="image-box.default">
+					<div class="elementor-image-box-wrapper"><div class="elementor-image-box-content"><h3 class="elementor-image-box-title">Teenage</h3><p class="elementor-image-box-description">Flexible care that fits school, sports, braces, and busy lives</p></div></div>				</div>
+				</div>
+		<div class="elementor-element elementor-element-ce225e3 e-con-full real-life e-transform e-flex e-con e-child" data-id="ce225e3" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;_transform_translateY_effect_hover&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:-15,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_hover&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_hover_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_hover_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_hover_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_hover_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]}}">
+				<div class="elementor-element elementor-element-d294a9e img-real elementor-invisible elementor-widget elementor-widget-image" data-id="d294a9e" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;bounce&quot;}" data-widget_type="image.default">
+															<img loading="lazy" decoding="async" width="305" height="282" src="/portfolio/dental/wp-content/uploads/2026/06/Untitled-design-40-1-1.png" class="attachment-large size-large wp-image-112" alt="" srcset="/portfolio/dental/wp-content/uploads/2026/06/Untitled-design-40-1-1.png 305w, /portfolio/dental/wp-content/uploads/2026/06/Untitled-design-40-1-1-300x277.png 300w" sizes="(max-width: 305px) 100vw, 305px" />															</div>
+				<div class="elementor-element elementor-element-0653b60 elementor-widget elementor-widget-image-box" data-id="0653b60" data-element_type="widget" data-e-type="widget" data-widget_type="image-box.default">
+					<div class="elementor-image-box-wrapper"><div class="elementor-image-box-content"><h3 class="elementor-image-box-title">Adult</h3><p class="elementor-image-box-description">Prevention, repair, and confidence-building care at every age.</p></div></div>				</div>
+				</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-f54c005 e-flex e-con-boxed e-con e-parent" data-id="f54c005" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-9dfc306 e-con-full e-flex elementor-invisible e-con e-child" data-id="9dfc306" data-element_type="container" data-e-type="container" data-settings="{&quot;animation&quot;:&quot;fadeIn&quot;}">
+				<div class="elementor-element elementor-element-5c01518 elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="5c01518" data-element_type="widget" data-e-type="widget" data-widget_type="icon-list.default">
+							<ul class="elementor-icon-list-items">
+							<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg aria-hidden="true" class="e-font-icon-svg e-fas-circle" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M256 8C119 8 8 119 8 256s111 248 248 248 248-111 248-248S393 8 256 8z"></path></svg>						</span>
+										<span class="elementor-icon-list-text">Patient Notes</span>
+									</li>
+						</ul>
+						</div>
+				<div class="elementor-element elementor-element-474e80e elementor-widget-mobile__width-initial elementor-widget elementor-widget-text-editor" data-id="474e80e" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>Kind words, real visits</p>								</div>
+				</div>
+				<div class="elementor-element elementor-element-732f971 elementor-invisible elementor-widget elementor-widget-heading" data-id="732f971" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;fadeIn&quot;}" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">1800+<span class="blk">  Reasons  to</span>
+ <br><span class="dark-pur">Smile.</span></h2>				</div>
+		<div class="elementor-element elementor-element-85b0117 e-con-full e-grid e-con e-child" data-id="85b0117" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-0bbd11f e-con-full e-flex e-con e-child" data-id="0bbd11f" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+				<div class="elementor-element elementor-element-08188cd elementor-widget__width-auto elementor-widget elementor-widget-heading" data-id="08188cd" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<p class="elementor-heading-title elementor-size-default">Dentistry</p>				</div>
+				<div class="elementor-element elementor-element-dfe4f43 elementor-widget elementor-widget-image-box" data-id="dfe4f43" data-element_type="widget" data-e-type="widget" data-widget_type="image-box.default">
+					<div class="elementor-image-box-wrapper"><div class="elementor-image-box-content"><h3 class="elementor-image-box-title">I was nervous about getting a root canal, but Dr. Sarah at</h3><p class="elementor-image-box-description">Dr. Sarah is professional, gentle, and highly skilled. She made my treatment smooth and stress-free. </p></div></div>				</div>
+		<div class="elementor-element elementor-element-3aba44b e-con-full e-flex e-con e-child" data-id="3aba44b" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-d352be3 e-con-full e-flex e-con e-child" data-id="d352be3" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-4d07616 elementor-widget elementor-widget-image" data-id="4d07616" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img loading="lazy" decoding="async" width="38" height="38" src="/portfolio/dental/wp-content/uploads/2026/06/Background.png" class="attachment-large size-large wp-image-116" alt="" />															</div>
+				<div class="elementor-element elementor-element-8be869e elementor-widget elementor-widget-image-box" data-id="8be869e" data-element_type="widget" data-e-type="widget" data-widget_type="image-box.default">
+					<div class="elementor-image-box-wrapper"><div class="elementor-image-box-content"><h3 class="elementor-image-box-title">Sam K.</h3><p class="elementor-image-box-description">Verified patient. Whitening</p></div></div>				</div>
+				</div>
+				<div class="elementor-element elementor-element-d7c1352 elementor-widget elementor-widget-rating" data-id="d7c1352" data-element_type="widget" data-e-type="widget" data-widget_type="rating.default">
+							<div class="e-rating" itemtype="https://schema.org/Rating" itemscope="" itemprop="reviewRating">
+			<meta itemprop="worstRating" content="0">
+			<meta itemprop="bestRating" content="5">
+			<div class="e-rating-wrapper" itemprop="ratingValue" content="5" role="img" aria-label="Rated 5 out of 5">
+							<div class="e-icon">
+				<div class="e-icon-wrapper e-icon-marked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+				<div class="e-icon-wrapper e-icon-unmarked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+			</div>
+						<div class="e-icon">
+				<div class="e-icon-wrapper e-icon-marked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+				<div class="e-icon-wrapper e-icon-unmarked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+			</div>
+						<div class="e-icon">
+				<div class="e-icon-wrapper e-icon-marked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+				<div class="e-icon-wrapper e-icon-unmarked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+			</div>
+						<div class="e-icon">
+				<div class="e-icon-wrapper e-icon-marked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+				<div class="e-icon-wrapper e-icon-unmarked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+			</div>
+						<div class="e-icon">
+				<div class="e-icon-wrapper e-icon-marked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+				<div class="e-icon-wrapper e-icon-unmarked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+			</div>
+						</div>
+		</div>
+						</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-3ef74a1 e-con-full e-flex e-con e-child" data-id="3ef74a1" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+				<div class="elementor-element elementor-element-a85102d elementor-widget__width-auto elementor-widget elementor-widget-heading" data-id="a85102d" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<p class="elementor-heading-title elementor-size-default">Orthodontics</p>				</div>
+				<div class="elementor-element elementor-element-4b61081 elementor-widget elementor-widget-image-box" data-id="4b61081" data-element_type="widget" data-e-type="widget" data-widget_type="image-box.default">
+					<div class="elementor-image-box-wrapper"><div class="elementor-image-box-content"><h3 class="elementor-image-box-title">Excellent Orthodontic Experience, Great Care and Amazing Results</h3><p class="elementor-image-box-description">I had an excellent experience with my orthodontic treatment at Smile Growth. Dr. Sarah was patient,</p></div></div>				</div>
+		<div class="elementor-element elementor-element-c6f6c54 e-con-full e-flex e-con e-child" data-id="c6f6c54" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-4aaf2da e-con-full e-flex e-con e-child" data-id="4aaf2da" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-f63e76e elementor-widget elementor-widget-image" data-id="f63e76e" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img loading="lazy" decoding="async" width="38" height="38" src="/portfolio/dental/wp-content/uploads/2026/06/Background.png" class="attachment-large size-large wp-image-116" alt="" />															</div>
+				<div class="elementor-element elementor-element-82d5402 elementor-widget elementor-widget-image-box" data-id="82d5402" data-element_type="widget" data-e-type="widget" data-widget_type="image-box.default">
+					<div class="elementor-image-box-wrapper"><div class="elementor-image-box-content"><h3 class="elementor-image-box-title">Jordan L.</h3><p class="elementor-image-box-description">Verified patient· Whitening</p></div></div>				</div>
+				</div>
+				<div class="elementor-element elementor-element-3c699a6 elementor-widget elementor-widget-rating" data-id="3c699a6" data-element_type="widget" data-e-type="widget" data-widget_type="rating.default">
+							<div class="e-rating" itemtype="https://schema.org/Rating" itemscope="" itemprop="reviewRating">
+			<meta itemprop="worstRating" content="0">
+			<meta itemprop="bestRating" content="5">
+			<div class="e-rating-wrapper" itemprop="ratingValue" content="5" role="img" aria-label="Rated 5 out of 5">
+							<div class="e-icon">
+				<div class="e-icon-wrapper e-icon-marked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+				<div class="e-icon-wrapper e-icon-unmarked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+			</div>
+						<div class="e-icon">
+				<div class="e-icon-wrapper e-icon-marked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+				<div class="e-icon-wrapper e-icon-unmarked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+			</div>
+						<div class="e-icon">
+				<div class="e-icon-wrapper e-icon-marked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+				<div class="e-icon-wrapper e-icon-unmarked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+			</div>
+						<div class="e-icon">
+				<div class="e-icon-wrapper e-icon-marked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+				<div class="e-icon-wrapper e-icon-unmarked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+			</div>
+						<div class="e-icon">
+				<div class="e-icon-wrapper e-icon-marked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+				<div class="e-icon-wrapper e-icon-unmarked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+			</div>
+						</div>
+		</div>
+						</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-0c149e5 e-con-full e-flex e-con e-child" data-id="0c149e5" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+				<div class="elementor-element elementor-element-d53cc16 elementor-widget__width-auto elementor-widget elementor-widget-heading" data-id="d53cc16" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<p class="elementor-heading-title elementor-size-default">Dentistry</p>				</div>
+				<div class="elementor-element elementor-element-f03388c elementor-widget elementor-widget-image-box" data-id="f03388c" data-element_type="widget" data-e-type="widget" data-widget_type="image-box.default">
+					<div class="elementor-image-box-wrapper"><div class="elementor-image-box-content"><h3 class="elementor-image-box-title">I was nervous about getting a root canal, but Dr. Sarah at</h3><p class="elementor-image-box-description">Dr. Sarah is professional, gentle, and highly skilled. She made my treatment smooth and stress-free. </p></div></div>				</div>
+		<div class="elementor-element elementor-element-242e67e e-con-full e-flex e-con e-child" data-id="242e67e" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-ad374e8 e-con-full e-flex e-con e-child" data-id="ad374e8" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-63b603b elementor-widget elementor-widget-image" data-id="63b603b" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img loading="lazy" decoding="async" width="38" height="38" src="/portfolio/dental/wp-content/uploads/2026/06/Background.png" class="attachment-large size-large wp-image-116" alt="" />															</div>
+				<div class="elementor-element elementor-element-6373523 elementor-widget elementor-widget-image-box" data-id="6373523" data-element_type="widget" data-e-type="widget" data-widget_type="image-box.default">
+					<div class="elementor-image-box-wrapper"><div class="elementor-image-box-content"><h3 class="elementor-image-box-title">Karan N.</h3><p class="elementor-image-box-description">Verified patient. Whitening</p></div></div>				</div>
+				</div>
+				<div class="elementor-element elementor-element-37c2350 elementor-widget elementor-widget-rating" data-id="37c2350" data-element_type="widget" data-e-type="widget" data-widget_type="rating.default">
+							<div class="e-rating" itemtype="https://schema.org/Rating" itemscope="" itemprop="reviewRating">
+			<meta itemprop="worstRating" content="0">
+			<meta itemprop="bestRating" content="5">
+			<div class="e-rating-wrapper" itemprop="ratingValue" content="5" role="img" aria-label="Rated 5 out of 5">
+							<div class="e-icon">
+				<div class="e-icon-wrapper e-icon-marked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+				<div class="e-icon-wrapper e-icon-unmarked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+			</div>
+						<div class="e-icon">
+				<div class="e-icon-wrapper e-icon-marked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+				<div class="e-icon-wrapper e-icon-unmarked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+			</div>
+						<div class="e-icon">
+				<div class="e-icon-wrapper e-icon-marked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+				<div class="e-icon-wrapper e-icon-unmarked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+			</div>
+						<div class="e-icon">
+				<div class="e-icon-wrapper e-icon-marked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+				<div class="e-icon-wrapper e-icon-unmarked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+			</div>
+						<div class="e-icon">
+				<div class="e-icon-wrapper e-icon-marked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+				<div class="e-icon-wrapper e-icon-unmarked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+			</div>
+						</div>
+		</div>
+						</div>
+				</div>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-4897904 elementor-hidden-desktop elementor-hidden-tablet elementor-hidden-mobile elementor-arrows-position-inside elementor-widget elementor-widget-n-carousel" data-id="4897904" data-element_type="widget" data-e-type="widget" data-settings="{&quot;carousel_items&quot;:[{&quot;slide_title&quot;:&quot;Slide #1&quot;,&quot;_id&quot;:&quot;b980ffd&quot;},{&quot;slide_title&quot;:&quot;Slide #1&quot;,&quot;_id&quot;:&quot;54a9e39&quot;},{&quot;slide_title&quot;:&quot;Slide #1&quot;,&quot;_id&quot;:&quot;34790cc&quot;},{&quot;slide_title&quot;:&quot;Slide #1&quot;,&quot;_id&quot;:&quot;55f8eb9&quot;}],&quot;slides_to_show_tablet&quot;:&quot;2&quot;,&quot;slides_to_show_mobile&quot;:&quot;1&quot;,&quot;autoplay&quot;:&quot;yes&quot;,&quot;autoplay_speed&quot;:5000,&quot;pause_on_hover&quot;:&quot;yes&quot;,&quot;pause_on_interaction&quot;:&quot;yes&quot;,&quot;infinite&quot;:&quot;yes&quot;,&quot;speed&quot;:500,&quot;offset_sides&quot;:&quot;none&quot;,&quot;arrows&quot;:&quot;yes&quot;,&quot;image_spacing_custom&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:10,&quot;sizes&quot;:[]},&quot;image_spacing_custom_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;image_spacing_custom_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]}}" data-widget_type="nested-carousel.default">
+							<div class="e-n-carousel swiper" role="region" aria-roledescription="carousel" aria-label="Carousel" dir="ltr">
+			<div class="swiper-wrapper" aria-live="off">
+										<div class="swiper-slide" data-slide="1" role="group" aria-roledescription="slide" aria-label="1 of 4">
+							<div class="elementor-element elementor-element-63924d8 e-flex e-con-boxed e-con e-child" data-id="63924d8" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-6e9e17a e-con-full e-flex e-con e-child" data-id="6e9e17a" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+				<div class="elementor-element elementor-element-ee94b79 elementor-widget__width-auto elementor-widget elementor-widget-heading" data-id="ee94b79" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<p class="elementor-heading-title elementor-size-default">Dentistry</p>				</div>
+				<div class="elementor-element elementor-element-30c350d elementor-widget elementor-widget-image-box" data-id="30c350d" data-element_type="widget" data-e-type="widget" data-widget_type="image-box.default">
+					<div class="elementor-image-box-wrapper"><div class="elementor-image-box-content"><h3 class="elementor-image-box-title">I was nervous about getting a root canal, but Dr. Sarah at</h3><p class="elementor-image-box-description">Dr. Sarah is professional, gentle, and highly skilled. She made my treatment smooth and stress-free. </p></div></div>				</div>
+		<div class="elementor-element elementor-element-a4bd9ba e-con-full e-flex e-con e-child" data-id="a4bd9ba" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-8285212 e-con-full e-flex e-con e-child" data-id="8285212" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-1c07745 elementor-widget elementor-widget-image" data-id="1c07745" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img loading="lazy" decoding="async" width="38" height="38" src="/portfolio/dental/wp-content/uploads/2026/06/Background.png" class="attachment-large size-large wp-image-116" alt="" />															</div>
+				<div class="elementor-element elementor-element-5467e98 elementor-widget elementor-widget-image-box" data-id="5467e98" data-element_type="widget" data-e-type="widget" data-widget_type="image-box.default">
+					<div class="elementor-image-box-wrapper"><div class="elementor-image-box-content"><h3 class="elementor-image-box-title">Sam K.</h3><p class="elementor-image-box-description">Verified patient Â· Whitening</p></div></div>				</div>
+				</div>
+				<div class="elementor-element elementor-element-d944560 elementor-widget elementor-widget-rating" data-id="d944560" data-element_type="widget" data-e-type="widget" data-widget_type="rating.default">
+							<div class="e-rating" itemtype="https://schema.org/Rating" itemscope="" itemprop="reviewRating">
+			<meta itemprop="worstRating" content="0">
+			<meta itemprop="bestRating" content="5">
+			<div class="e-rating-wrapper" itemprop="ratingValue" content="5" role="img" aria-label="Rated 5 out of 5">
+							<div class="e-icon">
+				<div class="e-icon-wrapper e-icon-marked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+				<div class="e-icon-wrapper e-icon-unmarked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+			</div>
+						<div class="e-icon">
+				<div class="e-icon-wrapper e-icon-marked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+				<div class="e-icon-wrapper e-icon-unmarked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+			</div>
+						<div class="e-icon">
+				<div class="e-icon-wrapper e-icon-marked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+				<div class="e-icon-wrapper e-icon-unmarked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+			</div>
+						<div class="e-icon">
+				<div class="e-icon-wrapper e-icon-marked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+				<div class="e-icon-wrapper e-icon-unmarked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+			</div>
+						<div class="e-icon">
+				<div class="e-icon-wrapper e-icon-marked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+				<div class="e-icon-wrapper e-icon-unmarked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+			</div>
+						</div>
+		</div>
+						</div>
+				</div>
+				</div>
+					</div>
+				</div>
+								</div>
+											<div class="swiper-slide" data-slide="2" role="group" aria-roledescription="slide" aria-label="2 of 4">
+							<div class="elementor-element elementor-element-bc46b5b e-flex e-con-boxed e-con e-child" data-id="bc46b5b" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-f1e08b3 e-con-full e-flex e-con e-child" data-id="f1e08b3" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+				<div class="elementor-element elementor-element-d5fd8cc elementor-widget__width-auto elementor-widget elementor-widget-heading" data-id="d5fd8cc" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<p class="elementor-heading-title elementor-size-default">Orthodontics</p>				</div>
+				<div class="elementor-element elementor-element-20394ba elementor-widget elementor-widget-image-box" data-id="20394ba" data-element_type="widget" data-e-type="widget" data-widget_type="image-box.default">
+					<div class="elementor-image-box-wrapper"><div class="elementor-image-box-content"><h3 class="elementor-image-box-title">Excellent Orthodontic Experience, Great Care and Amazing Results</h3><p class="elementor-image-box-description">I had an excellent experience with my orthodontic treatment at Smile Growth. Dr. Sarah was patient,</p></div></div>				</div>
+		<div class="elementor-element elementor-element-364b682 e-con-full e-flex e-con e-child" data-id="364b682" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-0920560 e-con-full e-flex e-con e-child" data-id="0920560" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-98198a7 elementor-widget elementor-widget-image" data-id="98198a7" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img loading="lazy" decoding="async" width="38" height="38" src="/portfolio/dental/wp-content/uploads/2026/06/Background.png" class="attachment-large size-large wp-image-116" alt="" />															</div>
+				<div class="elementor-element elementor-element-ea0a23a elementor-widget elementor-widget-image-box" data-id="ea0a23a" data-element_type="widget" data-e-type="widget" data-widget_type="image-box.default">
+					<div class="elementor-image-box-wrapper"><div class="elementor-image-box-content"><h3 class="elementor-image-box-title">Jordan L.</h3><p class="elementor-image-box-description">Verified patient Â· Whitening</p></div></div>				</div>
+				</div>
+				<div class="elementor-element elementor-element-6206882 elementor-widget elementor-widget-rating" data-id="6206882" data-element_type="widget" data-e-type="widget" data-widget_type="rating.default">
+							<div class="e-rating" itemtype="https://schema.org/Rating" itemscope="" itemprop="reviewRating">
+			<meta itemprop="worstRating" content="0">
+			<meta itemprop="bestRating" content="5">
+			<div class="e-rating-wrapper" itemprop="ratingValue" content="5" role="img" aria-label="Rated 5 out of 5">
+							<div class="e-icon">
+				<div class="e-icon-wrapper e-icon-marked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+				<div class="e-icon-wrapper e-icon-unmarked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+			</div>
+						<div class="e-icon">
+				<div class="e-icon-wrapper e-icon-marked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+				<div class="e-icon-wrapper e-icon-unmarked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+			</div>
+						<div class="e-icon">
+				<div class="e-icon-wrapper e-icon-marked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+				<div class="e-icon-wrapper e-icon-unmarked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+			</div>
+						<div class="e-icon">
+				<div class="e-icon-wrapper e-icon-marked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+				<div class="e-icon-wrapper e-icon-unmarked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+			</div>
+						<div class="e-icon">
+				<div class="e-icon-wrapper e-icon-marked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+				<div class="e-icon-wrapper e-icon-unmarked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+			</div>
+						</div>
+		</div>
+						</div>
+				</div>
+				</div>
+					</div>
+				</div>
+								</div>
+											<div class="swiper-slide" data-slide="3" role="group" aria-roledescription="slide" aria-label="3 of 4">
+							<div class="elementor-element elementor-element-d58c08a e-flex e-con-boxed e-con e-child" data-id="d58c08a" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-374559f e-con-full e-flex e-con e-child" data-id="374559f" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+				<div class="elementor-element elementor-element-046d0d3 elementor-widget__width-auto elementor-widget elementor-widget-heading" data-id="046d0d3" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<p class="elementor-heading-title elementor-size-default">Dentistry</p>				</div>
+				<div class="elementor-element elementor-element-3852791 elementor-widget elementor-widget-image-box" data-id="3852791" data-element_type="widget" data-e-type="widget" data-widget_type="image-box.default">
+					<div class="elementor-image-box-wrapper"><div class="elementor-image-box-content"><h3 class="elementor-image-box-title">I was nervous about getting a root canal, but Dr. Sarah at</h3><p class="elementor-image-box-description">Dr. Sarah is professional, gentle, and highly skilled. She made my treatment smooth and stress-free. </p></div></div>				</div>
+		<div class="elementor-element elementor-element-a1aa9b4 e-con-full e-flex e-con e-child" data-id="a1aa9b4" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-d79aa92 e-con-full e-flex e-con e-child" data-id="d79aa92" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-e095005 elementor-widget elementor-widget-image" data-id="e095005" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img loading="lazy" decoding="async" width="38" height="38" src="/portfolio/dental/wp-content/uploads/2026/06/Background.png" class="attachment-large size-large wp-image-116" alt="" />															</div>
+				<div class="elementor-element elementor-element-dc5d8fd elementor-widget elementor-widget-image-box" data-id="dc5d8fd" data-element_type="widget" data-e-type="widget" data-widget_type="image-box.default">
+					<div class="elementor-image-box-wrapper"><div class="elementor-image-box-content"><h3 class="elementor-image-box-title">Karan N.</h3><p class="elementor-image-box-description">Verified patient Â· Whitening</p></div></div>				</div>
+				</div>
+				<div class="elementor-element elementor-element-030dae0 elementor-widget elementor-widget-rating" data-id="030dae0" data-element_type="widget" data-e-type="widget" data-widget_type="rating.default">
+							<div class="e-rating" itemtype="https://schema.org/Rating" itemscope="" itemprop="reviewRating">
+			<meta itemprop="worstRating" content="0">
+			<meta itemprop="bestRating" content="5">
+			<div class="e-rating-wrapper" itemprop="ratingValue" content="5" role="img" aria-label="Rated 5 out of 5">
+							<div class="e-icon">
+				<div class="e-icon-wrapper e-icon-marked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+				<div class="e-icon-wrapper e-icon-unmarked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+			</div>
+						<div class="e-icon">
+				<div class="e-icon-wrapper e-icon-marked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+				<div class="e-icon-wrapper e-icon-unmarked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+			</div>
+						<div class="e-icon">
+				<div class="e-icon-wrapper e-icon-marked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+				<div class="e-icon-wrapper e-icon-unmarked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+			</div>
+						<div class="e-icon">
+				<div class="e-icon-wrapper e-icon-marked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+				<div class="e-icon-wrapper e-icon-unmarked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+			</div>
+						<div class="e-icon">
+				<div class="e-icon-wrapper e-icon-marked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+				<div class="e-icon-wrapper e-icon-unmarked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+			</div>
+						</div>
+		</div>
+						</div>
+				</div>
+				</div>
+					</div>
+				</div>
+								</div>
+											<div class="swiper-slide" data-slide="4" role="group" aria-roledescription="slide" aria-label="4 of 4">
+							<div class="elementor-element elementor-element-3a14f16 e-flex e-con-boxed e-con e-child" data-id="3a14f16" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-89565dc e-con-full e-flex e-con e-child" data-id="89565dc" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+				<div class="elementor-element elementor-element-870b556 elementor-widget__width-auto elementor-widget elementor-widget-heading" data-id="870b556" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<p class="elementor-heading-title elementor-size-default">Dentistry</p>				</div>
+				<div class="elementor-element elementor-element-b32a348 elementor-widget elementor-widget-image-box" data-id="b32a348" data-element_type="widget" data-e-type="widget" data-widget_type="image-box.default">
+					<div class="elementor-image-box-wrapper"><div class="elementor-image-box-content"><h3 class="elementor-image-box-title">I was nervous about getting a root canal, but Dr. Sarah at</h3><p class="elementor-image-box-description">Dr. Sarah is professional, gentle, and highly skilled. She made my treatment smooth and stress-free. </p></div></div>				</div>
+		<div class="elementor-element elementor-element-dba95f2 e-con-full e-flex e-con e-child" data-id="dba95f2" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-fe4b9b9 e-con-full e-flex e-con e-child" data-id="fe4b9b9" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-fb0e63a elementor-widget elementor-widget-image" data-id="fb0e63a" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img loading="lazy" decoding="async" width="38" height="38" src="/portfolio/dental/wp-content/uploads/2026/06/Background.png" class="attachment-large size-large wp-image-116" alt="" />															</div>
+				<div class="elementor-element elementor-element-0c117c1 elementor-widget elementor-widget-image-box" data-id="0c117c1" data-element_type="widget" data-e-type="widget" data-widget_type="image-box.default">
+					<div class="elementor-image-box-wrapper"><div class="elementor-image-box-content"><h3 class="elementor-image-box-title">Karan N.</h3><p class="elementor-image-box-description">Verified patient Â· Whitening</p></div></div>				</div>
+				</div>
+				<div class="elementor-element elementor-element-169f700 elementor-widget elementor-widget-rating" data-id="169f700" data-element_type="widget" data-e-type="widget" data-widget_type="rating.default">
+							<div class="e-rating" itemtype="https://schema.org/Rating" itemscope="" itemprop="reviewRating">
+			<meta itemprop="worstRating" content="0">
+			<meta itemprop="bestRating" content="5">
+			<div class="e-rating-wrapper" itemprop="ratingValue" content="5" role="img" aria-label="Rated 5 out of 5">
+							<div class="e-icon">
+				<div class="e-icon-wrapper e-icon-marked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+				<div class="e-icon-wrapper e-icon-unmarked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+			</div>
+						<div class="e-icon">
+				<div class="e-icon-wrapper e-icon-marked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+				<div class="e-icon-wrapper e-icon-unmarked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+			</div>
+						<div class="e-icon">
+				<div class="e-icon-wrapper e-icon-marked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+				<div class="e-icon-wrapper e-icon-unmarked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+			</div>
+						<div class="e-icon">
+				<div class="e-icon-wrapper e-icon-marked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+				<div class="e-icon-wrapper e-icon-unmarked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+			</div>
+						<div class="e-icon">
+				<div class="e-icon-wrapper e-icon-marked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+				<div class="e-icon-wrapper e-icon-unmarked">
+					<svg aria-hidden="true" class="e-font-icon-svg e-eicon-star" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M450 75L338 312 88 350C46 354 25 417 58 450L238 633 196 896C188 942 238 975 275 954L500 837 725 954C767 975 813 942 804 896L763 633 942 450C975 417 954 358 913 350L663 312 550 75C529 33 471 33 450 75Z"></path></svg>				</div>
+			</div>
+						</div>
+		</div>
+						</div>
+				</div>
+				</div>
+					</div>
+				</div>
+								</div>
+								</div>
+		</div>
+					<div class="elementor-swiper-button elementor-swiper-button-prev" role="button" tabindex="0" aria-label="Previous">
+				<svg xmlns="http://www.w3.org/2000/svg" width="800px" height="800px" viewBox="0 0 24 24" fill="none" stroke="#673F32"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"><path d="M4 12H20M4 12L8 8M4 12L8 16" stroke="#673F32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></g></svg>			</div>
+			<div class="elementor-swiper-button elementor-swiper-button-next" role="button" tabindex="0" aria-label="Next">
+				<svg xmlns="http://www.w3.org/2000/svg" width="800px" height="800px" viewBox="0 0 24 24" fill="none"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"><path d="M4 12H20M20 12L16 8M20 12L16 16" stroke="#673F32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></g></svg>			</div>
+						</div>
+					</div>
+				</div>
+				</div>
+		
+		
+			</div>
+
+	
+</main>
+
+			<footer data-elementor-type="footer" data-elementor-id="169" class="elementor elementor-169 elementor-location-footer" data-elementor-post-type="elementor_library">
+			<div class="elementor-element elementor-element-e254f7f e-flex e-con-boxed e-con e-parent" data-id="e254f7f" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-619c657 elementor-align-center animated-fast elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-invisible elementor-widget elementor-widget-icon-list" data-id="619c657" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;zoomIn&quot;}" data-widget_type="icon-list.default">
+							<ul class="elementor-icon-list-items">
+							<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg aria-hidden="true" class="e-font-icon-svg e-fas-circle" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M256 8C119 8 8 119 8 256s111 248 248 248 248-111 248-248S393 8 256 8z"></path></svg>						</span>
+										<span class="elementor-icon-list-text">Ready when you are</span>
+									</li>
+						</ul>
+						</div>
+				<div class="elementor-element elementor-element-e730659 animated-fast elementor-invisible elementor-widget elementor-widget-heading" data-id="e730659" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;zoomIn&quot;}" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Lets  make  your  next  visit  feel <br><span class="purple">better.</span></h2>				</div>
+				<div class="elementor-element elementor-element-970527d animated-fast elementor-invisible elementor-widget elementor-widget-html" data-id="970527d" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;zoomIn&quot;}" data-widget_type="html.default">
+					<!-- Request a Visit Button -->
+<style>
+  .pax-visit-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    padding: 10px 10px 10px 24px;
+    background: #36251F;
+    border-radius: 50px;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    position: relative;
+    overflow: hidden;
+    transition: background 0.4s ease;
+  }
+
+  .pax-visit-btn::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: #B9A3E6;
+    border-radius: 50px;
+    transform: scaleX(0);
+    transform-origin: left center;
+    transition: transform 0.45s cubic-bezier(0.4, 0, 0.2, 1);
+    z-index: 0;
+  }
+
+  .pax-visit-btn:hover::before {
+    transform: scaleX(1);
+  }
+
+  .pax-visit-btn__text {
+    font-size: 15px;
+    font-weight: 600;
+    color: #fff;
+    letter-spacing: 0.01em;
+    position: relative;
+    z-index: 1;
+    white-space: nowrap;
+    transition: color 0.3s ease;
+  }
+
+  .pax-visit-btn__icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: #D7FF38;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 1;
+    flex-shrink: 0;
+    transition: background 0.4s ease;
+    overflow: hidden;
+  }
+
+  .pax-visit-btn__icon::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    background: #ffffff;
+    transform: scale(0);
+    transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    z-index: 0;
+  }
+
+  .pax-visit-btn:hover .pax-visit-btn__icon::before {
+    transform: scale(1);
+  }
+
+  .pax-visit-btn__arrow-default,
+  .pax-visit-btn__arrow-hover {
+    position: absolute;
+    z-index: 1;
+    transition: opacity 0.3s ease, transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .pax-visit-btn__arrow-default {
+    opacity: 1;
+    transform: translate(0, 0);
+  }
+
+  .pax-visit-btn__arrow-hover {
+    opacity: 0;
+    transform: translate(-6px, 6px);
+  }
+
+  .pax-visit-btn:hover .pax-visit-btn__arrow-default {
+    opacity: 0;
+    transform: translate(6px, -6px);
+  }
+
+  .pax-visit-btn:hover .pax-visit-btn__arrow-hover {
+    opacity: 1;
+    transform: translate(0, 0);
+  }
+
+  .pax-visit-btn:hover .pax-visit-btn__icon {
+    background: transparent;
+  }
+</style>
+
+<a href="#" class="pax-visit-btn" aria-label="Request a visit">
+  <span class="pax-visit-btn__text">Request a visit</span>
+  <span class="pax-visit-btn__icon" aria-hidden="true">
+
+    <!-- Default arrow (white on orange) -->
+    <svg class="pax-visit-btn__arrow-default" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#241C19" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="7" y1="17" x2="17" y2="7"></line>
+      <polyline points="7 7 17 7 17 17"></polyline>
+    </svg>
+
+    <!-- Hover arrow (orange on white) -->
+    <svg class="pax-visit-btn__arrow-hover" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#241C19" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="7" y1="17" x2="17" y2="7"></line>
+      <polyline points="7 7 17 7 17 17"></polyline>
+    </svg>
+
+  </span>
+</a>				</div>
+		<div class="elementor-element elementor-element-7b777a8 e-con-full e-flex e-con e-child" data-id="7b777a8" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-b680bc6 e-con-full e-flex e-con e-child" data-id="b680bc6" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-4312413 elementor-widget elementor-widget-image" data-id="4312413" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img width="318" height="34" src="/portfolio/dental/wp-content/uploads/2026/06/Link.png" class="attachment-large size-large wp-image-172" alt="" srcset="/portfolio/dental/wp-content/uploads/2026/06/Link.png 318w, /portfolio/dental/wp-content/uploads/2026/06/Link-300x32.png 300w" sizes="(max-width: 318px) 100vw, 318px" />															</div>
+				<div class="elementor-element elementor-element-e964090 elementor-widget__width-initial elementor-widget-mobile__width-inherit elementor-widget elementor-widget-text-editor" data-id="e964090" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									147 Wythe Avenue Brooklyn, NY 11249								</div>
+				</div>
+		<div class="elementor-element elementor-element-ef27303 e-con-full e-flex e-con e-child" data-id="ef27303" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-e1cf034 elementor-widget elementor-widget-heading" data-id="e1cf034" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h4 class="elementor-heading-title elementor-size-default">Explore</h4>				</div>
+				<div class="elementor-element elementor-element-e26fd0f elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="e26fd0f" data-element_type="widget" data-e-type="widget" data-widget_type="icon-list.default">
+							<ul class="elementor-icon-list-items">
+							<li class="elementor-icon-list-item">
+										<span class="elementor-icon-list-text">Services</span>
+									</li>
+								<li class="elementor-icon-list-item">
+										<span class="elementor-icon-list-text">Our approach</span>
+									</li>
+								<li class="elementor-icon-list-item">
+										<span class="elementor-icon-list-text">Consultations</span>
+									</li>
+						</ul>
+						</div>
+				</div>
+		<div class="elementor-element elementor-element-1f73397 e-con-full e-flex e-con e-child" data-id="1f73397" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-877d3ba elementor-widget elementor-widget-heading" data-id="877d3ba" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h4 class="elementor-heading-title elementor-size-default">Contact</h4>				</div>
+				<div class="elementor-element elementor-element-ce5ddfd elementor-hidden-mobile elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="ce5ddfd" data-element_type="widget" data-e-type="widget" data-widget_type="icon-list.default">
+							<ul class="elementor-icon-list-items">
+							<li class="elementor-icon-list-item">
+										<span class="elementor-icon-list-text">(212) 555-0184</span>
+									</li>
+								<li class="elementor-icon-list-item">
+										<span class="elementor-icon-list-text">hello@smilegrowthdental.com</span>
+									</li>
+								<li class="elementor-icon-list-item">
+										<span class="elementor-icon-list-text">Mon- Sat 8 am-6pm</span>
+									</li>
+						</ul>
+						</div>
+				<div class="elementor-element elementor-element-afd8cea elementor-hidden-desktop elementor-hidden-tablet elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="afd8cea" data-element_type="widget" data-e-type="widget" data-widget_type="icon-list.default">
+							<ul class="elementor-icon-list-items">
+							<li class="elementor-icon-list-item">
+										<span class="elementor-icon-list-text">(212) 555-0184</span>
+									</li>
+								<li class="elementor-icon-list-item">
+										<span class="elementor-icon-list-text">hello@smile<br>growthdental.com</span>
+									</li>
+								<li class="elementor-icon-list-item">
+										<span class="elementor-icon-list-text">Mon- Sat 8 am-6pm</span>
+									</li>
+						</ul>
+						</div>
+				</div>
+		<div class="elementor-element elementor-element-edaa461 e-con-full e-flex e-con e-child" data-id="edaa461" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-b5cb328 elementor-widget elementor-widget-heading" data-id="b5cb328" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h4 class="elementor-heading-title elementor-size-default">Site</h4>				</div>
+				<div class="elementor-element elementor-element-d8a006d elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="d8a006d" data-element_type="widget" data-e-type="widget" data-widget_type="icon-list.default">
+							<ul class="elementor-icon-list-items">
+							<li class="elementor-icon-list-item">
+										<span class="elementor-icon-list-text">Journal</span>
+									</li>
+								<li class="elementor-icon-list-item">
+										<span class="elementor-icon-list-text">Back to top â†‘</span>
+									</li>
+						</ul>
+						</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-e49a991 e-con-full e-flex e-con e-child" data-id="e49a991" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-97496af elementor-widget-mobile__width-initial elementor-hidden-mobile elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="97496af" data-element_type="widget" data-e-type="widget" data-widget_type="icon-list.default">
+							<ul class="elementor-icon-list-items">
+							<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg aria-hidden="true" class="e-font-icon-svg e-fas-circle" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M256 8C119 8 8 119 8 256s111 248 248 248 248-111 248-248S393 8 256 8z"></path></svg>						</span>
+										<span class="elementor-icon-list-text">Â© 2026 mellodental.hummingflow.digital</span>
+									</li>
+						</ul>
+						</div>
+				<div class="elementor-element elementor-element-c16f81f elementor-widget-mobile__width-initial elementor-hidden-desktop elementor-hidden-tablet elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="c16f81f" data-element_type="widget" data-e-type="widget" data-widget_type="icon-list.default">
+							<ul class="elementor-icon-list-items">
+							<li class="elementor-icon-list-item">
+											<span class="elementor-icon-list-icon">
+							<svg aria-hidden="true" class="e-font-icon-svg e-fas-circle" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M256 8C119 8 8 119 8 256s111 248 248 248 248-111 248-248S393 8 256 8z"></path></svg>						</span>
+										<span class="elementor-icon-list-text">Â© 2026 mellodental.,<br>hummingflow.digital</span>
+									</li>
+						</ul>
+						</div>
+				<div class="elementor-element elementor-element-c31d2b9 elementor-widget elementor-widget-text-editor" data-id="c31d2b9" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>Back to top â†‘</p>								</div>
+				</div>
+					</div>
+				</div>
+				</footer>
+		
+
+			<script type="rocketlazyloadscript">
+				( () => {
+					const lazyloadRunObserver = () => {
+						const lazyloadBackgrounds = document.querySelectorAll( `.e-con.e-parent:not(.e-lazyloaded)` );
+						const lazyloadBackgroundObserver = new IntersectionObserver( ( entries ) => {
+							entries.forEach( ( entry ) => {
+								if ( entry.isIntersecting ) {
+									let lazyloadBackground = entry.target;
+									if( lazyloadBackground ) {
+										lazyloadBackground.classList.add( 'e-lazyloaded' );
+									}
+									lazyloadBackgroundObserver.unobserve( entry.target );
+								}
+							});
+						}, { rootMargin: '200px 0px 200px 0px' } );
+						lazyloadBackgrounds.forEach( ( lazyloadBackground ) => {
+							lazyloadBackgroundObserver.observe( lazyloadBackground );
+						} );
+					};
+					const events = [
+						'DOMContentLoaded',
+						'elementor/lazyload/observe',
+					];
+					events.forEach( ( event ) => {
+						document.addEventListener( event, lazyloadRunObserver );
+					} );
+				} )();
+			</script>
+			<script type="rocketlazyloadscript" id="rocket-browser-checker-js-after">
+"use strict";var _createClass=function(){function defineProperties(target,props){for(var i=0;i<props.length;i++){var descriptor=props[i];descriptor.enumerable=descriptor.enumerable||!1,descriptor.configurable=!0,"value"in descriptor&&(descriptor.writable=!0),Object.defineProperty(target,descriptor.key,descriptor)}}return function(Constructor,protoProps,staticProps){return protoProps&&defineProperties(Constructor.prototype,protoProps),staticProps&&defineProperties(Constructor,staticProps),Constructor}}();function _classCallCheck(instance,Constructor){if(!(instance instanceof Constructor))throw new TypeError("Cannot call a class as a function")}var RocketBrowserCompatibilityChecker=function(){function RocketBrowserCompatibilityChecker(options){_classCallCheck(this,RocketBrowserCompatibilityChecker),this.passiveSupported=!1,this._checkPassiveOption(this),this.options=!!this.passiveSupported&&options}return _createClass(RocketBrowserCompatibilityChecker,[{key:"_checkPassiveOption",value:function(self){try{var options={get passive(){return!(self.passiveSupported=!0)}};window.addEventListener("test",null,options),window.removeEventListener("test",null,options)}catch(err){self.passiveSupported=!1}}},{key:"initRequestIdleCallback",value:function(){!1 in window&&(window.requestIdleCallback=function(cb){var start=Date.now();return setTimeout(function(){cb({didTimeout:!1,timeRemaining:function(){return Math.max(0,50-(Date.now()-start))}})},1)}),!1 in window&&(window.cancelIdleCallback=function(id){return clearTimeout(id)})}},{key:"isDataSaverModeOn",value:function(){return"connection"in navigator&&!0===navigator.connection.saveData}},{key:"supportsLinkPrefetch",value:function(){var elem=document.createElement("link");return elem.relList&&elem.relList.supports&&elem.relList.supports("prefetch")&&window.IntersectionObserver&&"isIntersecting"in IntersectionObserverEntry.prototype}},{key:"isSlowConnection",value:function(){return"connection"in navigator&&"effectiveType"in navigator.connection&&("2g"===navigator.connection.effectiveType||"slow-2g"===navigator.connection.effectiveType)}}]),RocketBrowserCompatibilityChecker}();
+//# sourceURL=rocket-browser-checker-js-after
+</script>
+<script id="rocket-preload-links-js-extra">
+var RocketPreloadLinksConfig = {"excludeUris":"/(.+/)?feed/?.+/?|/(?:.+/)?embed/|/(index\\.php/)?wp\\-json(/.*|$)|/wp-admin/|/logout/|/wp-login.php","usesTrailingSlash":"1","imageExt":"jpg|jpeg|gif|png|tiff|bmp|webp|avif","fileExt":"jpg|jpeg|gif|png|tiff|bmp|webp|avif|php|pdf|html|htm","siteUrl":"https://dentalwebsite.hummingflow.digital","onHoverDelay":"100","rateThrottle":"3"};
+//# sourceURL=rocket-preload-links-js-extra
+</script>
+<script type="rocketlazyloadscript" id="rocket-preload-links-js-after">
+(function() {
+"use strict";var r="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(e){return typeof e}:function(e){return e&&"function"==typeof Symbol&&e.constructor===Symbol&&e!==Symbol.prototype?"symbol":typeof e},e=function(){function i(e,t){for(var n=0;n<t.length;n++){var i=t[n];i.enumerable=i.enumerable||!1,i.configurable=!0,"value"in i&&(i.writable=!0),Object.defineProperty(e,i.key,i)}}return function(e,t,n){return t&&i(e.prototype,t),n&&i(e,n),e}}();function i(e,t){if(!(e instanceof t))throw new TypeError("Cannot call a class as a function")}var t=function(){function n(e,t){i(this,n),this.browser=e,this.config=t,this.options=this.browser.options,this.prefetched=new Set,this.eventTime=null,this.threshold=1111,this.numOnHover=0}return e(n,[{key:"init",value:function(){!this.browser.supportsLinkPrefetch()||this.browser.isDataSaverModeOn()||this.browser.isSlowConnection()||(this.regex={excludeUris:RegExp(this.config.excludeUris,"i"),images:RegExp(".("+this.config.imageExt+")$","i"),fileExt:RegExp(".("+this.config.fileExt+")$","i")},this._initListeners(this))}},{key:"_initListeners",value:function(e){-1<this.config.onHoverDelay&&document.addEventListener("mouseover",e.listener.bind(e),e.listenerOptions),document.addEventListener("mousedown",e.listener.bind(e),e.listenerOptions),document.addEventListener("touchstart",e.listener.bind(e),e.listenerOptions)}},{key:"listener",value:function(e){var t=e.target.closest("a"),n=this._prepareUrl(t);if(null!==n)switch(e.type){case"mousedown":case"touchstart":this._addPrefetchLink(n);break;case"mouseover":this._earlyPrefetch(t,n,"mouseout")}}},{key:"_earlyPrefetch",value:function(t,e,n){var i=this,r=setTimeout(function(){if(r=null,0===i.numOnHover)setTimeout(function(){return i.numOnHover=0},1e3);else if(i.numOnHover>i.config.rateThrottle)return;i.numOnHover++,i._addPrefetchLink(e)},this.config.onHoverDelay);t.addEventListener(n,function e(){t.removeEventListener(n,e,{passive:!0}),null!==r&&(clearTimeout(r),r=null)},{passive:!0})}},{key:"_addPrefetchLink",value:function(i){return this.prefetched.add(i.href),new Promise(function(e,t){var n=document.createElement("link");n.rel="prefetch",n.href=i.href,n.onload=e,n.onerror=t,document.head.appendChild(n)}).catch(function(){})}},{key:"_prepareUrl",value:function(e){if(null===e||"object"!==(void 0===e?"undefined":r(e))||!1 in e||-1===["http:","https:"].indexOf(e.protocol))return null;var t=e.href.substring(0,this.config.siteUrl.length),n=this._getPathname(e.href,t),i={original:e.href,protocol:e.protocol,origin:t,pathname:n,href:t+n};return this._isLinkOk(i)?i:null}},{key:"_getPathname",value:function(e,t){var n=t?e.substring(this.config.siteUrl.length):e;return n.startsWith("/")||(n="/"+n),this._shouldAddTrailingSlash(n)?n+"/":n}},{key:"_shouldAddTrailingSlash",value:function(e){return this.config.usesTrailingSlash&&!e.endsWith("/")&&!this.regex.fileExt.test(e)}},{key:"_isLinkOk",value:function(e){return null!==e&&"object"===(void 0===e?"undefined":r(e))&&(!this.prefetched.has(e.href)&&e.origin===this.config.siteUrl&&-1===e.href.indexOf("?")&&-1===e.href.indexOf("#")&&!this.regex.excludeUris.test(e.href)&&!this.regex.images.test(e.href))}}],[{key:"run",value:function(){"undefined"!=typeof RocketPreloadLinksConfig&&new n(new RocketBrowserCompatibilityChecker({capture:!0,passive:!0}),RocketPreloadLinksConfig).init()}}]),n}();t.run();
+}());
+
+//# sourceURL=rocket-preload-links-js-after
+</script>
+<script type="rocketlazyloadscript" id="hello-theme-frontend-js" src="/portfolio/dental/wp-content/themes/hello-elementor/assets/js/hello-frontend.js"></script>
+<script type="rocketlazyloadscript" id="elementor-webpack-runtime-js" src="/portfolio/dental/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js"></script>
+<script type="rocketlazyloadscript" id="elementor-frontend-modules-js" src="/portfolio/dental/wp-content/plugins/elementor/assets/js/frontend-modules.min.js"></script>
+<script type="rocketlazyloadscript" id="jquery-ui-core-js" src="/portfolio/dental/wp-includes/js/jquery/ui/core.min.js"></script>
+<script type="rocketlazyloadscript" id="elementor-frontend-js-before">
+var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false,"isScriptDebug":false},"i18n":{"shareOnFacebook":"Share on Facebook","shareOnX":"Share on X","pinIt":"Pin it","download":"Download","downloadImage":"Download image","fullscreen":"Fullscreen","zoom":"Zoom","share":"Share","playVideo":"Play Video","previous":"Previous","next":"Next","close":"Close","a11yCarouselPrevSlideMessage":"Previous slide","a11yCarouselNextSlideMessage":"Next slide","a11yCarouselFirstSlideMessage":"This is the first slide","a11yCarouselLastSlideMessage":"This is the last slide","a11yCarouselPaginationBulletMessage":"Go to slide"},"is_rtl":false,"breakpoints":{"xs":0,"sm":480,"md":768,"lg":1025,"xl":1440,"xxl":1600},"responsive":{"breakpoints":{"mobile":{"label":"Mobile Portrait","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Mobile Landscape","value":880,"default_value":880,"direction":"max","is_enabled":false},"tablet":{"label":"Tablet Portrait","value":1024,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablet Landscape","value":1200,"default_value":1200,"direction":"max","is_enabled":false},"laptop":{"label":"Laptop","value":1366,"default_value":1366,"direction":"max","is_enabled":false},"widescreen":{"label":"Widescreen","value":2400,"default_value":2400,"direction":"min","is_enabled":false}},"hasCustomBreakpoints":false},"version":"4.4.4","is_static":false,"experimentalFeatures":{"e_font_icon_svg":true,"additional_custom_breakpoints":true,"container":true,"e_optimized_markup":true,"theme_builder_v2":true,"hello-theme-header-footer":true,"e_mcp_revision_snapshots":true,"nested-elements":true,"import-export-customization":true,"e_pro_atomic_form":true,"mega-menu":true,"e_pro_variables":true,"e_pro_interactions":true},"urls":{"assets":"https:\/\/khanzafeermalik.github.io\/portfolio\/dental\/wp-content\/plugins\/elementor\/assets\/","ajaxurl":"https:\/\/dentalwebsite.hummingflow.digital\/wp-admin\/admin-ajax.php","uploadUrl":"https:\/\/khanzafeermalik.github.io\/portfolio\/dental\/wp-content\/uploads"},"nonces":{"floatingButtonsClickTracking":"bef9cf8900","atomicFormsSendForm":"bfe7e8a47c"},"swiperClass":"swiper","settings":{"page":[],"editorPreferences":[]},"kit":{"active_breakpoints":["viewport_mobile","viewport_tablet"],"global_image_lightbox":"yes","lightbox_enable_counter":"yes","lightbox_enable_fullscreen":"yes","lightbox_enable_zoom":"yes","lightbox_enable_share":"yes","lightbox_title_src":"title","lightbox_description_src":"description","hello_header_logo_type":"title","hello_header_menu_layout":"horizontal","hello_footer_logo_type":"logo"},"post":{"id":6,"title":"dentalwebsite.hummingflow.digital","excerpt":"","featuredImage":false}};
+//# sourceURL=elementor-frontend-js-before
+</script>
+<script type="rocketlazyloadscript" id="elementor-frontend-js" src="/portfolio/dental/wp-content/plugins/elementor/assets/js/frontend.min.js"></script>
+<script type="rocketlazyloadscript" id="smartmenus-js" src="/portfolio/dental/wp-content/plugins/elementor-pro/assets/lib/smartmenus/jquery.smartmenus.min.js"></script>
+<script type="rocketlazyloadscript" id="swiper-js" src="/portfolio/dental/wp-content/plugins/elementor/assets/lib/swiper/v8/swiper.min.js"></script>
+<script type="rocketlazyloadscript" id="elementor-pro-webpack-runtime-js" src="/portfolio/dental/wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min.js"></script>
+<script type="rocketlazyloadscript" id="wp-hooks-js" src="/portfolio/dental/wp-includes/js/dist/hooks.min.js"></script>
+<script type="rocketlazyloadscript" id="wp-i18n-js" src="/portfolio/dental/wp-includes/js/dist/i18n.min.js"></script>
+<script type="rocketlazyloadscript" id="wp-i18n-js-after">
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+//# sourceURL=wp-i18n-js-after
+</script>
+<script type="rocketlazyloadscript" id="elementor-pro-frontend-js-before">
+var ElementorProFrontendConfig = {"ajaxurl":"https:\/\/dentalwebsite.hummingflow.digital\/wp-admin\/admin-ajax.php","nonce":"9426e669e4","urls":{"assets":"https:\/\/khanzafeermalik.github.io\/portfolio\/dental\/wp-content\/plugins\/elementor-pro\/assets\/","rest":"https:\/\/dentalwebsite.hummingflow.digital\/wp-json\/"},"settings":{"lazy_load_background_images":true},"popup":{"hasPopUps":false},"shareButtonsNetworks":{"facebook":{"title":"Facebook","has_counter":true},"twitter":{"title":"Twitter"},"linkedin":{"title":"LinkedIn","has_counter":true},"pinterest":{"title":"Pinterest","has_counter":true},"reddit":{"title":"Reddit","has_counter":true},"vk":{"title":"VK","has_counter":true},"odnoklassniki":{"title":"OK","has_counter":true},"tumblr":{"title":"Tumblr"},"digg":{"title":"Digg"},"skype":{"title":"Skype"},"stumbleupon":{"title":"StumbleUpon","has_counter":true},"mix":{"title":"Mix"},"telegram":{"title":"Telegram"},"pocket":{"title":"Pocket","has_counter":true},"xing":{"title":"XING","has_counter":true},"whatsapp":{"title":"WhatsApp"},"email":{"title":"Email"},"print":{"title":"Print"},"x-twitter":{"title":"X"},"threads":{"title":"Threads"}},"facebook_sdk":{"lang":"en_US","app_id":""},"lottie":{"defaultAnimationUrl":"https:\/\/khanzafeermalik.github.io\/portfolio\/dental\/wp-content\/plugins\/elementor-pro\/modules\/lottie\/assets\/animations\/default.json"}};
+//# sourceURL=elementor-pro-frontend-js-before
+</script>
+<script type="rocketlazyloadscript" id="elementor-pro-frontend-js" src="/portfolio/dental/wp-content/plugins/elementor-pro/assets/js/frontend.min.js"></script>
+<script type="rocketlazyloadscript" id="pro-elements-handlers-js" src="/portfolio/dental/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js"></script>
+		<style>
+			.unlimited-elements-background-overlay{
+				position:absolute;
+				top:0px;
+				left:0px;
+				width:100%;
+				height:100%;
+				z-index:0;
+			}
+
+			.unlimited-elements-background-overlay.uc-bg-front{
+				z-index:999;
+			}
+		</style>
+
+		<script type="rocketlazyloadscript" data-rocket-type='text/javascript'>
+
+			jQuery(document).ready(function(){
+					
+				function ucBackgroundOverlayPutStart(){
+				
+					var objBG = jQuery(".unlimited-elements-background-overlay").not(".uc-bg-attached");
+
+					if(objBG.length == 0)
+						return(false);
+
+					objBG.each(function(index, bgElement){
+
+						var objBgElement = jQuery(bgElement);
+
+						var targetID = objBgElement.data("forid");
+
+						var location = objBgElement.data("location");
+
+						switch(location){
+							case "body":
+							case "body_front":
+								var objTarget = jQuery("body");
+							break;
+							case "layout":
+							case "layout_front":
+								var objLayout = jQuery("*[data-id=\""+targetID+"\"]");
+								var objTarget = objLayout.parents(".elementor");
+								if(objTarget.length > 1)
+									objTarget = jQuery(objTarget[0]);
+							break;
+							default:
+								var objTarget = jQuery("*[data-id=\""+targetID+"\"]");
+							break;
+						}
+
+
+						if(objTarget.length == 0)
+							return(true);
+
+						var objVideoContainer = objTarget.children(".elementor-background-video-container");
+
+						if(objVideoContainer.length == 1)
+							objBgElement.detach().insertAfter(objVideoContainer).show();
+						else
+							objBgElement.detach().prependTo(objTarget).show();
+
+
+						var objTemplate = objBgElement.children("template");
+
+						if(objTemplate.length){
+							
+					        var clonedContent = objTemplate[0].content.cloneNode(true);
+
+					    	var objScripts = jQuery(clonedContent).find("script");
+					    	if(objScripts.length)
+					    		objScripts.attr("type","text/javascript");
+					        
+					        objBgElement.append(clonedContent);
+							
+							objTemplate.remove();
+						}
+
+						objBgElement.trigger("bg_attached");
+						objBgElement.addClass("uc-bg-attached");
+
+					});
+				}
+
+				ucBackgroundOverlayPutStart();
+
+				jQuery( document ).on( 'elementor/popup/show', ucBackgroundOverlayPutStart);
+				jQuery( "body" ).on( 'uc_dom_updated', ucBackgroundOverlayPutStart);
+
+			});
+
+
+		</script>
+				<style>
+			.unlimited-elements-background-overlay{
+				position:absolute;
+				top:0px;
+				left:0px;
+				width:100%;
+				height:100%;
+				z-index:0;
+			}
+
+			.unlimited-elements-background-overlay.uc-bg-front{
+				z-index:999;
+			}
+		</style>
+
+		<script type="rocketlazyloadscript" data-rocket-type='text/javascript'>
+
+			jQuery(document).ready(function(){
+					
+				function ucBackgroundOverlayPutStart(){
+				
+					var objBG = jQuery(".unlimited-elements-background-overlay").not(".uc-bg-attached");
+
+					if(objBG.length == 0)
+						return(false);
+
+					objBG.each(function(index, bgElement){
+
+						var objBgElement = jQuery(bgElement);
+
+						var targetID = objBgElement.data("forid");
+
+						var location = objBgElement.data("location");
+
+						switch(location){
+							case "body":
+							case "body_front":
+								var objTarget = jQuery("body");
+							break;
+							case "layout":
+							case "layout_front":
+								var objLayout = jQuery("*[data-id=\""+targetID+"\"]");
+								var objTarget = objLayout.parents(".elementor");
+								if(objTarget.length > 1)
+									objTarget = jQuery(objTarget[0]);
+							break;
+							default:
+								var objTarget = jQuery("*[data-id=\""+targetID+"\"]");
+							break;
+						}
+
+
+						if(objTarget.length == 0)
+							return(true);
+
+						var objVideoContainer = objTarget.children(".elementor-background-video-container");
+
+						if(objVideoContainer.length == 1)
+							objBgElement.detach().insertAfter(objVideoContainer).show();
+						else
+							objBgElement.detach().prependTo(objTarget).show();
+
+
+						var objTemplate = objBgElement.children("template");
+
+						if(objTemplate.length){
+							
+					        var clonedContent = objTemplate[0].content.cloneNode(true);
+
+					    	var objScripts = jQuery(clonedContent).find("script");
+					    	if(objScripts.length)
+					    		objScripts.attr("type","text/javascript");
+					        
+					        objBgElement.append(clonedContent);
+							
+							objTemplate.remove();
+						}
+
+						objBgElement.trigger("bg_attached");
+						objBgElement.addClass("uc-bg-attached");
+
+					});
+				}
+
+				ucBackgroundOverlayPutStart();
+
+				jQuery( document ).on( 'elementor/popup/show', ucBackgroundOverlayPutStart);
+				jQuery( "body" ).on( 'uc_dom_updated', ucBackgroundOverlayPutStart);
+
+			});
+
+
+		</script>
+		<script type="rocketlazyloadscript">
+(function(){
+  const hero = document.getElementById('heading-wrap');
+  if(!hero) return;
+  const bars = Array.from(hero.querySelectorAll('[data-hl]'));
+
+  let triggerY = 0;
+  let scrollDistance = 1;
+  let armed = false;
+
+  function recalc(){
+    const rect = hero.getBoundingClientRect();
+    const scrollY = window.scrollY || window.pageYOffset;
+    triggerY = rect.top + scrollY - window.innerHeight * 0.75;
+    scrollDistance = Math.max(200, window.innerHeight * 0.6);
+  }
+
+  function update(){
+    if (!armed) return;
+    const scrollY = window.scrollY || window.pageYOffset;
+    const progress = Math.min(1, Math.max(0, (scrollY - triggerY) / scrollDistance));
+    const pct = (progress * 100).toFixed(2) + '%';
+    bars.forEach(bar => bar.style.width = pct);
+  }
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting && !armed) {
+        armed = true;
+        recalc();
+        update();
+      }
+    });
+  }, { threshold: 0 });
+  observer.observe(hero);
+
+  let ticking = false;
+  function onScroll(){
+    if (!ticking){
+      requestAnimationFrame(() => { update(); ticking = false; });
+      ticking = true;
+    }
+  }
+
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', () => { if (armed) recalc(); update(); });
+})();
+</script>
+
+<script data-static-demo-forms="true">
+(function () {
+  function showDemoConfirmation(form) {
+    if (!form) return;
+    var existing = form.querySelector('.static-demo-confirmation');
+    if (existing) existing.remove();
+    var msg = document.createElement('div');
+    msg.className = 'static-demo-confirmation';
+    msg.setAttribute('role', 'status');
+    msg.style.cssText = 'margin-top:12px;padding:10px 14px;border-radius:6px;background:#eef6ee;border:1px solid #8bc48b;color:#1b4d1b;font-size:14px;line-height:1.45;';
+    msg.textContent = 'Thank you! Your request has been received (demo preview — form submission is simulated on static hosting).';
+    var btn = form.querySelector('button[type="submit"], input[type="submit"]');
+    if (btn && btn.parentNode) {
+      btn.disabled = false;
+      btn.parentNode.insertBefore(msg, btn.nextSibling);
+    } else {
+      form.appendChild(msg);
+    }
+  }
+  window.addEventListener('submit', function (e) {
+    var form = e.target;
+    if (!form || form.tagName !== 'FORM') return;
+    e.preventDefault();
+    e.stopImmediatePropagation();
+    showDemoConfirmation(form);
+  }, true);
+  HTMLFormElement.prototype.submit = function () {
+    showDemoConfirmation(this);
+  };
+})();
+</script>
+</body>
+</html>
+
+<!-- This website is like a Rocket, isn't it? Performance optimized by WP Rocket. Learn more: https://wp-rocket.me - Debug: cached@1798547593 -->
