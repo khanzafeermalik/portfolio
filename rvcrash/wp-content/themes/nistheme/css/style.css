@@ -1,0 +1,665 @@
+body, html{
+	font-family: 'Inter', sans-serif;
+	font-size: 16px;
+	color: rgba(5, 39, 80, 0.7);
+	font-weight: 400;
+}
+
+h1, h2, h3, h4, h5, h6{
+	font-family: 'Inter', sans-serif;
+	font-weight: 500;
+}
+h1{
+	font-weight: 700;
+	color: #fff;
+	line-height: 1.1;
+	font-size:54px ;
+}
+p{	
+	font-family: 'Inter', sans-serif;
+	font-size: 16px;
+	color: rgba(5, 39, 80, 0.7);
+	font-weight: 400;
+}
+
+
+.header-main{
+	background: url(../images/header_bg.jpg) repeat 0 0;
+	height: auto;
+	padding-bottom: 102px;
+}
+.rv-banner-subheading {
+  font-weight: 500;
+  font-size: 22px;
+  color: #A4D65E;
+  padding: 50px 0 20px 0;
+  line-height: 30px;
+}
+.rv-banner-pra {
+  color: #fff;
+  font-size: 22px;
+  font-weight: 500;
+  padding: 20px 0 0;
+  line-height: 30px;
+  max-width: 84%;
+}
+.rv-banner-left h1 {
+  max-width: 100%;
+}
+.rv-banner-left {
+	padding: 0px 0 0 0;
+}
+
+.youtube-banner {
+	background-color: #fff;
+	border-radius: 10px;
+	padding: 11px;
+	max-height: 491px;
+	overflow: hidden;
+}
+
+.brads-sections {
+	background: #FFFFFF;
+	box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.1);
+	padding: 30px 0;
+	margin-bottom: 10px;
+}
+
+.logo-img {
+	width: 100%;
+	text-align: center;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	margin: 0 0px;
+}
+.logo-img img{
+	max-width: 80%;
+}
+
+.rv-registry-benefits_section {
+	padding: 100px 0 50px;
+}
+
+h2 {
+	font-size: 42px;
+	line-height: 51px;
+	color: #052750;
+}
+.common-heading{
+	text-align: center;
+	margin-bottom: 50px;
+}
+.common-heading h2{
+	position: relative;
+	padding-bottom: 40px;
+}
+.common-heading h2:after{
+	content: '';
+	background: url(../images/heading_bg.png) no-repeat center 0;
+	width: 100%;
+	height: 20px;
+	display: block;
+	position: absolute;
+	left: 50%;
+	bottom: 0;
+	transform: translateX(-50%);
+}
+.rv-box-content {
+  text-align: center;
+  max-width: 81%;
+  margin-bottom: 50px;
+}
+
+.rv-box-content h3 {
+	margin-top: 20px;
+	font-weight: 500;
+	font-size: 24px;
+	line-height: 29px;
+	text-align: center;
+	color: #052750;
+	margin-bottom: 20px;
+}
+.rv-box-content p{
+	line-height: 26px;
+}
+
+.rv-recent-accident {
+	padding: 60px 0;
+	background-color: #042954;
+}
+.rv-recent-accident h2 {
+  color: #fff;
+}
+.callus-no {
+  border: 1px solid #fff;
+  color: #fff;
+  text-decoration: none;
+  background-color: transparent;
+  padding: 20px;
+  border-radius: 10px;
+  font-size: 20px;
+  font-weight: 500;
+  display: inline-block;
+  margin: 5px;
+}
+.callus-no:hover{
+	color: #042954;
+	text-decoration: none;
+	background-color: #fff;
+}
+.protect-title {
+	padding: 100px 0;
+}
+.orange-color{
+	color: #E5414B!important;
+}
+
+.footer-section {
+  background: url(../images/header_bg.jpg) repeat 0 0;
+	height: auto;
+	padding-top: 90px;
+	padding-bottom: 102px;
+}
+.footer-right-content h2{
+	color: #fff;
+	line-height: normal;
+	font-size: 40px;
+}
+.product_photo {
+	margin-top: 18px;
+	border-radius: 10px;
+	overflow: hidden;
+}
+
+.free-rv_registry-form {
+	background: #FFFFFF;
+	box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.1);
+	border-radius: 10px;
+	padding: 40px 35px;
+}
+
+.form-title {
+  color: #052750;
+  font-size: 24px;
+  margin-bottom: 40px;
+}
+.form-title strong{
+	font-size: 24px;
+	color: #052750;
+}
+.contact-form-7 input[type="text"], .contact-form-7 input[type="tel"], .contact-form-7 input[type="email"],
+.form-control {
+	background: #FFFFFF;
+	border: 1px solid #E6EAEF;
+	border-radius: 5px;
+	height: 60px;
+	padding: 0 15px;
+	font-size: 16px;
+	color: #052750;
+	margin-bottom: 20px;
+}
+.contact-form-7 .select-form{
+		background-image: url(../images/drop_down.svg);
+		background-repeat: no-repeat;
+		background-position: 97% center;
+}
+
+.form-text-itlic {
+	font-size: 14px;
+	text-align: center;
+	max-width: 67%;
+	margin: 10px auto;
+	line-height: normal;
+	color: #052750;
+	opacity: 0.6;
+}
+.contact-form-7 .wpcf7-email {
+	background-image: url(../images/email.svg);
+	background-repeat: no-repeat;
+	display: inline-block;
+}
+.contact-form-7 p{
+	margin-bottom: 0;
+	position: relative;
+}
+.wpcf7-not-valid-tip {
+	position: relative;
+	/* width: 100%; */
+	top: -19px;
+	display: block;
+	left: 0;
+	font-size: 13px;
+}
+.wpcf7-spinner {
+	position: absolute;
+	top: 50px;
+	left: 46%;
+	transform: translateX(-50%);
+}
+
+.wpcf7-response-output {
+	font-size: 12px;
+	text-align: center;
+	padding: 10px !important;
+	border-color: rgba(244, 67, 54, 0.2) !important;
+	background-color: rgba(244, 67, 54, 0.2);
+	color: rgba(244, 67, 54, 0.8);
+	font-weight: 500;
+}
+
+.contact-form-7 .btn {
+	background: #F44336;
+	border:1px solid #f44336;
+	color: #fff;
+	height: 60px;
+	margin: 30px auto 0 auto;
+	padding: 0 30px;
+	text-transform: uppercase;
+	font-size: 18px;
+	font-weight: 500;
+	display: inline-block;
+	max-width: 60%;
+}
+.contact-form-7 .btn:hover{
+	background-color: transparent;
+	color: #F44336;
+}
+.pum-content .wpcf7-form .wpcf7-submit {
+	background: #F44336;
+	border:1px solid #f44336;
+	color: #fff;
+	height: 60px;
+	margin: 30px auto 0 auto;
+	padding: 0 30px;
+	text-transform: uppercase;
+	font-size: 18px;
+	font-weight: 500;
+	display: inline-block;
+	max-width: 60%;
+}
+.pum-content .wpcf7-form .wpcf7-submit:hover{
+	background-color: transparent;
+	color: #F44336;
+}
+
+.disclamier-text {
+	padding: 50px 0;
+}
+.disclamier-text h2{
+	margin-bottom: 20px;
+}
+
+.header-main nav .nav-link {
+	font-weight: 500;
+	font-size: 20px;
+	line-height: 24px;
+	letter-spacing: 0.01em;
+	text-transform: uppercase;
+	color: #FFFFFF;
+	padding: 12px 27px;
+}
+.header-main nav .nav-link:hover{
+	color: #fff;
+	text-decoration: underline;
+}
+.header-main nav .btn-primary {
+	background-color: #F44336;
+	border-color: #F44336;
+	text-decoration: none;
+	border-radius: 5px;
+}
+.header-main nav .btn-primary:hover{
+	text-decoration: none;
+	background-color: transparent;
+	border-color: #fff;
+}
+
+.header-saprator {
+	height: 60px;
+	width: 1px;
+	display: block;
+	background-color: rgba(255, 255, 255, 0.3);
+	margin: 0 30px;
+}
+.callus-today a {
+	display: flex;
+	gap: 21px;
+	text-decoration: none;
+	color: #fff;
+}
+.call_us-text {
+  display: flex;
+  flex-direction: column;
+}
+.contact-no-big {
+  font-size: 24px;
+  font-weight: 500;
+}
+.small-text {
+	font-weight: 300;
+	font-size: 16px;
+	line-height: 19px;
+	text-transform: uppercase;
+	color: #CBCBCB;
+}
+.header-banner {
+	margin-top: 80px;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+nav {
+	padding: 20px 0;
+}
+.header-main nav ul{
+	padding: 0;
+	margin-bottom: 0;
+}
+
+.icon-rv-reg {
+	margin: 0 auto;
+	display: block;
+	text-align: center;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.pum-theme-29, .pum-theme-default-theme {
+  background-color: rgba( 0, 0, 0, 0.90 )!important;
+}
+.pum-theme-29 .pum-content + .pum-close, .pum-theme-default-theme .pum-content + .pum-close{
+	background-color: #F44336!important;
+}
+.pum-theme-29 .pum-container, .pum-theme-default-theme .pum-container {
+	background-color: #fff!important;
+	border-radius: 10px!important;
+}
+@media(max-width:1400px){
+	.navbar-brand {
+	  width: 26%;
+	}
+	.header-main nav .nav-link {
+		font-size: 1rem;
+		line-height: 24px;
+		padding: 12px 22px;
+	}
+	.contact-no-big{
+		font-size: 1.125rem;
+	}
+	.small-text{
+		font-size: .875rem;
+	}
+	h1{
+		font-size: 2.625rem;
+	}
+	.rv-banner-subheading, .rv-banner-pra{
+		font-size: 1.25rem;
+	}
+	.rv-banner-subheading{
+		padding-top: 30px;
+	}
+	.rv-banner-pra{
+		padding-top: 0px;
+	}
+	.rv-registry-benefits_section{
+		padding: 60px 0 50px;
+	}
+	h2, .footer-right-content h2{
+		font-size: 2.25rem;
+	}
+	.rv-box-content h3, .callus-no{
+		font-size: 1.25rem;
+	}
+	.protect-title h2{
+		font-size: 2rem;
+	}
+	.contact-form-7 input[type="text"], .contact-form-7 input[type="tel"], .contact-form-7 input[type="email"], .form-control{
+		height: 50px;
+	}
+	.footer-section {
+		padding-top: 80px;
+		padding-bottom: 80px;
+	}
+	.protect-title {
+		padding: 70px 0;
+	}
+}
+@media(max-width:1320px){
+	.slick-next {
+	  right: -18px;
+	}
+	.slick-prev {
+	  left: 0px;
+	}
+}
+@media(max-width:991px){
+	.header-main nav .nav-link {
+		padding: 12px 15px;
+	}
+	.navbar-brand {
+	  width: 40%;
+		margin-right: 0;
+	}
+	.header-banner .row {
+	  flex-direction: column-reverse;
+	}
+	.header-saprator{
+		display: none;
+	}
+	.callus-today {
+	  margin-left: 9px;
+	}
+	.callus-today a{
+		gap: 8px;
+	}
+	.header-banner {
+	  margin-top: 40px;
+	}
+
+	.callus-no {
+	  display: flex;
+	  text-align: center;
+	  justify-content: center;
+	  width: 60%;
+	  margin: 30px auto 0 auto;
+	}
+	.rv-recent-accident{
+		text-align: center;
+	}
+	h2, .footer-right-content h2 {
+	  font-size: 2rem;
+	  line-height: normal;
+	}
+	.rv-recent-accident h2 {
+		display: flex;
+		width: 100%;
+		text-align: center;
+		align-items: center;
+		justify-content: center;
+	}
+	.rv-banner-left {
+	  padding: 40px 0 0 0;
+	  text-align: center;
+	}
+	.rv-banner-pra{
+		max-width: 100%;
+	}
+	.header-main{
+		padding-bottom: 40px;
+	}
+	.footer-section .col-md-6{
+		width: 100%;
+	}
+	.footer-right-content {
+	  margin-top: 30px;
+	  text-align: center;
+	}
+	.footer-right-content .arrow-left{
+		display: none;
+	}
+	.disclamier-text {
+	  padding: 50px 0 0 0;
+	}
+	.header-main .header-mobile {
+	  flex-direction: column;
+	  padding-top: 0;
+	}
+}
+@media(max-width:767px){
+/* 	.call_us-text {
+	  display: none;
+	} */
+	.header-main nav .nav-link {
+		font-weight: 500;
+		font-size: 13px;
+		line-height: normal;
+		letter-spacing: 0.01em;
+		text-transform: uppercase;
+		color: #FFFFFF;
+		padding: 10px 17px;
+	}
+	.icon-call {
+		max-width: 30px;
+	}
+	.navbar-brand {
+	  width: 35%;
+	  padding: 16px 0;
+	}
+	.header-saprator {
+		height: 34px;
+		width: 1px;
+		margin: 0 10px;
+	}
+
+	.header-banner .row {
+	  flex-direction: column-reverse;
+	}
+	.youtube-banner{
+		max-height: 300px;
+	}
+	.youtube-banner iframe{
+		height: 278px;
+	}
+	.header-banner {
+		margin-top: 30px;
+	}
+	.rv-banner-left {
+		text-align: center;
+	}
+	h1{
+		font-size: 2rem;
+	}
+	.rv-banner-subheading {
+		font-size: 1.2rem;
+		line-height: 1.2;
+	}
+	.rv-banner-pra{
+		max-width: 100%;
+		font-size: 1.2rem;
+		padding-top: 20px;
+	}
+	.header-main{
+		padding-bottom: 20px;
+	}
+
+	.rv-registry-benefits_section {
+		padding: 40px 0 0px;
+	}
+	h2{
+		font-size: 1.2rem;
+		line-height: normal;
+	}
+	.common-heading {
+		margin-bottom: 30px;
+	}
+	.brads-sections{
+		padding: 10px 0;
+	}
+	.rv-box-content {
+		max-width: 90%;
+		margin-bottom: 30px;
+		margin-left: auto;
+		margin-right: auto;
+	}
+
+	.rv-box-content h3{
+		font-size: 1.05rem;
+		line-height: normal;
+	}
+	.rv-box-content p {
+		line-height: normal;
+		font-size: 1rem;
+	}
+	.rv-recent-accident {
+		padding: 40px 0;
+	}
+	.rv-recent-accident h2{
+		text-align: center;
+		font-size: 1.2rem;
+	}
+
+	.callus-no {
+		padding: 16px;
+		font-size: 1rem;
+		margin: 13px auto;
+		display: block;
+		text-align: center;
+	}
+	.protect-title {
+		padding: 20px 0;
+	}
+	.protect-title h2 {
+		text-align: center;
+		font-size: 1.25rem;
+	}
+	.protect-title h2 span{
+		display: block;
+	}
+	.footer-section {
+		padding-top: 30px;
+		padding-bottom: 30px;
+	}
+	.free-rv_registry-form {
+		padding: 20px 20px;
+	}
+	.form-text-itlic{
+		max-width: 100%;
+	}
+	.contact-form-7 .btn {
+		height: 50px;
+		font-size: 16px;
+		max-width: 100%;
+	}
+	.footer-right-content h2 {
+		font-size: 1.5rem;
+		margin: 30px 0 0;
+		text-align: center;
+	}
+	.footer-right-content .arrow-left{
+		display: none;
+	}
+	.disclamier-text {
+		padding: 30px 0 0;
+		text-align: center;
+	}
+	.callus-no{
+		width: 80%;
+	}
+	.form-title strong {
+		font-size: 1.25rem;
+	}
+	p{
+		font-size: 0.875rem;
+	}
+	.header-mobile .navbar-collapse {
+	  flex-wrap: wrap;
+	  justify-content: center;
+	}
+	.header-mobile .navbar-collapse ul.d-flex.ms-auto{
+		margin-right:auto!important;
+		margin-bottom: 30px;
+	}
+}
