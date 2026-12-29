@@ -119,335 +119,664 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 			<div data-elementor-type="wp-post" data-elementor-id="10" class="elementor elementor-10">
 				<div class="elementor-element elementor-element-41a0837f e-con-full e-flex e-con e-parent" data-id="41a0837f" data-element_type="container" data-e-type="container">
 				<div class="elementor-element elementor-element-5c5702de elementor-widget elementor-widget-html" data-id="5c5702de" data-element_type="widget" data-e-type="widget" data-widget_type="html.default">
-					<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>JDR Law Header</title>
-
-<style>
-* {
-  box-sizing: border-box;
-}
-
-body {
-  margin: 0;
-  font-family: Arial, Helvetica, sans-serif;
-  background: #f7f8f6;
-}
-
-.header {
-  width: 100%;
-  background: #f7f8f6;
-}
-
-.header-inner {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 22px 32px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
-
-.logo {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.logo-circle {
-  width: 38px;
-  height: 38px;
-  border-radius: 50%;
-  background: #111;
-  color: #fff;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 12px;
-  font-weight: 700;
-}
-
-.logo-text {
-  font-size: 18px;
-  font-weight: 800;
-  color: #111;
-}
-
-.desktop-nav {
-  display: flex;
-  align-items: center;
-  gap: 34px;
-}
-
-.desktop-nav a {
-  color: #111;
-  text-decoration: none;
-  font-size: 14px;
-}
-
-.desktop-nav a:first-child {
-  font-weight: 700;
-}
-
-.header-right {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-
-.cta {
-  background: #000;
-  color: #fff;
-  text-decoration: none;
-  padding: 13px 20px;
-  border-radius: 40px;
-  font-size: 12px;
-  font-weight: 700;
-  white-space: nowrap;
-}
-
-.menu-btn,
-.close-btn {
-  width: 44px;
-  height: 44px;
-  border-radius: 50%;
-  border: 1px solid #ddd;
-  background: #fff;
-  cursor: pointer;
-  padding: 0;
-  display: none;
-  align-items: center;
-  justify-content: center;
-  position: relative;
-}
-
-.hamburger {
-  width: 18px;
-  height: 14px;
-  position: relative;
-}
-
-.hamburger span {
-  position: absolute;
-  left: 0;
-  width: 18px;
-  height: 2px;
-  background: #111;
-  border-radius: 2px;
-}
-
-.hamburger span:nth-child(1) {
-  top: 0;
-}
-
-.hamburger span:nth-child(2) {
-  top: 6px;
-}
-
-.hamburger span:nth-child(3) {
-  top: 12px;
-}
-
-.mobile-menu {
-  position: fixed;
-  inset: 0;
-  background: #f7f8f6;
-  z-index: 9999;
-  transform: translateY(-100%);
-  transition: transform 0.35s ease;
-  display: flex;
-  flex-direction: column;
-}
-
-.mobile-menu.active {
-  transform: translateY(0);
-}
-
-.mobile-menu-top {
-  padding: 22px 32px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
-
-.close-btn {
-  display: flex;
-}
-
-.close-btn span {
-  position: absolute;
-  width: 18px;
-  height: 2px;
-  background: #111;
-  border-radius: 2px;
-}
-
-.close-btn span:first-child {
-  transform: rotate(45deg);
-}
-
-.close-btn span:last-child {
-  transform: rotate(-45deg);
-}
-
-.mobile-menu-links {
-  flex: 1;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  flex-direction: column;
-}
-
-.mobile-menu-links a {
-  text-decoration: none;
-  color: #111;
-  font-size: 38px;
-  font-weight: 700;
-  margin: 16px 0;
-}
-
-.mobile-menu-links .mobile-cta {
-  margin-top: 40px;
-  background: #000;
-  color: #fff;
-  padding: 15px 28px;
-  border-radius: 40px;
-  font-size: 14px;
-}
-
-/* Tablet */
-@media (max-width: 1024px) {
-  .desktop-nav {
-    gap: 22px;
-  }
-
-  .header-inner {
-    padding: 22px 26px;
-  }
-}
-
-/* Mobile */
-@media (max-width: 768px) {
-  .desktop-nav {
-    display: none;
-  }
-
-  .menu-btn {
-    display: flex;
-  }
-
-  .header-inner {
-    padding: 24px 26px;
-  }
-
-  .cta {
-    padding: 12px 16px;
-    font-size: 11px;
-  }
-}
-
-/* Small Mobile */
-@media (max-width: 380px) {
-  .logo-circle {
-    width: 34px;
-    height: 34px;
-    font-size: 11px;
-  }
-
-  .logo-text {
-    font-size: 16px;
-  }
-
-  .cta {
-    padding: 11px 13px;
-    font-size: 10px;
-  }
-
-  .menu-btn,
-  .close-btn {
-    width: 40px;
-    height: 40px;
-  }
-
-  .mobile-menu-links a {
-    font-size: 32px;
-  }
-}
-</style>
-</head>
-
-<body>
-
-<header class="header">
-  <div class="header-inner">
-
-    <div class="logo">
-      <div class="logo-circle">JDR</div>
-      <div class="logo-text">Law</div>
-    </div>
-
-    <nav class="desktop-nav">
-      <a href="#">Home</a>
-      <a href="#">Services</a>
-      <a href="#">About</a>
-      <a href="#">Contact Us</a>
-    </nav>
-
-    <div class="header-right">
-      <a href="#" class="cta">Get Legal Help →</a>
-
-      <button class="menu-btn" onclick="openMenu()" aria-label="Open menu">
-        <div class="hamburger">
-          <span></span>
-          <span></span>
-          <span></span>
-        </div>
-      </button>
-    </div>
-
-  </div>
-</header>
-
-<div class="mobile-menu" id="mobileMenu">
-
-  <div class="mobile-menu-top">
-    <div class="logo">
-      <div class="logo-circle">JDR</div>
-      <div class="logo-text">Law</div>
-    </div>
-
-    <button class="close-btn" onclick="closeMenu()" aria-label="Close menu">
-      <span></span>
-      <span></span>
-    </button>
-  </div>
-
-  <div class="mobile-menu-links">
-    <a href="#" onclick="closeMenu()">Home</a>
-    <a href="#" onclick="closeMenu()">Services</a>
-    <a href="#" onclick="closeMenu()">About</a>
-    <a href="#" onclick="closeMenu()">Contact Us</a>
-    <a href="#" onclick="closeMenu()" class="mobile-cta">Get Legal Help →</a>
-  </div>
-
-</div>
-
-<script type="rocketlazyloadscript">
-function openMenu() {
-  document.getElementById("mobileMenu").classList.add("active");
-  document.body.style.overflow = "hidden";
-}
-
-function closeMenu() {
-  document.getElementById("mobileMenu").classList.remove("active");
-  document.body.style.overflow = "";
-}
-</script>
-
+					<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<title>JDR Law Header</title>
+
+
+
+<style>
+
+* {
+
+  box-sizing: border-box;
+
+}
+
+
+
+body {
+
+  margin: 0;
+
+  font-family: Arial, Helvetica, sans-serif;
+
+  background: #f7f8f6;
+
+}
+
+
+
+.header {
+
+  width: 100%;
+
+  background: #f7f8f6;
+
+}
+
+
+
+.header-inner {
+
+  max-width: 1200px;
+
+  margin: 0 auto;
+
+  padding: 22px 32px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+}
+
+
+
+.logo {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+}
+
+
+
+.logo-circle {
+
+  width: 38px;
+
+  height: 38px;
+
+  border-radius: 50%;
+
+  background: #111;
+
+  color: #fff;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  font-size: 12px;
+
+  font-weight: 700;
+
+}
+
+
+
+.logo-text {
+
+  font-size: 18px;
+
+  font-weight: 800;
+
+  color: #111;
+
+}
+
+
+
+.desktop-nav {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 34px;
+
+}
+
+
+
+.desktop-nav a {
+
+  color: #111;
+
+  text-decoration: none;
+
+  font-size: 14px;
+
+}
+
+
+
+.desktop-nav a:first-child {
+
+  font-weight: 700;
+
+}
+
+
+
+.header-right {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+}
+
+
+
+.cta {
+
+  background: #000;
+
+  color: #fff;
+
+  text-decoration: none;
+
+  padding: 13px 20px;
+
+  border-radius: 40px;
+
+  font-size: 12px;
+
+  font-weight: 700;
+
+  white-space: nowrap;
+
+}
+
+
+
+.menu-btn,
+
+.close-btn {
+
+  width: 44px;
+
+  height: 44px;
+
+  border-radius: 50%;
+
+  border: 1px solid #ddd;
+
+  background: #fff;
+
+  cursor: pointer;
+
+  padding: 0;
+
+  display: none;
+
+  align-items: center;
+
+  justify-content: center;
+
+  position: relative;
+
+}
+
+
+
+.hamburger {
+
+  width: 18px;
+
+  height: 14px;
+
+  position: relative;
+
+}
+
+
+
+.hamburger span {
+
+  position: absolute;
+
+  left: 0;
+
+  width: 18px;
+
+  height: 2px;
+
+  background: #111;
+
+  border-radius: 2px;
+
+}
+
+
+
+.hamburger span:nth-child(1) {
+
+  top: 0;
+
+}
+
+
+
+.hamburger span:nth-child(2) {
+
+  top: 6px;
+
+}
+
+
+
+.hamburger span:nth-child(3) {
+
+  top: 12px;
+
+}
+
+
+
+.mobile-menu {
+
+  position: fixed;
+
+  inset: 0;
+
+  background: #f7f8f6;
+
+  z-index: 9999;
+
+  transform: translateY(-100%);
+
+  transition: transform 0.35s ease;
+
+  display: flex;
+
+  flex-direction: column;
+
+}
+
+
+
+.mobile-menu.active {
+
+  transform: translateY(0);
+
+}
+
+
+
+.mobile-menu-top {
+
+  padding: 22px 32px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+}
+
+
+
+.close-btn {
+
+  display: flex;
+
+}
+
+
+
+.close-btn span {
+
+  position: absolute;
+
+  width: 18px;
+
+  height: 2px;
+
+  background: #111;
+
+  border-radius: 2px;
+
+}
+
+
+
+.close-btn span:first-child {
+
+  transform: rotate(45deg);
+
+}
+
+
+
+.close-btn span:last-child {
+
+  transform: rotate(-45deg);
+
+}
+
+
+
+.mobile-menu-links {
+
+  flex: 1;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  text-align: center;
+
+  flex-direction: column;
+
+}
+
+
+
+.mobile-menu-links a {
+
+  text-decoration: none;
+
+  color: #111;
+
+  font-size: 38px;
+
+  font-weight: 700;
+
+  margin: 16px 0;
+
+}
+
+
+
+.mobile-menu-links .mobile-cta {
+
+  margin-top: 40px;
+
+  background: #000;
+
+  color: #fff;
+
+  padding: 15px 28px;
+
+  border-radius: 40px;
+
+  font-size: 14px;
+
+}
+
+
+
+/* Tablet */
+
+@media (max-width: 1024px) {
+
+  .desktop-nav {
+
+    gap: 22px;
+
+  }
+
+
+
+  .header-inner {
+
+    padding: 22px 26px;
+
+  }
+
+}
+
+
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+  .desktop-nav {
+
+    display: none;
+
+  }
+
+
+
+  .menu-btn {
+
+    display: flex;
+
+  }
+
+
+
+  .header-inner {
+
+    padding: 24px 26px;
+
+  }
+
+
+
+  .cta {
+
+    padding: 12px 16px;
+
+    font-size: 11px;
+
+  }
+
+}
+
+
+
+/* Small Mobile */
+
+@media (max-width: 380px) {
+
+  .logo-circle {
+
+    width: 34px;
+
+    height: 34px;
+
+    font-size: 11px;
+
+  }
+
+
+
+  .logo-text {
+
+    font-size: 16px;
+
+  }
+
+
+
+  .cta {
+
+    padding: 11px 13px;
+
+    font-size: 10px;
+
+  }
+
+
+
+  .menu-btn,
+
+  .close-btn {
+
+    width: 40px;
+
+    height: 40px;
+
+  }
+
+
+
+  .mobile-menu-links a {
+
+    font-size: 32px;
+
+  }
+
+}
+
+</style>
+
+</head>
+
+
+
+<body>
+
+
+
+<header class="header">
+
+  <div class="header-inner">
+
+
+
+    <div class="logo">
+
+      <div class="logo-circle">JDR</div>
+
+      <div class="logo-text">Law</div>
+
+    </div>
+
+
+
+    <nav class="desktop-nav">
+
+      <a href="#">Home</a>
+
+      <a href="#">Services</a>
+
+      <a href="#">About</a>
+
+      <a href="#">Contact Us</a>
+
+    </nav>
+
+
+
+    <div class="header-right">
+
+      <a href="#" class="cta">Get Legal Help →</a>
+
+
+
+      <button class="menu-btn" onclick="openMenu()" aria-label="Open menu">
+
+        <div class="hamburger">
+
+          <span></span>
+
+          <span></span>
+
+          <span></span>
+
+        </div>
+
+      </button>
+
+    </div>
+
+
+
+  </div>
+
+</header>
+
+
+
+<div class="mobile-menu" id="mobileMenu">
+
+
+
+  <div class="mobile-menu-top">
+
+    <div class="logo">
+
+      <div class="logo-circle">JDR</div>
+
+      <div class="logo-text">Law</div>
+
+    </div>
+
+
+
+    <button class="close-btn" onclick="closeMenu()" aria-label="Close menu">
+
+      <span></span>
+
+      <span></span>
+
+    </button>
+
+  </div>
+
+
+
+  <div class="mobile-menu-links">
+
+    <a href="#" onclick="closeMenu()">Home</a>
+
+    <a href="#" onclick="closeMenu()">Services</a>
+
+    <a href="#" onclick="closeMenu()">About</a>
+
+    <a href="#" onclick="closeMenu()">Contact Us</a>
+
+    <a href="#" onclick="closeMenu()" class="mobile-cta">Get Legal Help →</a>
+
+  </div>
+
+
+
+</div>
+
+
+
+<script type="rocketlazyloadscript">
+
+function openMenu() {
+
+  document.getElementById("mobileMenu").classList.add("active");
+
+  document.body.style.overflow = "hidden";
+
+}
+
+
+
+function closeMenu() {
+
+  document.getElementById("mobileMenu").classList.remove("active");
+
+  document.body.style.overflow = "";
+
+}
+
+</script>
+
+
+
 <script data-static-demo-forms="true">
 (function () {
   function showDemoConfirmation(form) {
@@ -479,638 +808,1266 @@ function closeMenu() {
   };
 })();
 </script>
-</body>
+</body>
+
 </html>				</div>
 				</div>
 		<div class="elementor-element elementor-element-aab0f86 e-con e-atomic-element e-flexbox-base e-default-div e-aab0f86-5b50aee " data-id="aab0f86" data-element_type="e-flexbox" data-e-type="e-flexbox" data-interaction-id="aab0f86">
     		<div class="elementor-element elementor-element-995b1b6 elementor-widget elementor-widget-html" data-id="995b1b6" data-element_type="widget" data-e-type="widget" data-widget_type="html.default">
-					<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>JDR Law Hero Section</title>
-
-<style>
-*{
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
-}
-
-html{
-  scroll-behavior:smooth;
-}
-
-body{
-  font-family:Inter, Arial, sans-serif;
-  background:#eeeeee;
-  color:#111111;
-  overflow-x:hidden;
-}
-
-a{
-  text-decoration:none;
-  color:inherit;
-}
-
-img{
-  display:block;
-}
-
-/* ================= HERO ================= */
-
-.hero{
-  width:100%;
-  min-height:100vh;
-  background:#eeeeee;
-  overflow:hidden;
-  position:relative;
-}
-
-.hero-inner{
-  width:min(1440px,100%);
-  min-height:100vh;
-  margin:0 auto;
-  display:grid;
-  grid-template-columns:54% 46%;
-  position:relative;
-}
-
-/* ================= LEFT COLUMN ================= */
-
-.hero-left{
-  position:relative;
-  z-index:10;
-  padding-left:42px;
-  padding-top:70px;
-  padding-bottom:60px;
-  display:flex;
-  flex-direction:column;
-  justify-content:center;
-}
-
-.hero-title{
-  font-size:clamp(58px,6.9vw,104px);
-  line-height:.94;
-  letter-spacing:-4px;
-  font-weight:700;
-  max-width:760px;
-}
-
-.hero-title span{
-  color:#777777;
-}
-
-.hero-desc{
-  width:560px;
-  max-width:92%;
-  margin-top:28px;
-  color:#565656;
-  font-size:16px;
-  line-height:1.8;
-  letter-spacing:.2px;
-}
-
-.hero-actions{
-  margin-top:34px;
-  display:flex;
-  align-items:center;
-  gap:18px;
-  flex-wrap:wrap;
-}
-
-.btn{
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  gap:9px;
-  height:47px;
-  padding:0 24px;
-  border-radius:999px;
-  font-size:13px;
-  font-weight:700;
-  transition:.35s ease;
-  cursor:pointer;
-  border:none;
-}
-
-.btn-orange{
-  background:#ff5a00;
-  color:#ffffff;
-}
-
-.btn-dark{
-  background:#111a31;
-  color:#ffffff;
-}
-
-.btn:hover{
-  transform:translateY(-5px);
-  box-shadow:0 18px 35px rgba(0,0,0,.18);
-}
-
-.protection-card{
-  margin-top:56px;
-  display:flex;
-  align-items:center;
-  gap:20px;
-}
-
-.attorney-img{
-  width:126px;
-  height:126px;
-  border-radius:24px;
-  position:relative;
-  flex-shrink:0;
-}
-
-.attorney-img img{
-  width:100%;
-  height:100%;
-  object-fit:cover;
-  border-radius:24px;
-}
-
-.attorney-arrow{
-  position:absolute;
-  top:-13px;
-  right:-13px;
-  width:48px;
-  height:48px;
-  border-radius:50%;
-  background:#000000;
-  color:#ffffff;
-  display:grid;
-  place-items:center;
-  font-size:20px;
-  border:6px solid #eeeeee;
-  transition:.35s ease;
-}
-
-.protection-card:hover .attorney-arrow{
-  transform:rotate(45deg);
-}
-
-.protection-text h4{
-  font-size:18px;
-  line-height:1.15;
-  font-weight:600;
-  letter-spacing:.4px;
-}
-
-.protection-text a{
-  display:inline-block;
-  margin-top:24px;
-  font-size:12px;
-  font-weight:700;
-  text-decoration:underline;
-  text-underline-offset:4px;
-}
-
-/* ================= RIGHT COLUMN ================= */
-
-.hero-right{
-  position:relative;
-  min-height:100vh;
-  overflow:visible;
-}
-
-.stat-card{
-  position:absolute;
-  top:42px;
-  right:188px;
-  z-index:8;
-}
-
-.stat-card strong{
-  display:block;
-  font-size:42px;
-  line-height:1;
-  font-weight:500;
-  letter-spacing:-1px;
-}
-
-.partner-pill{
-  margin-top:12px;
-  display:flex;
-  align-items:center;
-  gap:10px;
-  padding:8px 12px;
-  border-radius:999px;
-  background:rgba(255,255,255,.55);
-  backdrop-filter:blur(12px);
-  -webkit-backdrop-filter:blur(12px);
-}
-
-.partner-pill img{
-  width:38px;
-  height:38px;
-  border-radius:50%;
-  object-fit:cover;
-}
-
-.partner-pill p{
-  font-size:12px;
-  line-height:1.35;
-  color:#555;
-  white-space:nowrap;
-}
-
-.partner-pill b{
-  color:#222;
-  font-weight:700;
-}
-
-.partner-arrow{
-  width:34px;
-  height:34px;
-  border-radius:50%;
-  background:#ffffff;
-  color:#111;
-  display:grid;
-  place-items:center;
-  font-weight:700;
-  transition:.35s ease;
-}
-
-.partner-pill:hover .partner-arrow{
-  transform:rotate(45deg);
-}
-
-/* Statue fixed composition */
-.statue-wrap{
-  position:absolute;
-  right:-95px;
-  bottom:0;
-  width:760px;
-  height:88vh;
-  min-height:660px;
-  max-height:850px;
-  z-index:3;
-  pointer-events:none;
-}
-
-.lady-statue{
-  position:absolute;
-  right:0;
-  bottom:0;
-  height:100%;
-  width:auto;
-  max-width:none;
-  object-fit:contain;
-  filter:drop-shadow(0 32px 32px rgba(0,0,0,.22));
-  animation:statueIn .7s cubic-bezier(.16,1,.3,1) both;
-}
-
-.social-pill{
-  position:absolute;
-  bottom:24px;
-  left:44%;
-  transform:translateX(-50%);
-  z-index:9;
-  display:flex;
-  align-items:center;
-  gap:16px;
-  padding:9px 20px;
-  background:#e7dfea;
-  color:#777777;
-  border-radius:999px;
-  font-size:15px;
-}
-
-.social-pill span{
-  display:inline-flex;
-  transition:.3s ease;
-}
-
-.social-pill span:hover{
-  color:#111;
-  transform:translateY(-3px);
-}
-
-/* ================= ANIMATION ================= */
-/* Faster, snappier reveal — short duration + tight stagger so text
-   appears almost immediately with a smooth (not delayed) feel */
-
-.reveal{
-  opacity:0;
-  transform:translateY(20px);
-  transition:opacity .45s cubic-bezier(.16,1,.3,1),
-             transform .45s cubic-bezier(.16,1,.3,1);
-  will-change:opacity, transform;
-}
-
-.reveal.active{
-  opacity:1;
-  transform:translateY(0);
-}
-
-.delay-1{transition-delay:.05s}
-.delay-2{transition-delay:.1s}
-.delay-3{transition-delay:.15s}
-
-@keyframes statueIn{
-  from{
-    opacity:0;
-    transform:translateX(50px) scale(.98);
-  }
-  to{
-    opacity:1;
-    transform:translateX(0) scale(1);
-  }
-}
-
-/* ================= RESPONSIVE ================= */
-
-@media(max-width:1280px){
-  .hero-left{
-    padding-left:36px;
-  }
-
-  .hero-title{
-    font-size:clamp(54px,6.6vw,90px);
-  }
-
-  .stat-card{
-    right:120px;
-  }
-
-  .statue-wrap{
-    right:-145px;
-    width:720px;
-  }
-}
-
-@media(max-width:1024px){
-  .hero-inner{
-    grid-template-columns:53% 47%;
-  }
-
-  .hero-title{
-    font-size:58px;
-    letter-spacing:-2.5px;
-  }
-
-  .hero-desc{
-    font-size:14px;
-  }
-
-  .stat-card{
-    right:60px;
-  }
-
-  .statue-wrap{
-    right:-180px;
-    height:78vh;
-    min-height:600px;
-  }
-}
-
-@media(max-width:900px){
-  .hero{
-    min-height:auto;
-  }
-
-  .hero-inner{
-    grid-template-columns:1fr;
-    min-height:auto;
-  }
-
-  .hero-left{
-    padding:42px 24px 0;
-  }
-
-  .hero-title{
-    font-size:52px;
-    line-height:1;
-    letter-spacing:-2px;
-  }
-
-  .hero-desc{
-    width:100%;
-    margin-top:20px;
-  }
-
-  .protection-card{
-    margin-top:38px;
-  }
-
-  .hero-right{
-    min-height:520px;
-    margin-top:20px;
-  }
-
-  .stat-card{
-    top:0;
-    right:24px;
-  }
-
-  .stat-card strong{
-    font-size:34px;
-  }
-
-  .statue-wrap{
-    position:absolute;
-    right:0;
-    bottom:0;
-    height:60%;          /* Reduced from 100% */
-    width:auto;
-    max-width:none;
-    object-fit:default;
-    filter:drop-shadow(0 32px 32px rgba(0,0,0,.22));
-    animation:statueIn .7s cubic-bezier(.16,1,.3,1) both;
-  }
-
-  .social-pill{
-    bottom:18px;
-    left:50%;
-  }
-}
-
-@media(max-width:520px){
-  .hero-left{
-    padding:34px 18px 0;
-  }
-
-  .hero-title{
-    font-size:43px;
-  }
-
-  .hero-desc{
-    font-size:13px;
-    line-height:1.7;
-  }
-
-  .btn{
-    height:42px;
-    padding:0 17px;
-    font-size:11px;
-  }
-
-  .protection-card{
-    gap:15px;
-    margin-top:34px;
-  }
-
-  .attorney-img{
-    width:94px;
-    height:94px;
-    border-radius:18px;
-  }
-
-  .attorney-img img{
-    border-radius:18px;
-  }
-
-  .attorney-arrow{
-    width:38px;
-    height:38px;
-    font-size:16px;
-    border-width:5px;
-  }
-
-  .protection-text h4{
-    font-size:14px;
-  }
-
-  .protection-text a{
-    font-size:10px;
-    margin-top:16px;
-  }
-
-  .hero-right{
-    min-height:420px;
-  }
-
-  .stat-card{
-    right:12px;
-    top:0;
-  }
-
-  .partner-pill{
-    padding:6px 9px;
-    gap:7px;
-  }
-
-  .partner-pill img{
-    width:31px;
-    height:31px;
-  }
-
-  .partner-pill p{
-    font-size:10px;
-  }
-
-  .partner-arrow{
-    width:28px;
-    height:28px;
-    font-size:13px;
-  }
-
-  .statue-wrap{
-    height:410px;
-    width:430px;
-    right:-120px;
-  }
-
-  .social-pill{
-    padding:8px 17px;
-    font-size:13px;
-    bottom:14px;
-  }
-  
-}
-</style>
-</head>
-
-<body>
-
-<section class="hero">
-  <div class="hero-inner">
-
-    <div class="hero-left">
-      <h1 class="hero-title reveal">
-        Your Trusted<br>
-        Legal <span>Advocate</span><br>
-        in Family <span>Law</span>
-      </h1>
-
-      <p class="hero-desc reveal delay-1">
-        Compassionate representation for divorce, custody, support, and adoption matters when your family needs clarity and steady guidance.
-      </p>
-
-      <div class="hero-actions reveal delay-2">
-        <a href="#" class="btn btn-orange">Schedule a Consultation →</a>
-        <a href="#" class="btn btn-dark">Learn More →</a>
-      </div>
-
-      <div class="protection-card reveal delay-3">
-        <div class="attorney-img">
-          <img decoding="async" src="/portfolio/lawfirm/wp-content/uploads/2026/07/Subtract.png">
-          <div class="attorney-arrow">↗</div>
-        </div>
-
-        <div class="protection-text">
-          <h4>PROTECTING EVERY<br>DECISION YOU MAKE</h4>
-          <a href="#">GET STARTED ›</a>
-        </div>
-      </div>
-    </div>
-
-    <div class="hero-right">
-      <div class="stat-card reveal">
-        <strong>28K</strong>
-
-        <div class="partner-pill">
-          <img decoding="async" src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=200&q=80" alt="Client">
-          <p><b>Partner With Us As We</b><br>Protect Your Rights</p>
-          <div class="partner-arrow">↗</div>
-        </div>
-      </div>
-
-      <div class="statue-wrap">
-        <img decoding="async" 
-  class="lady-statue" 
-  src="/portfolio/lawfirm/wp-content/uploads/2026/07/Clip-path-group-1.png" 
-  alt="Lady Justice statue"
-/>
-      </div>
-
-      <div class="social-pill reveal delay-3">
-        <span>◎</span>
-        <span>✦</span>
-        <span>𝕏</span>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<script type="rocketlazyloadscript">
-/*
-  IMPORTANT: this HTML block is injected by Elementor after the main page
-  has already finished loading, so "DOMContentLoaded" has usually already
-  fired by the time this script runs — a listener for it here would never
-  fire, leaving every .reveal element stuck at opacity:0 forever.
-
-  This script sits right after the elements it targets, so they already
-  exist in the DOM the moment it runs. We just need one animation frame
-  to let the browser paint the initial (hidden) state before switching to
-  "active" — otherwise the transition can snap straight to the end state
-  instead of animating. A double rAF guarantees that paint has happened.
-*/
-(function () {
-  function reveal() {
-    document.querySelectorAll(".reveal").forEach((el) => {
-      el.classList.add("active");
-    });
-  }
-  requestAnimationFrame(() => requestAnimationFrame(reveal));
-})();
-</script>
-
-</body>
+					<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<title>JDR Law Hero Section</title>
+
+
+
+<style>
+
+*{
+
+  margin:0;
+
+  padding:0;
+
+  box-sizing:border-box;
+
+}
+
+
+
+html{
+
+  scroll-behavior:smooth;
+
+}
+
+
+
+body{
+
+  font-family:Inter, Arial, sans-serif;
+
+  background:#eeeeee;
+
+  color:#111111;
+
+  overflow-x:hidden;
+
+}
+
+
+
+a{
+
+  text-decoration:none;
+
+  color:inherit;
+
+}
+
+
+
+img{
+
+  display:block;
+
+}
+
+
+
+/* ================= HERO ================= */
+
+
+
+.hero{
+
+  width:100%;
+
+  min-height:100vh;
+
+  background:#eeeeee;
+
+  overflow:hidden;
+
+  position:relative;
+
+}
+
+
+
+.hero-inner{
+
+  width:min(1440px,100%);
+
+  min-height:100vh;
+
+  margin:0 auto;
+
+  display:grid;
+
+  grid-template-columns:54% 46%;
+
+  position:relative;
+
+}
+
+
+
+/* ================= LEFT COLUMN ================= */
+
+
+
+.hero-left{
+
+  position:relative;
+
+  z-index:10;
+
+  padding-left:42px;
+
+  padding-top:70px;
+
+  padding-bottom:60px;
+
+  display:flex;
+
+  flex-direction:column;
+
+  justify-content:center;
+
+}
+
+
+
+.hero-title{
+
+  font-size:clamp(58px,6.9vw,104px);
+
+  line-height:.94;
+
+  letter-spacing:-4px;
+
+  font-weight:700;
+
+  max-width:760px;
+
+}
+
+
+
+.hero-title span{
+
+  color:#777777;
+
+}
+
+
+
+.hero-desc{
+
+  width:560px;
+
+  max-width:92%;
+
+  margin-top:28px;
+
+  color:#565656;
+
+  font-size:16px;
+
+  line-height:1.8;
+
+  letter-spacing:.2px;
+
+}
+
+
+
+.hero-actions{
+
+  margin-top:34px;
+
+  display:flex;
+
+  align-items:center;
+
+  gap:18px;
+
+  flex-wrap:wrap;
+
+}
+
+
+
+.btn{
+
+  display:inline-flex;
+
+  align-items:center;
+
+  justify-content:center;
+
+  gap:9px;
+
+  height:47px;
+
+  padding:0 24px;
+
+  border-radius:999px;
+
+  font-size:13px;
+
+  font-weight:700;
+
+  transition:.35s ease;
+
+  cursor:pointer;
+
+  border:none;
+
+}
+
+
+
+.btn-orange{
+
+  background:#ff5a00;
+
+  color:#ffffff;
+
+}
+
+
+
+.btn-dark{
+
+  background:#111a31;
+
+  color:#ffffff;
+
+}
+
+
+
+.btn:hover{
+
+  transform:translateY(-5px);
+
+  box-shadow:0 18px 35px rgba(0,0,0,.18);
+
+}
+
+
+
+.protection-card{
+
+  margin-top:56px;
+
+  display:flex;
+
+  align-items:center;
+
+  gap:20px;
+
+}
+
+
+
+.attorney-img{
+
+  width:126px;
+
+  height:126px;
+
+  border-radius:24px;
+
+  position:relative;
+
+  flex-shrink:0;
+
+}
+
+
+
+.attorney-img img{
+
+  width:100%;
+
+  height:100%;
+
+  object-fit:cover;
+
+  border-radius:24px;
+
+}
+
+
+
+.attorney-arrow{
+
+  position:absolute;
+
+  top:-13px;
+
+  right:-13px;
+
+  width:48px;
+
+  height:48px;
+
+  border-radius:50%;
+
+  background:#000000;
+
+  color:#ffffff;
+
+  display:grid;
+
+  place-items:center;
+
+  font-size:20px;
+
+  border:6px solid #eeeeee;
+
+  transition:.35s ease;
+
+}
+
+
+
+.protection-card:hover .attorney-arrow{
+
+  transform:rotate(45deg);
+
+}
+
+
+
+.protection-text h4{
+
+  font-size:18px;
+
+  line-height:1.15;
+
+  font-weight:600;
+
+  letter-spacing:.4px;
+
+}
+
+
+
+.protection-text a{
+
+  display:inline-block;
+
+  margin-top:24px;
+
+  font-size:12px;
+
+  font-weight:700;
+
+  text-decoration:underline;
+
+  text-underline-offset:4px;
+
+}
+
+
+
+/* ================= RIGHT COLUMN ================= */
+
+
+
+.hero-right{
+
+  position:relative;
+
+  min-height:100vh;
+
+  overflow:visible;
+
+}
+
+
+
+.stat-card{
+
+  position:absolute;
+
+  top:42px;
+
+  right:188px;
+
+  z-index:8;
+
+}
+
+
+
+.stat-card strong{
+
+  display:block;
+
+  font-size:42px;
+
+  line-height:1;
+
+  font-weight:500;
+
+  letter-spacing:-1px;
+
+}
+
+
+
+.partner-pill{
+
+  margin-top:12px;
+
+  display:flex;
+
+  align-items:center;
+
+  gap:10px;
+
+  padding:8px 12px;
+
+  border-radius:999px;
+
+  background:rgba(255,255,255,.55);
+
+  backdrop-filter:blur(12px);
+
+  -webkit-backdrop-filter:blur(12px);
+
+}
+
+
+
+.partner-pill img{
+
+  width:38px;
+
+  height:38px;
+
+  border-radius:50%;
+
+  object-fit:cover;
+
+}
+
+
+
+.partner-pill p{
+
+  font-size:12px;
+
+  line-height:1.35;
+
+  color:#555;
+
+  white-space:nowrap;
+
+}
+
+
+
+.partner-pill b{
+
+  color:#222;
+
+  font-weight:700;
+
+}
+
+
+
+.partner-arrow{
+
+  width:34px;
+
+  height:34px;
+
+  border-radius:50%;
+
+  background:#ffffff;
+
+  color:#111;
+
+  display:grid;
+
+  place-items:center;
+
+  font-weight:700;
+
+  transition:.35s ease;
+
+}
+
+
+
+.partner-pill:hover .partner-arrow{
+
+  transform:rotate(45deg);
+
+}
+
+
+
+/* Statue fixed composition */
+
+.statue-wrap{
+
+  position:absolute;
+
+  right:-95px;
+
+  bottom:0;
+
+  width:760px;
+
+  height:88vh;
+
+  min-height:660px;
+
+  max-height:850px;
+
+  z-index:3;
+
+  pointer-events:none;
+
+}
+
+
+
+.lady-statue{
+
+  position:absolute;
+
+  right:0;
+
+  bottom:0;
+
+  height:100%;
+
+  width:auto;
+
+  max-width:none;
+
+  object-fit:contain;
+
+  filter:drop-shadow(0 32px 32px rgba(0,0,0,.22));
+
+  animation:statueIn .7s cubic-bezier(.16,1,.3,1) both;
+
+}
+
+
+
+.social-pill{
+
+  position:absolute;
+
+  bottom:24px;
+
+  left:44%;
+
+  transform:translateX(-50%);
+
+  z-index:9;
+
+  display:flex;
+
+  align-items:center;
+
+  gap:16px;
+
+  padding:9px 20px;
+
+  background:#e7dfea;
+
+  color:#777777;
+
+  border-radius:999px;
+
+  font-size:15px;
+
+}
+
+
+
+.social-pill span{
+
+  display:inline-flex;
+
+  transition:.3s ease;
+
+}
+
+
+
+.social-pill span:hover{
+
+  color:#111;
+
+  transform:translateY(-3px);
+
+}
+
+
+
+/* ================= ANIMATION ================= */
+
+/* Faster, snappier reveal — short duration + tight stagger so text
+
+   appears almost immediately with a smooth (not delayed) feel */
+
+
+
+.reveal{
+
+  opacity:0;
+
+  transform:translateY(20px);
+
+  transition:opacity .45s cubic-bezier(.16,1,.3,1),
+
+             transform .45s cubic-bezier(.16,1,.3,1);
+
+  will-change:opacity, transform;
+
+}
+
+
+
+.reveal.active{
+
+  opacity:1;
+
+  transform:translateY(0);
+
+}
+
+
+
+.delay-1{transition-delay:.05s}
+
+.delay-2{transition-delay:.1s}
+
+.delay-3{transition-delay:.15s}
+
+
+
+@keyframes statueIn{
+
+  from{
+
+    opacity:0;
+
+    transform:translateX(50px) scale(.98);
+
+  }
+
+  to{
+
+    opacity:1;
+
+    transform:translateX(0) scale(1);
+
+  }
+
+}
+
+
+
+/* ================= RESPONSIVE ================= */
+
+
+
+@media(max-width:1280px){
+
+  .hero-left{
+
+    padding-left:36px;
+
+  }
+
+
+
+  .hero-title{
+
+    font-size:clamp(54px,6.6vw,90px);
+
+  }
+
+
+
+  .stat-card{
+
+    right:120px;
+
+  }
+
+
+
+  .statue-wrap{
+
+    right:-145px;
+
+    width:720px;
+
+  }
+
+}
+
+
+
+@media(max-width:1024px){
+
+  .hero-inner{
+
+    grid-template-columns:53% 47%;
+
+  }
+
+
+
+  .hero-title{
+
+    font-size:58px;
+
+    letter-spacing:-2.5px;
+
+  }
+
+
+
+  .hero-desc{
+
+    font-size:14px;
+
+  }
+
+
+
+  .stat-card{
+
+    right:60px;
+
+  }
+
+
+
+  .statue-wrap{
+
+    right:-180px;
+
+    height:78vh;
+
+    min-height:600px;
+
+  }
+
+}
+
+
+
+@media(max-width:900px){
+
+  .hero{
+
+    min-height:auto;
+
+  }
+
+
+
+  .hero-inner{
+
+    grid-template-columns:1fr;
+
+    min-height:auto;
+
+  }
+
+
+
+  .hero-left{
+
+    padding:42px 24px 0;
+
+  }
+
+
+
+  .hero-title{
+
+    font-size:52px;
+
+    line-height:1;
+
+    letter-spacing:-2px;
+
+  }
+
+
+
+  .hero-desc{
+
+    width:100%;
+
+    margin-top:20px;
+
+  }
+
+
+
+  .protection-card{
+
+    margin-top:38px;
+
+  }
+
+
+
+  .hero-right{
+
+    min-height:520px;
+
+    margin-top:20px;
+
+  }
+
+
+
+  .stat-card{
+
+    top:0;
+
+    right:24px;
+
+  }
+
+
+
+  .stat-card strong{
+
+    font-size:34px;
+
+  }
+
+
+
+  .statue-wrap{
+
+    position:absolute;
+
+    right:0;
+
+    bottom:0;
+
+    height:60%;          /* Reduced from 100% */
+
+    width:auto;
+
+    max-width:none;
+
+    object-fit:default;
+
+    filter:drop-shadow(0 32px 32px rgba(0,0,0,.22));
+
+    animation:statueIn .7s cubic-bezier(.16,1,.3,1) both;
+
+  }
+
+
+
+  .social-pill{
+
+    bottom:18px;
+
+    left:50%;
+
+  }
+
+}
+
+
+
+@media(max-width:520px){
+
+  .hero-left{
+
+    padding:34px 18px 0;
+
+  }
+
+
+
+  .hero-title{
+
+    font-size:43px;
+
+  }
+
+
+
+  .hero-desc{
+
+    font-size:13px;
+
+    line-height:1.7;
+
+  }
+
+
+
+  .btn{
+
+    height:42px;
+
+    padding:0 17px;
+
+    font-size:11px;
+
+  }
+
+
+
+  .protection-card{
+
+    gap:15px;
+
+    margin-top:34px;
+
+  }
+
+
+
+  .attorney-img{
+
+    width:94px;
+
+    height:94px;
+
+    border-radius:18px;
+
+  }
+
+
+
+  .attorney-img img{
+
+    border-radius:18px;
+
+  }
+
+
+
+  .attorney-arrow{
+
+    width:38px;
+
+    height:38px;
+
+    font-size:16px;
+
+    border-width:5px;
+
+  }
+
+
+
+  .protection-text h4{
+
+    font-size:14px;
+
+  }
+
+
+
+  .protection-text a{
+
+    font-size:10px;
+
+    margin-top:16px;
+
+  }
+
+
+
+  .hero-right{
+
+    min-height:420px;
+
+  }
+
+
+
+  .stat-card{
+
+    right:12px;
+
+    top:0;
+
+  }
+
+
+
+  .partner-pill{
+
+    padding:6px 9px;
+
+    gap:7px;
+
+  }
+
+
+
+  .partner-pill img{
+
+    width:31px;
+
+    height:31px;
+
+  }
+
+
+
+  .partner-pill p{
+
+    font-size:10px;
+
+  }
+
+
+
+  .partner-arrow{
+
+    width:28px;
+
+    height:28px;
+
+    font-size:13px;
+
+  }
+
+
+
+  .statue-wrap{
+
+    height:410px;
+
+    width:430px;
+
+    right:-120px;
+
+  }
+
+
+
+  .social-pill{
+
+    padding:8px 17px;
+
+    font-size:13px;
+
+    bottom:14px;
+
+  }
+
+  
+
+}
+
+</style>
+
+</head>
+
+
+
+<body>
+
+
+
+<section class="hero">
+
+  <div class="hero-inner">
+
+
+
+    <div class="hero-left">
+
+      <h1 class="hero-title reveal">
+
+        Your Trusted<br>
+
+        Legal <span>Advocate</span><br>
+
+        in Family <span>Law</span>
+
+      </h1>
+
+
+
+      <p class="hero-desc reveal delay-1">
+
+        Compassionate representation for divorce, custody, support, and adoption matters when your family needs clarity and steady guidance.
+
+      </p>
+
+
+
+      <div class="hero-actions reveal delay-2">
+
+        <a href="#" class="btn btn-orange">Schedule a Consultation →</a>
+
+        <a href="#" class="btn btn-dark">Learn More →</a>
+
+      </div>
+
+
+
+      <div class="protection-card reveal delay-3">
+
+        <div class="attorney-img">
+
+          <img decoding="async" src="/portfolio/lawfirm/wp-content/uploads/2026/07/Subtract.png">
+
+          <div class="attorney-arrow">↗</div>
+
+        </div>
+
+
+
+        <div class="protection-text">
+
+          <h4>PROTECTING EVERY<br>DECISION YOU MAKE</h4>
+
+          <a href="#">GET STARTED ›</a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+
+    <div class="hero-right">
+
+      <div class="stat-card reveal">
+
+        <strong>28K</strong>
+
+
+
+        <div class="partner-pill">
+
+          <img decoding="async" src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=200&q=80" alt="Client">
+
+          <p><b>Partner With Us As We</b><br>Protect Your Rights</p>
+
+          <div class="partner-arrow">↗</div>
+
+        </div>
+
+      </div>
+
+
+
+      <div class="statue-wrap">
+
+        <img decoding="async" 
+
+  class="lady-statue" 
+
+  src="/portfolio/lawfirm/wp-content/uploads/2026/07/Clip-path-group-1.png" 
+
+  alt="Lady Justice statue"
+
+/>
+
+      </div>
+
+
+
+      <div class="social-pill reveal delay-3">
+
+        <span>◎</span>
+
+        <span>✦</span>
+
+        <span>𝕏</span>
+
+      </div>
+
+    </div>
+
+
+
+  </div>
+
+</section>
+
+
+
+<script type="rocketlazyloadscript">
+
+/*
+
+  IMPORTANT: this HTML block is injected by Elementor after the main page
+
+  has already finished loading, so "DOMContentLoaded" has usually already
+
+  fired by the time this script runs — a listener for it here would never
+
+  fire, leaving every .reveal element stuck at opacity:0 forever.
+
+
+
+  This script sits right after the elements it targets, so they already
+
+  exist in the DOM the moment it runs. We just need one animation frame
+
+  to let the browser paint the initial (hidden) state before switching to
+
+  "active" — otherwise the transition can snap straight to the end state
+
+  instead of animating. A double rAF guarantees that paint has happened.
+
+*/
+
+(function () {
+
+  function reveal() {
+
+    document.querySelectorAll(".reveal").forEach((el) => {
+
+      el.classList.add("active");
+
+    });
+
+  }
+
+  requestAnimationFrame(() => requestAnimationFrame(reveal));
+
+})();
+
+</script>
+
+
+
+</body>
+
 </html>				</div>
 		
 </div>
@@ -1228,1561 +2185,3090 @@ function jdrClick(message){const popup=document.getElementById('jdrPopup');if(!p
 					</a>
 								</div>
 				<div class="elementor-element elementor-element-4ceb5b44 elementor-widget elementor-widget-html" data-id="4ceb5b44" data-element_type="widget" data-e-type="widget" data-widget_type="html.default">
-					<div style="width:100%;text-align:center;font-family:Inter, sans-serif;padding:10px 0;">
-  <h1 style="margin:0;color:#111;font-size:82px;font-weight:600;line-height:1.15;letter-spacing:0.5px;">
-    Comprehensive Family<br>
-    <span style="color:#ff7300;">Law</span> Services
-  </h1>
+					<div style="width:100%;text-align:center;font-family:Inter, sans-serif;padding:10px 0;">
+
+  <h1 style="margin:0;color:#111;font-size:82px;font-weight:600;line-height:1.15;letter-spacing:0.5px;">
+
+    Comprehensive Family<br>
+
+    <span style="color:#ff7300;">Law</span> Services
+
+  </h1>
+
 </div>				</div>
 				<div class="elementor-element elementor-element-6badb95b elementor-widget elementor-widget-html" data-id="6badb95b" data-element_type="widget" data-e-type="widget" data-widget_type="html.default">
-					<style>
-.acc{
-  font-family:Inter, Arial, sans-serif;
-  width:100%;
-  overflow:hidden;
-}
-
-.acc .item{
-  display:grid;
-  grid-template-columns:280px 120px 1fr 180px;
-  gap:40px;
-  align-items:center;
-  border-top:1px solid #d8d8d8;
-  padding:18px 26px;
-  cursor:pointer;
-  opacity:1;
-  transform:translateY(0);
-  transition:all .45s ease;
-  animation:itemReveal .9s ease both;
-}
-
-.acc .item:nth-child(1){animation-delay:.1s;}
-.acc .item:nth-child(2){animation-delay:.25s;}
-.acc .item:nth-child(3){animation-delay:.4s;}
-.acc .item:nth-child(4){animation-delay:.55s;}
-
-.acc .item:hover{
-  background:#f4f5f6 !important;
-  transform:translateY(-10px) scale(1.01) !important;
-  box-shadow:0 20px 50px rgba(0,0,0,.12);
-  border-radius:16px;
-}
-
-.acc .img-wrap{
-  padding:16px 0;
-  overflow:hidden;
-  border-radius:12px;
-}
-
-.acc .img-wrap img{
-  width:318px;
-  height:160px;
-  object-fit:cover;
-  border-radius:12px;
-  display:block;
-  transition:all .45s ease;
-  filter:grayscale(35%);
-}
-
-.acc .item:hover img{
-  transform:scale(1.12);
-  filter:grayscale(0%);
-}
-
-.acc .num{
-  font-size:40px;
-  font-weight:600;
-  transition:all .35s ease;
-}
-
-.acc .item:hover .num{
-  color:#ff5a00;
-  transform:translateX(12px);
-}
-
-.acc .name,
-.acc .txt,
-.acc .btn{
-  display:none;
-}
-
-.acc .item h3{
-  margin:0 0 20px;
-  font-size:48px;
-  font-weight:600;
-  line-height:1.1;
-  transition:all .35s ease;
-}
-
-.acc .item:hover h3{
-  color:#ff5a00;
-}
-
-.acc .txt{
-  font-size:21px;
-  line-height:1.8;
-  color:#777;
-}
-
-.acc .name{
-  font-size:15px;
-  margin-top:12px;
-}
-
-.acc .btn{
-  background:#12203a;
-  color:#fff;
-  border:none;
-  border-radius:40px;
-  padding:18px 30px;
-  font-size:16px;
-  cursor:pointer;
-  white-space:nowrap;
-  transition:all .35s ease;
-}
-
-.acc .btn:hover{
-  background:#ff5a00;
-  transform:translateY(-5px);
-}
-
-.acc .item.active{
-  padding:0 26px;
-  background:#f7f7f7;
-}
-
-.acc .item.active .img-wrap{
-  padding:20px 0;
-}
-
-.acc .item.active img{
-  height:265px;
-  filter:grayscale(0%);
-}
-
-.acc .item.active .txt,
-.acc .item.active .btn,
-.acc .item.active .name{
-  display:block;
-  animation:textReveal .45s ease both;
-}
-
-@keyframes itemReveal{
-  from{
-    opacity:0;
-    transform:translateY(70px) scale(.96);
-  }
-  to{
-    opacity:1;
-    transform:translateY(0) scale(1);
-  }
-}
-
-@keyframes textReveal{
-  from{
-    opacity:0;
-    transform:translateY(18px);
-  }
-  to{
-    opacity:1;
-    transform:translateY(0);
-  }
-}
-
-@media(max-width:1024px){
-  .acc .item{
-    grid-template-columns:220px 70px 1fr;
-  }
-
-  .acc .btn{
-    grid-column:3;
-    width:max-content;
-  }
-
-  .acc .item h3{
-    font-size:38px;
-  }
-}
-
-@media(max-width:768px){
-  .acc .item{
-    grid-template-columns:1fr;
-    gap:18px;
-    padding:26px 18px;
-  }
-
-  .acc .item.active{
-    padding:26px 18px;
-  }
-
-  .acc .img-wrap img{
-    width:100%;
-    height:210px;
-  }
-
-  .acc .item.active img{
-    height:260px;
-  }
-
-  .acc .item h3{
-    font-size:34px;
-  }
-
-  .acc .txt{
-    font-size:16px;
-  }
-
-  .acc .btn{
-    width:100%;
-  }
-}
-</style>
-
-<div class="acc">
-
-<div class="item active" onclick="openAcc(this)">
-  <div class="img-wrap">
-    <img decoding="async" src="/portfolio/lawfirm/wp-content/uploads/2026/07/ChatGPT-Image-Jun-25-2026-03_12_45-PM-1.png">
-  </div>
-
-  <div class="num">01</div>
-
-  <div>
-    <h3>Divorce Law</h3>
-    <div class="txt">
-      Protecting your interests during one of life's most challenging times.
-      We help you navigate with compassion and clarity.
-    </div>
-  </div>
-
-  <button class="btn">Learn More →</button>
-</div>
-
-<div class="item" onclick="openAcc(this)">
-  <div class="img-wrap">
-    <img decoding="async" src="/portfolio/lawfirm/wp-content/uploads/2026/07/ChatGPT-Image-Jun-25-2026-03_15_12-PM-1.png">
-  </div>
-
-  <div class="num">02</div>
-
-  <div>
-    <h3>Child Custody &amp; Support</h3>
-    <div class="txt">
-      Support for custody plans, visitation, parenting rights, child support, mediation and family-focused legal representation.
-    </div>
-  </div>
-
-  <button class="btn">Learn More →</button>
-</div>
-
-<div class="item" onclick="openAcc(this)">
-  <div class="img-wrap">
-    <img decoding="async" src="/portfolio/lawfirm/wp-content/uploads/2026/07/ChatGPT-Image-Jun-25-2026-03_25_19-PM-1.png">
-  </div>
-
-  <div class="num">03</div>
-
-  <div>
-    <h3>Spousal Support</h3>
-    <div class="txt">
-      Legal guidance on alimony, maintenance, settlements, financial disclosure and long-term financial security.
-    </div>
-  </div>
-
-  <button class="btn">Learn More →</button>
-</div>
-
-<div class="item" onclick="openAcc(this)">
-  <div class="img-wrap">
-    <img decoding="async" src="/portfolio/lawfirm/wp-content/uploads/2026/07/ChatGPT-Image-Jun-25-2026-03_26_56-PM-1.png">
-  </div>
-
-  <div class="num">04</div>
-
-  <div>
-    <h3>Adoption &amp; Surrogacy</h3>
-    <div class="txt">
-      Comprehensive legal support for adoption, surrogacy agreements, parental rights and documentation.
-    </div>
-  </div>
-
-  <button class="btn">Learn More →</button>
-</div>
-
-</div>
-
-<script type="rocketlazyloadscript">
-function openAcc(item){
-  document.querySelectorAll('.acc .item').forEach(function(i){
-    i.classList.remove('active');
-  });
-
-  item.classList.add('active');
-}
+					<style>
+
+.acc{
+
+  font-family:Inter, Arial, sans-serif;
+
+  width:100%;
+
+  overflow:hidden;
+
+}
+
+
+
+.acc .item{
+
+  display:grid;
+
+  grid-template-columns:280px 120px 1fr 180px;
+
+  gap:40px;
+
+  align-items:center;
+
+  border-top:1px solid #d8d8d8;
+
+  padding:18px 26px;
+
+  cursor:pointer;
+
+  opacity:1;
+
+  transform:translateY(0);
+
+  transition:all .45s ease;
+
+  animation:itemReveal .9s ease both;
+
+}
+
+
+
+.acc .item:nth-child(1){animation-delay:.1s;}
+
+.acc .item:nth-child(2){animation-delay:.25s;}
+
+.acc .item:nth-child(3){animation-delay:.4s;}
+
+.acc .item:nth-child(4){animation-delay:.55s;}
+
+
+
+.acc .item:hover{
+
+  background:#f4f5f6 !important;
+
+  transform:translateY(-10px) scale(1.01) !important;
+
+  box-shadow:0 20px 50px rgba(0,0,0,.12);
+
+  border-radius:16px;
+
+}
+
+
+
+.acc .img-wrap{
+
+  padding:16px 0;
+
+  overflow:hidden;
+
+  border-radius:12px;
+
+}
+
+
+
+.acc .img-wrap img{
+
+  width:318px;
+
+  height:160px;
+
+  object-fit:cover;
+
+  border-radius:12px;
+
+  display:block;
+
+  transition:all .45s ease;
+
+  filter:grayscale(35%);
+
+}
+
+
+
+.acc .item:hover img{
+
+  transform:scale(1.12);
+
+  filter:grayscale(0%);
+
+}
+
+
+
+.acc .num{
+
+  font-size:40px;
+
+  font-weight:600;
+
+  transition:all .35s ease;
+
+}
+
+
+
+.acc .item:hover .num{
+
+  color:#ff5a00;
+
+  transform:translateX(12px);
+
+}
+
+
+
+.acc .name,
+
+.acc .txt,
+
+.acc .btn{
+
+  display:none;
+
+}
+
+
+
+.acc .item h3{
+
+  margin:0 0 20px;
+
+  font-size:48px;
+
+  font-weight:600;
+
+  line-height:1.1;
+
+  transition:all .35s ease;
+
+}
+
+
+
+.acc .item:hover h3{
+
+  color:#ff5a00;
+
+}
+
+
+
+.acc .txt{
+
+  font-size:21px;
+
+  line-height:1.8;
+
+  color:#777;
+
+}
+
+
+
+.acc .name{
+
+  font-size:15px;
+
+  margin-top:12px;
+
+}
+
+
+
+.acc .btn{
+
+  background:#12203a;
+
+  color:#fff;
+
+  border:none;
+
+  border-radius:40px;
+
+  padding:18px 30px;
+
+  font-size:16px;
+
+  cursor:pointer;
+
+  white-space:nowrap;
+
+  transition:all .35s ease;
+
+}
+
+
+
+.acc .btn:hover{
+
+  background:#ff5a00;
+
+  transform:translateY(-5px);
+
+}
+
+
+
+.acc .item.active{
+
+  padding:0 26px;
+
+  background:#f7f7f7;
+
+}
+
+
+
+.acc .item.active .img-wrap{
+
+  padding:20px 0;
+
+}
+
+
+
+.acc .item.active img{
+
+  height:265px;
+
+  filter:grayscale(0%);
+
+}
+
+
+
+.acc .item.active .txt,
+
+.acc .item.active .btn,
+
+.acc .item.active .name{
+
+  display:block;
+
+  animation:textReveal .45s ease both;
+
+}
+
+
+
+@keyframes itemReveal{
+
+  from{
+
+    opacity:0;
+
+    transform:translateY(70px) scale(.96);
+
+  }
+
+  to{
+
+    opacity:1;
+
+    transform:translateY(0) scale(1);
+
+  }
+
+}
+
+
+
+@keyframes textReveal{
+
+  from{
+
+    opacity:0;
+
+    transform:translateY(18px);
+
+  }
+
+  to{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+  }
+
+}
+
+
+
+@media(max-width:1024px){
+
+  .acc .item{
+
+    grid-template-columns:220px 70px 1fr;
+
+  }
+
+
+
+  .acc .btn{
+
+    grid-column:3;
+
+    width:max-content;
+
+  }
+
+
+
+  .acc .item h3{
+
+    font-size:38px;
+
+  }
+
+}
+
+
+
+@media(max-width:768px){
+
+  .acc .item{
+
+    grid-template-columns:1fr;
+
+    gap:18px;
+
+    padding:26px 18px;
+
+  }
+
+
+
+  .acc .item.active{
+
+    padding:26px 18px;
+
+  }
+
+
+
+  .acc .img-wrap img{
+
+    width:100%;
+
+    height:210px;
+
+  }
+
+
+
+  .acc .item.active img{
+
+    height:260px;
+
+  }
+
+
+
+  .acc .item h3{
+
+    font-size:34px;
+
+  }
+
+
+
+  .acc .txt{
+
+    font-size:16px;
+
+  }
+
+
+
+  .acc .btn{
+
+    width:100%;
+
+  }
+
+}
+
+</style>
+
+
+
+<div class="acc">
+
+
+
+<div class="item active" onclick="openAcc(this)">
+
+  <div class="img-wrap">
+
+    <img decoding="async" src="/portfolio/lawfirm/wp-content/uploads/2026/07/ChatGPT-Image-Jun-25-2026-03_12_45-PM-1.png">
+
+  </div>
+
+
+
+  <div class="num">01</div>
+
+
+
+  <div>
+
+    <h3>Divorce Law</h3>
+
+    <div class="txt">
+
+      Protecting your interests during one of life's most challenging times.
+
+      We help you navigate with compassion and clarity.
+
+    </div>
+
+  </div>
+
+
+
+  <button class="btn">Learn More →</button>
+
+</div>
+
+
+
+<div class="item" onclick="openAcc(this)">
+
+  <div class="img-wrap">
+
+    <img decoding="async" src="/portfolio/lawfirm/wp-content/uploads/2026/07/ChatGPT-Image-Jun-25-2026-03_15_12-PM-1.png">
+
+  </div>
+
+
+
+  <div class="num">02</div>
+
+
+
+  <div>
+
+    <h3>Child Custody &amp; Support</h3>
+
+    <div class="txt">
+
+      Support for custody plans, visitation, parenting rights, child support, mediation and family-focused legal representation.
+
+    </div>
+
+  </div>
+
+
+
+  <button class="btn">Learn More →</button>
+
+</div>
+
+
+
+<div class="item" onclick="openAcc(this)">
+
+  <div class="img-wrap">
+
+    <img decoding="async" src="/portfolio/lawfirm/wp-content/uploads/2026/07/ChatGPT-Image-Jun-25-2026-03_25_19-PM-1.png">
+
+  </div>
+
+
+
+  <div class="num">03</div>
+
+
+
+  <div>
+
+    <h3>Spousal Support</h3>
+
+    <div class="txt">
+
+      Legal guidance on alimony, maintenance, settlements, financial disclosure and long-term financial security.
+
+    </div>
+
+  </div>
+
+
+
+  <button class="btn">Learn More →</button>
+
+</div>
+
+
+
+<div class="item" onclick="openAcc(this)">
+
+  <div class="img-wrap">
+
+    <img decoding="async" src="/portfolio/lawfirm/wp-content/uploads/2026/07/ChatGPT-Image-Jun-25-2026-03_26_56-PM-1.png">
+
+  </div>
+
+
+
+  <div class="num">04</div>
+
+
+
+  <div>
+
+    <h3>Adoption &amp; Surrogacy</h3>
+
+    <div class="txt">
+
+      Comprehensive legal support for adoption, surrogacy agreements, parental rights and documentation.
+
+    </div>
+
+  </div>
+
+
+
+  <button class="btn">Learn More →</button>
+
+</div>
+
+
+
+</div>
+
+
+
+<script type="rocketlazyloadscript">
+
+function openAcc(item){
+
+  document.querySelectorAll('.acc .item').forEach(function(i){
+
+    i.classList.remove('active');
+
+  });
+
+
+
+  item.classList.add('active');
+
+}
+
 </script>				</div>
 		
 </div>
 <div class="elementor-element elementor-element-19355e48 e-con e-atomic-element e-flexbox-base e-default-div e-19355e48-f752d12 " data-id="19355e48" data-element_type="e-flexbox" data-e-type="e-flexbox" data-interaction-id="19355e48">
     		<div class="elementor-element elementor-element-213b78a7 elementor-widget elementor-widget-html" data-id="213b78a7" data-element_type="widget" data-e-type="widget" data-widget_type="html.default">
-					<section id="jillian-advantage-section">
-  <style>
-    #jillian-advantage-section{
-      position:relative;
-      left:50%;
-      right:50%;
-      width:100vw !important;
-      max-width:100vw !important;
-      margin-left:-50vw !important;
-      margin-right:-50vw !important;
-      background:#f4f5f6;
-      padding:80px 4vw;
-      font-family:Arial,sans-serif;
-      box-sizing:border-box;
-      overflow:hidden;
-    }
-
-    #jillian-advantage-section *{
-      box-sizing:border-box;
-    }
-
-    #jillian-advantage-section .adv-wrap{
-      width:100%;
-      max-width:none;
-      margin:0;
-    }
-
-    #jillian-advantage-section .adv-top{
-      display:grid;
-      grid-template-columns:180px 1fr;
-      align-items:start;
-      margin-bottom:72px;
-    }
-
-    #jillian-advantage-section .adv-pill{
-      width:max-content;
-      padding:10px 18px;
-      border:1px solid #111;
-      border-radius:40px;
-      background:#fff;
-      font-size:11px;
-      font-weight:700;
-      cursor:pointer;
-      transition:.35s ease;
-     
-    }
-
-    #jillian-advantage-section .adv-pill:hover{
-      background:#111;
-      color:#fff;
-      transform:translateY(-4px);
-    }
-
-    #jillian-advantage-section .adv-title{
-      margin:0;
-      text-align:right;
-      font-size:72px;
-      line-height:1;
-      font-weight:400;
-      color:#111;
-      letter-spacing:-2px;
-    }
-
-    #jillian-advantage-section .adv-title span{
-      color:#ff5a00;
-      font-weight:500;
-    }
-
-    #jillian-advantage-section .adv-content{
-      width:100%;
-      display:grid;
-      grid-template-columns:520px 1fr;
-      gap:70px;
-      align-items:center;
-    }
-
-    #jillian-advantage-section .adv-image{
-      width:100%;
-      height:520px;
-      border-radius:16px;
-      overflow:hidden;
-      cursor:pointer;
-    }
-
-    #jillian-advantage-section .adv-image img{
-      width:100%;
-      height:598px;
-      object-fit:cover;
-      display:block;
-      transition:.55s ease;
-    }
-
-    #jillian-advantage-section .adv-image:hover img{
-      transform:scale(1.07);
-    }
-
-    #jillian-advantage-section .adv-features{
-      display:grid;
-      grid-template-columns:1fr 1fr;
-      column-gap:70px;
-      row-gap:90px;
-      padding-left:0;
-    }
-
-    #jillian-advantage-section .adv-item{
-      min-height:95px;
-      padding:6px 34px 6px 0;
-      position:relative;
-      cursor:pointer;
-      transition:.35s ease;
-    }
-
-    #jillian-advantage-section .adv-item:nth-child(odd){
-      border-right:1px solid #bdbdbd;
-    }
-
-    #jillian-advantage-section .adv-item:hover{
-      transform:translateY(-6px);
-      opacity:.75;
-    }
-
-    #jillian-advantage-section .adv-item h3{
-      margin:0 0 16px;
-      font-size:24px;
-      line-height:1.2;
-      font-weight:500;
-      color:#111;
-    }
-
-    #jillian-advantage-section .adv-item p{
-      margin:0;
-      font-size:17px;
-      line-height:1.45;
-      color:#777;
-      max-width:420px;
-    }
-
-    @media(max-width:1100px){
-      #jillian-advantage-section .adv-title{
-        font-size:56px;
-      }
-
-      #jillian-advantage-section .adv-content{
-        grid-template-columns:420px 1fr;
-        gap:45px;
-      }
-
-      #jillian-advantage-section .adv-image{
-        height:470px;
-      }
-
-      #jillian-advantage-section .adv-features{
-        column-gap:42px;
-      }
-    }
-
-    @media(max-width:900px){
-      #jillian-advantage-section{
-        padding:55px 22px;
-      }
-
-      #jillian-advantage-section .adv-top{
-        grid-template-columns:1fr;
-        gap:28px;
-        margin-bottom:45px;
-      }
-
-      #jillian-advantage-section .adv-title{
-        text-align:left;
-        font-size:44px;
-        letter-spacing:-1px;
-      }
-
-      #jillian-advantage-section .adv-content{
-        grid-template-columns:1fr;
-        gap:0;
-      }
-
-      #jillian-advantage-section .adv-image{
-        height:360px;
-      }
-
-      #jillian-advantage-section .adv-features{
-        margin-top:36px;
-      }
-    }
-
-    @media(max-width:600px){
-      #jillian-advantage-section{
-        padding:42px 18px;
-      }
-
-      #jillian-advantage-section .adv-title{
-        font-size:36px;
-        line-height:1.12;
-      }
-
-      #jillian-advantage-section .adv-image{
-        height:598px;
-      }
-
-      #jillian-advantage-section .adv-features{
-        grid-template-columns:1fr;
-        row-gap:26px;
-      }
-
-      #jillian-advantage-section .adv-item{
-        border-right:none !important;
-        border-bottom:1px solid #d0d0d0;
-        padding:0 0 24px;
-      }
-
-      #jillian-advantage-section .adv-item h3{
-        font-size:21px;
-      }
-
-      #jillian-advantage-section .adv-item p{
-        font-size:15px;
-      }
-    }
-  </style>
-
-  <div class="adv-wrap">
-    <div class="adv-top">
-      <button class="adv-pill" onclick="alert('Advantages clicked')">Advantages</button>
-
-      <h2 class="adv-title">
-        The <span>Jillian D. Rice</span> Advantage
-      </h2>
-    </div>
-
-    <div class="adv-content">
-      <div class="adv-image" onclick="alert('Image clicked')">
-        <img decoding="async" src="/portfolio/lawfirm/wp-content/uploads/2026/07/ChatGPT-Image-Jun-25-2026-03_35_19-PM-1.png" alt="Legal consultation">
-      </div>
-
-      <div class="adv-features">
-        <div class="adv-item" onclick="alert('Compassionate Representation clicked')">
-          <h3>Compassionate Representation</h3>
-          <p>Clear communication and composed advocacy through sensitive moments.</p>
-        </div>
-
-        <div class="adv-item" onclick="alert('Proven Track Record clicked')">
-          <h3>Proven Track Record</h3>
-          <p>Practical preparation, careful negotiation, and strong courtroom readiness.</p>
-        </div>
-
-        <div class="adv-item" onclick="alert('Expert Legal Knowledge clicked')">
-          <h3>Expert Legal Knowledge</h3>
-          <p>Strategic guidance shaped around the details that matter in family court.</p>
-        </div>
-
-        <div class="adv-item" onclick="alert('Client-Centered Approach clicked')">
-          <h3>Client-Centered Approach</h3>
-          <p>Every recommendation begins with your family, goals, and immediate needs.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <script type="rocketlazyloadscript">
-    document.querySelectorAll("#jillian-advantage-section .adv-item").forEach(function(item){
-      item.addEventListener("mouseenter", function(){
-        item.style.opacity = "0.75";
-      });
-
-      item.addEventListener("mouseleave", function(){
-        item.style.opacity = "1";
-      });
-    });
-  </script>
+					<section id="jillian-advantage-section">
+
+  <style>
+
+    #jillian-advantage-section{
+
+      position:relative;
+
+      left:50%;
+
+      right:50%;
+
+      width:100vw !important;
+
+      max-width:100vw !important;
+
+      margin-left:-50vw !important;
+
+      margin-right:-50vw !important;
+
+      background:#f4f5f6;
+
+      padding:80px 4vw;
+
+      font-family:Arial,sans-serif;
+
+      box-sizing:border-box;
+
+      overflow:hidden;
+
+    }
+
+
+
+    #jillian-advantage-section *{
+
+      box-sizing:border-box;
+
+    }
+
+
+
+    #jillian-advantage-section .adv-wrap{
+
+      width:100%;
+
+      max-width:none;
+
+      margin:0;
+
+    }
+
+
+
+    #jillian-advantage-section .adv-top{
+
+      display:grid;
+
+      grid-template-columns:180px 1fr;
+
+      align-items:start;
+
+      margin-bottom:72px;
+
+    }
+
+
+
+    #jillian-advantage-section .adv-pill{
+
+      width:max-content;
+
+      padding:10px 18px;
+
+      border:1px solid #111;
+
+      border-radius:40px;
+
+      background:#fff;
+
+      font-size:11px;
+
+      font-weight:700;
+
+      cursor:pointer;
+
+      transition:.35s ease;
+
+     
+
+    }
+
+
+
+    #jillian-advantage-section .adv-pill:hover{
+
+      background:#111;
+
+      color:#fff;
+
+      transform:translateY(-4px);
+
+    }
+
+
+
+    #jillian-advantage-section .adv-title{
+
+      margin:0;
+
+      text-align:right;
+
+      font-size:72px;
+
+      line-height:1;
+
+      font-weight:400;
+
+      color:#111;
+
+      letter-spacing:-2px;
+
+    }
+
+
+
+    #jillian-advantage-section .adv-title span{
+
+      color:#ff5a00;
+
+      font-weight:500;
+
+    }
+
+
+
+    #jillian-advantage-section .adv-content{
+
+      width:100%;
+
+      display:grid;
+
+      grid-template-columns:520px 1fr;
+
+      gap:70px;
+
+      align-items:center;
+
+    }
+
+
+
+    #jillian-advantage-section .adv-image{
+
+      width:100%;
+
+      height:520px;
+
+      border-radius:16px;
+
+      overflow:hidden;
+
+      cursor:pointer;
+
+    }
+
+
+
+    #jillian-advantage-section .adv-image img{
+
+      width:100%;
+
+      height:598px;
+
+      object-fit:cover;
+
+      display:block;
+
+      transition:.55s ease;
+
+    }
+
+
+
+    #jillian-advantage-section .adv-image:hover img{
+
+      transform:scale(1.07);
+
+    }
+
+
+
+    #jillian-advantage-section .adv-features{
+
+      display:grid;
+
+      grid-template-columns:1fr 1fr;
+
+      column-gap:70px;
+
+      row-gap:90px;
+
+      padding-left:0;
+
+    }
+
+
+
+    #jillian-advantage-section .adv-item{
+
+      min-height:95px;
+
+      padding:6px 34px 6px 0;
+
+      position:relative;
+
+      cursor:pointer;
+
+      transition:.35s ease;
+
+    }
+
+
+
+    #jillian-advantage-section .adv-item:nth-child(odd){
+
+      border-right:1px solid #bdbdbd;
+
+    }
+
+
+
+    #jillian-advantage-section .adv-item:hover{
+
+      transform:translateY(-6px);
+
+      opacity:.75;
+
+    }
+
+
+
+    #jillian-advantage-section .adv-item h3{
+
+      margin:0 0 16px;
+
+      font-size:24px;
+
+      line-height:1.2;
+
+      font-weight:500;
+
+      color:#111;
+
+    }
+
+
+
+    #jillian-advantage-section .adv-item p{
+
+      margin:0;
+
+      font-size:17px;
+
+      line-height:1.45;
+
+      color:#777;
+
+      max-width:420px;
+
+    }
+
+
+
+    @media(max-width:1100px){
+
+      #jillian-advantage-section .adv-title{
+
+        font-size:56px;
+
+      }
+
+
+
+      #jillian-advantage-section .adv-content{
+
+        grid-template-columns:420px 1fr;
+
+        gap:45px;
+
+      }
+
+
+
+      #jillian-advantage-section .adv-image{
+
+        height:470px;
+
+      }
+
+
+
+      #jillian-advantage-section .adv-features{
+
+        column-gap:42px;
+
+      }
+
+    }
+
+
+
+    @media(max-width:900px){
+
+      #jillian-advantage-section{
+
+        padding:55px 22px;
+
+      }
+
+
+
+      #jillian-advantage-section .adv-top{
+
+        grid-template-columns:1fr;
+
+        gap:28px;
+
+        margin-bottom:45px;
+
+      }
+
+
+
+      #jillian-advantage-section .adv-title{
+
+        text-align:left;
+
+        font-size:44px;
+
+        letter-spacing:-1px;
+
+      }
+
+
+
+      #jillian-advantage-section .adv-content{
+
+        grid-template-columns:1fr;
+
+        gap:0;
+
+      }
+
+
+
+      #jillian-advantage-section .adv-image{
+
+        height:360px;
+
+      }
+
+
+
+      #jillian-advantage-section .adv-features{
+
+        margin-top:36px;
+
+      }
+
+    }
+
+
+
+    @media(max-width:600px){
+
+      #jillian-advantage-section{
+
+        padding:42px 18px;
+
+      }
+
+
+
+      #jillian-advantage-section .adv-title{
+
+        font-size:36px;
+
+        line-height:1.12;
+
+      }
+
+
+
+      #jillian-advantage-section .adv-image{
+
+        height:598px;
+
+      }
+
+
+
+      #jillian-advantage-section .adv-features{
+
+        grid-template-columns:1fr;
+
+        row-gap:26px;
+
+      }
+
+
+
+      #jillian-advantage-section .adv-item{
+
+        border-right:none !important;
+
+        border-bottom:1px solid #d0d0d0;
+
+        padding:0 0 24px;
+
+      }
+
+
+
+      #jillian-advantage-section .adv-item h3{
+
+        font-size:21px;
+
+      }
+
+
+
+      #jillian-advantage-section .adv-item p{
+
+        font-size:15px;
+
+      }
+
+    }
+
+  </style>
+
+
+
+  <div class="adv-wrap">
+
+    <div class="adv-top">
+
+      <button class="adv-pill" onclick="alert('Advantages clicked')">Advantages</button>
+
+
+
+      <h2 class="adv-title">
+
+        The <span>Jillian D. Rice</span> Advantage
+
+      </h2>
+
+    </div>
+
+
+
+    <div class="adv-content">
+
+      <div class="adv-image" onclick="alert('Image clicked')">
+
+        <img decoding="async" src="/portfolio/lawfirm/wp-content/uploads/2026/07/ChatGPT-Image-Jun-25-2026-03_35_19-PM-1.png" alt="Legal consultation">
+
+      </div>
+
+
+
+      <div class="adv-features">
+
+        <div class="adv-item" onclick="alert('Compassionate Representation clicked')">
+
+          <h3>Compassionate Representation</h3>
+
+          <p>Clear communication and composed advocacy through sensitive moments.</p>
+
+        </div>
+
+
+
+        <div class="adv-item" onclick="alert('Proven Track Record clicked')">
+
+          <h3>Proven Track Record</h3>
+
+          <p>Practical preparation, careful negotiation, and strong courtroom readiness.</p>
+
+        </div>
+
+
+
+        <div class="adv-item" onclick="alert('Expert Legal Knowledge clicked')">
+
+          <h3>Expert Legal Knowledge</h3>
+
+          <p>Strategic guidance shaped around the details that matter in family court.</p>
+
+        </div>
+
+
+
+        <div class="adv-item" onclick="alert('Client-Centered Approach clicked')">
+
+          <h3>Client-Centered Approach</h3>
+
+          <p>Every recommendation begins with your family, goals, and immediate needs.</p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+
+  <script type="rocketlazyloadscript">
+
+    document.querySelectorAll("#jillian-advantage-section .adv-item").forEach(function(item){
+
+      item.addEventListener("mouseenter", function(){
+
+        item.style.opacity = "0.75";
+
+      });
+
+
+
+      item.addEventListener("mouseleave", function(){
+
+        item.style.opacity = "1";
+
+      });
+
+    });
+
+  </script>
+
 </section>				</div>
 		
 </div>
 <div class="elementor-element elementor-element-787df836 e-con e-atomic-element e-flexbox-base e-default-div e-787df836-1d8f3b9 " data-id="787df836" data-element_type="e-flexbox" data-e-type="e-flexbox" data-interaction-id="787df836">
     		<div class="elementor-element elementor-element-2aa29973 elementor-widget elementor-widget-html" data-id="2aa29973" data-element_type="widget" data-e-type="widget" data-widget_type="html.default">
-					<section class="legal-hero-section">
-  <style>
-    .legal-hero-section{
-      width:100%;
-      background:#f3f4f5;
-      padding:28px;
-      font-family:Arial, sans-serif;
-      box-sizing:border-box;
-    }
-
-    .legal-hero-section *{
-      box-sizing:border-box;
-    }
-
-    .legal-hero-card{
-      width:100%;
-      min-height:600px;
-      border-radius:32px;
-      overflow:hidden;
-      position:relative;
-      background:
-        linear-gradient(90deg, rgba(0,0,0,.62) 0%, rgba(0,0,0,.38) 42%, rgba(0,0,0,.08) 100%),
-        url("/portfolio/lawfirm/wp-content/uploads/2026/07/Group-1321321302.png");
-      background-size:cover;
-      background-position:center;
-      display:flex;
-      align-items:center;
-      padding:70px 64px;
-    }
-
-    .legal-hero-content{
-      max-width:620px;
-      color:#fff;
-      position:relative;
-      z-index:2;
-      opacity:0;
-      transform:translateY(35px);
-      animation:heroFadeUp .9s ease forwards;
-    }
-
-    .legal-hero-title{
-      margin:0;
-      font-size:64px;
-      line-height:.98;
-      font-weight:500;
-      letter-spacing:-1.8px;
-    }
-
-    .legal-hero-text{
-      margin:22px 0 30px;
-      max-width:560px;
-      font-size:20px;
-      line-height:1.25;
-      font-weight:700;
-    }
-
-    .legal-hero-btn{
-      display:inline-flex;
-      align-items:center;
-      justify-content:center;
-      gap:18px;
-      padding:18px 30px;
-      border:0;
-      border-radius:50px;
-      background:#fff;
-      color:#111;
-      font-size:14px;
-      font-weight:800;
-      cursor:pointer;
-      transition:.35s ease;
-      box-shadow:0 12px 30px rgba(0,0,0,.14);
-    }
-
-    .legal-hero-btn:hover{
-      transform:translateY(-5px);
-      background:#111;
-      color:#fff;
-    }
-
-    .legal-hero-btn span{
-      transition:.35s ease;
-    }
-
-    .legal-hero-btn:hover span{
-      transform:translateX(5px);
-    }
-
-    .legal-hero-shine{
-      position:absolute;
-      inset:0;
-      background:linear-gradient(120deg, transparent 20%, rgba(255,255,255,.22), transparent 80%);
-      transform:translateX(-120%);
-      pointer-events:none;
-    }
-
-    .legal-hero-card:hover .legal-hero-shine{
-      animation:shineMove 1.2s ease;
-    }
-
-    .legal-popup{
-      position:fixed;
-      right:24px;
-      bottom:24px;
-      z-index:9999;
-      background:#111;
-      color:#fff;
-      padding:14px 20px;
-      border-radius:12px;
-      font-size:14px;
-      opacity:0;
-      transform:translateY(20px);
-      pointer-events:none;
-      transition:.3s ease;
-    }
-
-    .legal-popup.show{
-      opacity:1;
-      transform:translateY(0);
-    }
-
-    @keyframes heroFadeUp{
-      to{
-        opacity:1;
-        transform:translateY(0);
-      }
-    }
-
-    @keyframes shineMove{
-      to{
-        transform:translateX(120%);
-      }
-    }
-
-    @media(max-width:900px){
-      .legal-hero-section{
-        padding:20px;
-      }
-
-      .legal-hero-card{
-        min-height:500px;
-        padding:56px 38px;
-        border-radius:26px;
-        background-position:center;
-      }
-
-      .legal-hero-title{
-        font-size:48px;
-      }
-
-      .legal-hero-text{
-        font-size:18px;
-      }
-    }
-
-    @media(max-width:600px){
-      .legal-hero-section{
-        padding:14px;
-      }
-
-      .legal-hero-card{
-        min-height:560px;
-        padding:36px 24px;
-        align-items:flex-end;
-        border-radius:22px;
-        background:
-          linear-gradient(180deg, rgba(0,0,0,.12) 0%, rgba(0,0,0,.72) 100%),
-          url("https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1200&q=90");
-        background-size:cover;
-        background-position:center;
-      }
-
-      .legal-hero-title{
-        font-size:40px;
-        line-height:1.02;
-      }
-
-      .legal-hero-text{
-        font-size:16px;
-        line-height:1.35;
-      }
-
-      .legal-hero-btn{
-        width:100%;
-        padding:17px 22px;
-      }
-    }
-  </style>
-
-  <div class="legal-hero-card">
-    <div class="legal-hero-shine"></div>
-
-    <div class="legal-hero-content">
-      <h1 class="legal-hero-title">
-        Dedicated Legal<br>
-        Representation for<br>
-        Your Family's Future
-      </h1>
-
-      <p class="legal-hero-text">
-        We move with precision, empathy, and purpose so you can make decisions from a calmer place.
-      </p>
-
-      <button class="legal-hero-btn" onclick="legalHeroPopup()">
-        Get Your Free Consultation <span>→</span>
-      </button>
-    </div>
-  </div>
-
-  <div class="legal-popup" id="legalPopup">
-    Consultation button clicked
-  </div>
-
-  <script type="rocketlazyloadscript">
-    function legalHeroPopup(){
-      const popup = document.getElementById("legalPopup");
-      popup.classList.add("show");
-
-      setTimeout(function(){
-        popup.classList.remove("show");
-      },1800);
-    }
-  </script>
+					<section class="legal-hero-section">
+
+  <style>
+
+    .legal-hero-section{
+
+      width:100%;
+
+      background:#f3f4f5;
+
+      padding:28px;
+
+      font-family:Arial, sans-serif;
+
+      box-sizing:border-box;
+
+    }
+
+
+
+    .legal-hero-section *{
+
+      box-sizing:border-box;
+
+    }
+
+
+
+    .legal-hero-card{
+
+      width:100%;
+
+      min-height:600px;
+
+      border-radius:32px;
+
+      overflow:hidden;
+
+      position:relative;
+
+      background:
+
+        linear-gradient(90deg, rgba(0,0,0,.62) 0%, rgba(0,0,0,.38) 42%, rgba(0,0,0,.08) 100%),
+
+        url("/portfolio/lawfirm/wp-content/uploads/2026/07/Group-1321321302.png");
+
+      background-size:cover;
+
+      background-position:center;
+
+      display:flex;
+
+      align-items:center;
+
+      padding:70px 64px;
+
+    }
+
+
+
+    .legal-hero-content{
+
+      max-width:620px;
+
+      color:#fff;
+
+      position:relative;
+
+      z-index:2;
+
+      opacity:0;
+
+      transform:translateY(35px);
+
+      animation:heroFadeUp .9s ease forwards;
+
+    }
+
+
+
+    .legal-hero-title{
+
+      margin:0;
+
+      font-size:64px;
+
+      line-height:.98;
+
+      font-weight:500;
+
+      letter-spacing:-1.8px;
+
+    }
+
+
+
+    .legal-hero-text{
+
+      margin:22px 0 30px;
+
+      max-width:560px;
+
+      font-size:20px;
+
+      line-height:1.25;
+
+      font-weight:700;
+
+    }
+
+
+
+    .legal-hero-btn{
+
+      display:inline-flex;
+
+      align-items:center;
+
+      justify-content:center;
+
+      gap:18px;
+
+      padding:18px 30px;
+
+      border:0;
+
+      border-radius:50px;
+
+      background:#fff;
+
+      color:#111;
+
+      font-size:14px;
+
+      font-weight:800;
+
+      cursor:pointer;
+
+      transition:.35s ease;
+
+      box-shadow:0 12px 30px rgba(0,0,0,.14);
+
+    }
+
+
+
+    .legal-hero-btn:hover{
+
+      transform:translateY(-5px);
+
+      background:#111;
+
+      color:#fff;
+
+    }
+
+
+
+    .legal-hero-btn span{
+
+      transition:.35s ease;
+
+    }
+
+
+
+    .legal-hero-btn:hover span{
+
+      transform:translateX(5px);
+
+    }
+
+
+
+    .legal-hero-shine{
+
+      position:absolute;
+
+      inset:0;
+
+      background:linear-gradient(120deg, transparent 20%, rgba(255,255,255,.22), transparent 80%);
+
+      transform:translateX(-120%);
+
+      pointer-events:none;
+
+    }
+
+
+
+    .legal-hero-card:hover .legal-hero-shine{
+
+      animation:shineMove 1.2s ease;
+
+    }
+
+
+
+    .legal-popup{
+
+      position:fixed;
+
+      right:24px;
+
+      bottom:24px;
+
+      z-index:9999;
+
+      background:#111;
+
+      color:#fff;
+
+      padding:14px 20px;
+
+      border-radius:12px;
+
+      font-size:14px;
+
+      opacity:0;
+
+      transform:translateY(20px);
+
+      pointer-events:none;
+
+      transition:.3s ease;
+
+    }
+
+
+
+    .legal-popup.show{
+
+      opacity:1;
+
+      transform:translateY(0);
+
+    }
+
+
+
+    @keyframes heroFadeUp{
+
+      to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+      }
+
+    }
+
+
+
+    @keyframes shineMove{
+
+      to{
+
+        transform:translateX(120%);
+
+      }
+
+    }
+
+
+
+    @media(max-width:900px){
+
+      .legal-hero-section{
+
+        padding:20px;
+
+      }
+
+
+
+      .legal-hero-card{
+
+        min-height:500px;
+
+        padding:56px 38px;
+
+        border-radius:26px;
+
+        background-position:center;
+
+      }
+
+
+
+      .legal-hero-title{
+
+        font-size:48px;
+
+      }
+
+
+
+      .legal-hero-text{
+
+        font-size:18px;
+
+      }
+
+    }
+
+
+
+    @media(max-width:600px){
+
+      .legal-hero-section{
+
+        padding:14px;
+
+      }
+
+
+
+      .legal-hero-card{
+
+        min-height:560px;
+
+        padding:36px 24px;
+
+        align-items:flex-end;
+
+        border-radius:22px;
+
+        background:
+
+          linear-gradient(180deg, rgba(0,0,0,.12) 0%, rgba(0,0,0,.72) 100%),
+
+          url("https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1200&q=90");
+
+        background-size:cover;
+
+        background-position:center;
+
+      }
+
+
+
+      .legal-hero-title{
+
+        font-size:40px;
+
+        line-height:1.02;
+
+      }
+
+
+
+      .legal-hero-text{
+
+        font-size:16px;
+
+        line-height:1.35;
+
+      }
+
+
+
+      .legal-hero-btn{
+
+        width:100%;
+
+        padding:17px 22px;
+
+      }
+
+    }
+
+  </style>
+
+
+
+  <div class="legal-hero-card">
+
+    <div class="legal-hero-shine"></div>
+
+
+
+    <div class="legal-hero-content">
+
+      <h1 class="legal-hero-title">
+
+        Dedicated Legal<br>
+
+        Representation for<br>
+
+        Your Family's Future
+
+      </h1>
+
+
+
+      <p class="legal-hero-text">
+
+        We move with precision, empathy, and purpose so you can make decisions from a calmer place.
+
+      </p>
+
+
+
+      <button class="legal-hero-btn" onclick="legalHeroPopup()">
+
+        Get Your Free Consultation <span>→</span>
+
+      </button>
+
+    </div>
+
+  </div>
+
+
+
+  <div class="legal-popup" id="legalPopup">
+
+    Consultation button clicked
+
+  </div>
+
+
+
+  <script type="rocketlazyloadscript">
+
+    function legalHeroPopup(){
+
+      const popup = document.getElementById("legalPopup");
+
+      popup.classList.add("show");
+
+
+
+      setTimeout(function(){
+
+        popup.classList.remove("show");
+
+      },1800);
+
+    }
+
+  </script>
+
 </section>				</div>
 		
 </div>
 <div class="elementor-element elementor-element-cbd2923 e-con e-atomic-element e-flexbox-base e-default-div e-cbd2923-d740a2e " data-id="cbd2923" data-element_type="e-flexbox" data-e-type="e-flexbox" data-interaction-id="cbd2923">
     		<div class="elementor-element elementor-element-7835d826 elementor-widget elementor-widget-html" data-id="7835d826" data-element_type="widget" data-e-type="widget" data-widget_type="html.default">
-					<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>JDR Contact Section</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&#038;display=swap" rel="stylesheet">
-
-<style>
-*{
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
-}
-
-html,
-body{
-  width:100%;
-  overflow-x:hidden;
-  font-family:Inter, Arial, sans-serif;
-  background:#f4f5f6;
-}
-
-#jdr-contact-section{
-  width:100%;
-  max-width:100%;
-  background:#f4f5f6;
-  padding:50px 60px;
-  font-family:Inter, Arial, sans-serif;
-  box-sizing:border-box;
-  overflow:hidden;
-}
-
-#jdr-contact-section *{
-  box-sizing:border-box;
-}
-
-#jdr-contact-section .contact-wrap{
-  width:100%;
-  display:grid;
-  grid-template-columns:1fr 1.2fr;
-  gap:80px;
-  align-items:center;
-}
-
-#jdr-contact-section .contact-pill{
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  padding:11px 18px;
-  border:1px solid #111;
-  border-radius:40px;
-  background:#fff;
-  color:#111;
-  font-size:11px;
-  font-weight:700;
-  margin-bottom:42px;
-  cursor:pointer;
-  transition:all .35s ease;
-}
-
-#jdr-contact-section .contact-pill:hover{
-  background:#111;
-  color:#fff;
-  transform:translateY(-4px);
-}
-
-#jdr-contact-section .contact-title{
-  margin:0 0 22px;
-  font-size:66px;
-  line-height:.98;
-  font-weight:600;
-  letter-spacing:-2px;
-  color:#111;
-}
-
-#jdr-contact-section .contact-desc{
-  max-width:430px;
-  margin:0 0 34px;
-  font-size:14px;
-  line-height:1.7;
-  color:#777;
-}
-
-#jdr-contact-section .contact-info{
-  display:flex;
-  flex-direction:column;
-  gap:18px;
-}
-
-#jdr-contact-section .info-item{
-  display:flex;
-  align-items:center;
-  gap:10px;
-  font-size:13px;
-  font-weight:700;
-  color:#111;
-  cursor:pointer;
-  transition:all .3s ease;
-  word-break:break-word;
-}
-
-#jdr-contact-section .info-item:hover{
-  color:#ff5a00;
-  transform:translateX(6px);
-}
-
-#jdr-contact-section .info-icon{
-  color:#ff5a00;
-  font-size:15px;
-  flex-shrink:0;
-}
-
-#jdr-contact-section .form-card{
-  width:100%;
-  background:#dfdfdf;
-  border-radius:18px;
-  padding:42px 34px 34px;
-}
-
-#jdr-contact-section .form-title{
-  margin:0 0 34px;
-  font-size:42px;
-  line-height:1.1;
-  font-weight:500;
-  color:#111;
-  letter-spacing:-1px;
-}
-
-#jdr-contact-section .form-row{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:24px;
-  margin-bottom:24px;
-}
-
-#jdr-contact-section input,
-#jdr-contact-section textarea{
-  width:100%;
-  border:none;
-  outline:none;
-  background:#fff;
-  border-radius:40px;
-  padding:17px 20px;
-  font-family:Inter, Arial, sans-serif;
-  font-size:14px;
-  color:#111;
-}
-
-#jdr-contact-section textarea{
-  height:220px;
-  border-radius:12px;
-  resize:none;
-  margin-bottom:28px;
-}
-
-#jdr-contact-section input::placeholder,
-#jdr-contact-section textarea::placeholder{
-  color:#222;
-  opacity:1;
-}
-
-#jdr-contact-section .email-field{
-  margin-bottom:24px;
-}
-
-#jdr-contact-section .submit-btn{
-  border:none;
-  background:#ff5a00;
-  color:#fff;
-  padding:16px 27px;
-  border-radius:50px;
-  font-family:Inter, Arial, sans-serif;
-  font-size:14px;
-  font-weight:800;
-  cursor:pointer;
-  transition:all .35s ease;
-}
-
-#jdr-contact-section .submit-btn:hover{
-  background:#111;
-  transform:translateY(-4px);
-}
-
-#jdrContactPopup{
-  position:fixed;
-  right:25px;
-  bottom:25px;
-  background:#111;
-  color:#fff;
-  padding:15px 22px;
-  border-radius:12px;
-  font-size:14px;
-  opacity:0;
-  transform:translateY(20px);
-  pointer-events:none;
-  transition:all .35s ease;
-  z-index:99999;
-}
-
-#jdrContactPopup.show{
-  opacity:1;
-  transform:translateY(0);
-}
-
-@media(max-width:1024px){
-  #jdr-contact-section{
-    padding:55px 32px;
-  }
-
-  #jdr-contact-section .contact-wrap{
-    gap:50px;
-  }
-
-  #jdr-contact-section .contact-title{
-    font-size:56px;
-  }
-
-  #jdr-contact-section .form-title{
-    font-size:38px;
-  }
-}
-
-@media(max-width:900px){
-  #jdr-contact-section{
-    padding:55px 24px;
-  }
-
-  #jdr-contact-section .contact-wrap{
-    grid-template-columns:1fr;
-    gap:50px;
-  }
-
-  #jdr-contact-section .contact-title{
-    font-size:52px;
-  }
-
-  #jdr-contact-section .form-card{
-    width:100%;
-  }
-}
-
-@media(max-width:600px){
-  #jdr-contact-section{
-    padding:45px 16px;
-  }
-
-  #jdr-contact-section .contact-pill{
-    margin-bottom:30px;
-  }
-
-  #jdr-contact-section .contact-title{
-    font-size:44px;
-    letter-spacing:-1.5px;
-  }
-
-  #jdr-contact-section .contact-desc{
-    font-size:14px;
-  }
-
-  #jdr-contact-section .form-card{
-    padding:32px 20px;
-    border-radius:16px;
-  }
-
-  #jdr-contact-section .form-title{
-    font-size:34px;
-  }
-
-  #jdr-contact-section .form-row{
-    grid-template-columns:1fr;
-    gap:18px;
-    margin-bottom:18px;
-  }
-
-  #jdr-contact-section .email-field{
-    margin-bottom:18px;
-  }
-
-  #jdr-contact-section textarea{
-    height:190px;
-  }
-
-  #jdr-contact-section .submit-btn{
-    width:100%;
-  }
-
-  #jdrContactPopup{
-    right:16px;
-    left:16px;
-    bottom:18px;
-    text-align:center;
-  }
-}
-</style>
-</head>
-
-<body>
-
-<section id="jdr-contact-section">
-  <div class="contact-wrap">
-    <div class="contact-left">
-      <button class="contact-pill" onclick="jdrContactPopup('Contact button clicked')">
-        Contact Us
-      </button>
-
-      <h2 class="contact-title">
-        Get in Touch<br>
-        with Us
-      </h2>
-
-      <p class="contact-desc">
-        When you are ready, contact us to schedule your consultation and discuss the next practical step.
-      </p>
-
-      <div class="contact-info">
-        <div class="info-item" onclick="window.location.href='mailto:contact@jillianricelaw.com'">
-          <span class="info-icon">✉</span>
-          <span>contact@jillianricelaw.com</span>
-        </div>
-
-        <div class="info-item" onclick="window.location.href='tel:+15551234567'">
-          <span class="info-icon">☎</span>
-          <span>+(555) 123-4567</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="form-card">
-      <h3 class="form-title">Contact Us</h3>
-
-      <form onsubmit="jdrSubmitForm(event)">
-        <div class="form-row">
-          <input type="text" placeholder="First Name" required>
-          <input type="text" placeholder="Last Name" required>
-        </div>
-
-        <input class="email-field" type="email" placeholder="Email Address" required>
-
-        <textarea placeholder="Type Message..." required></textarea>
-
-        <button class="submit-btn" type="submit">
-          Submit →
-        </button>
-      </form>
-    </div>
-  </div>
-</section>
-
-<div id="jdrContactPopup">Clicked</div>
-
-<script type="rocketlazyloadscript">
-function jdrContactPopup(message){
-  const popup = document.getElementById("jdrContactPopup");
-  popup.textContent = message;
-  popup.classList.add("show");
-
-  setTimeout(function(){
-    popup.classList.remove("show");
-  },1800);
-}
-
-function jdrSubmitForm(event){
-  event.preventDefault();
-  jdrContactPopup("Form submitted successfully");
-  event.target.reset();
-}
-</script>
-
-</body>
+					<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<title>JDR Contact Section</title>
+
+
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&#038;display=swap" rel="stylesheet">
+
+
+
+<style>
+
+*{
+
+  margin:0;
+
+  padding:0;
+
+  box-sizing:border-box;
+
+}
+
+
+
+html,
+
+body{
+
+  width:100%;
+
+  overflow-x:hidden;
+
+  font-family:Inter, Arial, sans-serif;
+
+  background:#f4f5f6;
+
+}
+
+
+
+#jdr-contact-section{
+
+  width:100%;
+
+  max-width:100%;
+
+  background:#f4f5f6;
+
+  padding:50px 60px;
+
+  font-family:Inter, Arial, sans-serif;
+
+  box-sizing:border-box;
+
+  overflow:hidden;
+
+}
+
+
+
+#jdr-contact-section *{
+
+  box-sizing:border-box;
+
+}
+
+
+
+#jdr-contact-section .contact-wrap{
+
+  width:100%;
+
+  display:grid;
+
+  grid-template-columns:1fr 1.2fr;
+
+  gap:80px;
+
+  align-items:center;
+
+}
+
+
+
+#jdr-contact-section .contact-pill{
+
+  display:inline-flex;
+
+  align-items:center;
+
+  justify-content:center;
+
+  padding:11px 18px;
+
+  border:1px solid #111;
+
+  border-radius:40px;
+
+  background:#fff;
+
+  color:#111;
+
+  font-size:11px;
+
+  font-weight:700;
+
+  margin-bottom:42px;
+
+  cursor:pointer;
+
+  transition:all .35s ease;
+
+}
+
+
+
+#jdr-contact-section .contact-pill:hover{
+
+  background:#111;
+
+  color:#fff;
+
+  transform:translateY(-4px);
+
+}
+
+
+
+#jdr-contact-section .contact-title{
+
+  margin:0 0 22px;
+
+  font-size:66px;
+
+  line-height:.98;
+
+  font-weight:600;
+
+  letter-spacing:-2px;
+
+  color:#111;
+
+}
+
+
+
+#jdr-contact-section .contact-desc{
+
+  max-width:430px;
+
+  margin:0 0 34px;
+
+  font-size:14px;
+
+  line-height:1.7;
+
+  color:#777;
+
+}
+
+
+
+#jdr-contact-section .contact-info{
+
+  display:flex;
+
+  flex-direction:column;
+
+  gap:18px;
+
+}
+
+
+
+#jdr-contact-section .info-item{
+
+  display:flex;
+
+  align-items:center;
+
+  gap:10px;
+
+  font-size:13px;
+
+  font-weight:700;
+
+  color:#111;
+
+  cursor:pointer;
+
+  transition:all .3s ease;
+
+  word-break:break-word;
+
+}
+
+
+
+#jdr-contact-section .info-item:hover{
+
+  color:#ff5a00;
+
+  transform:translateX(6px);
+
+}
+
+
+
+#jdr-contact-section .info-icon{
+
+  color:#ff5a00;
+
+  font-size:15px;
+
+  flex-shrink:0;
+
+}
+
+
+
+#jdr-contact-section .form-card{
+
+  width:100%;
+
+  background:#dfdfdf;
+
+  border-radius:18px;
+
+  padding:42px 34px 34px;
+
+}
+
+
+
+#jdr-contact-section .form-title{
+
+  margin:0 0 34px;
+
+  font-size:42px;
+
+  line-height:1.1;
+
+  font-weight:500;
+
+  color:#111;
+
+  letter-spacing:-1px;
+
+}
+
+
+
+#jdr-contact-section .form-row{
+
+  display:grid;
+
+  grid-template-columns:1fr 1fr;
+
+  gap:24px;
+
+  margin-bottom:24px;
+
+}
+
+
+
+#jdr-contact-section input,
+
+#jdr-contact-section textarea{
+
+  width:100%;
+
+  border:none;
+
+  outline:none;
+
+  background:#fff;
+
+  border-radius:40px;
+
+  padding:17px 20px;
+
+  font-family:Inter, Arial, sans-serif;
+
+  font-size:14px;
+
+  color:#111;
+
+}
+
+
+
+#jdr-contact-section textarea{
+
+  height:220px;
+
+  border-radius:12px;
+
+  resize:none;
+
+  margin-bottom:28px;
+
+}
+
+
+
+#jdr-contact-section input::placeholder,
+
+#jdr-contact-section textarea::placeholder{
+
+  color:#222;
+
+  opacity:1;
+
+}
+
+
+
+#jdr-contact-section .email-field{
+
+  margin-bottom:24px;
+
+}
+
+
+
+#jdr-contact-section .submit-btn{
+
+  border:none;
+
+  background:#ff5a00;
+
+  color:#fff;
+
+  padding:16px 27px;
+
+  border-radius:50px;
+
+  font-family:Inter, Arial, sans-serif;
+
+  font-size:14px;
+
+  font-weight:800;
+
+  cursor:pointer;
+
+  transition:all .35s ease;
+
+}
+
+
+
+#jdr-contact-section .submit-btn:hover{
+
+  background:#111;
+
+  transform:translateY(-4px);
+
+}
+
+
+
+#jdrContactPopup{
+
+  position:fixed;
+
+  right:25px;
+
+  bottom:25px;
+
+  background:#111;
+
+  color:#fff;
+
+  padding:15px 22px;
+
+  border-radius:12px;
+
+  font-size:14px;
+
+  opacity:0;
+
+  transform:translateY(20px);
+
+  pointer-events:none;
+
+  transition:all .35s ease;
+
+  z-index:99999;
+
+}
+
+
+
+#jdrContactPopup.show{
+
+  opacity:1;
+
+  transform:translateY(0);
+
+}
+
+
+
+@media(max-width:1024px){
+
+  #jdr-contact-section{
+
+    padding:55px 32px;
+
+  }
+
+
+
+  #jdr-contact-section .contact-wrap{
+
+    gap:50px;
+
+  }
+
+
+
+  #jdr-contact-section .contact-title{
+
+    font-size:56px;
+
+  }
+
+
+
+  #jdr-contact-section .form-title{
+
+    font-size:38px;
+
+  }
+
+}
+
+
+
+@media(max-width:900px){
+
+  #jdr-contact-section{
+
+    padding:55px 24px;
+
+  }
+
+
+
+  #jdr-contact-section .contact-wrap{
+
+    grid-template-columns:1fr;
+
+    gap:50px;
+
+  }
+
+
+
+  #jdr-contact-section .contact-title{
+
+    font-size:52px;
+
+  }
+
+
+
+  #jdr-contact-section .form-card{
+
+    width:100%;
+
+  }
+
+}
+
+
+
+@media(max-width:600px){
+
+  #jdr-contact-section{
+
+    padding:45px 16px;
+
+  }
+
+
+
+  #jdr-contact-section .contact-pill{
+
+    margin-bottom:30px;
+
+  }
+
+
+
+  #jdr-contact-section .contact-title{
+
+    font-size:44px;
+
+    letter-spacing:-1.5px;
+
+  }
+
+
+
+  #jdr-contact-section .contact-desc{
+
+    font-size:14px;
+
+  }
+
+
+
+  #jdr-contact-section .form-card{
+
+    padding:32px 20px;
+
+    border-radius:16px;
+
+  }
+
+
+
+  #jdr-contact-section .form-title{
+
+    font-size:34px;
+
+  }
+
+
+
+  #jdr-contact-section .form-row{
+
+    grid-template-columns:1fr;
+
+    gap:18px;
+
+    margin-bottom:18px;
+
+  }
+
+
+
+  #jdr-contact-section .email-field{
+
+    margin-bottom:18px;
+
+  }
+
+
+
+  #jdr-contact-section textarea{
+
+    height:190px;
+
+  }
+
+
+
+  #jdr-contact-section .submit-btn{
+
+    width:100%;
+
+  }
+
+
+
+  #jdrContactPopup{
+
+    right:16px;
+
+    left:16px;
+
+    bottom:18px;
+
+    text-align:center;
+
+  }
+
+}
+
+</style>
+
+</head>
+
+
+
+<body>
+
+
+
+<section id="jdr-contact-section">
+
+  <div class="contact-wrap">
+
+    <div class="contact-left">
+
+      <button class="contact-pill" onclick="jdrContactPopup('Contact button clicked')">
+
+        Contact Us
+
+      </button>
+
+
+
+      <h2 class="contact-title">
+
+        Get in Touch<br>
+
+        with Us
+
+      </h2>
+
+
+
+      <p class="contact-desc">
+
+        When you are ready, contact us to schedule your consultation and discuss the next practical step.
+
+      </p>
+
+
+
+      <div class="contact-info">
+
+        <div class="info-item" onclick="window.location.href='mailto:contact@jillianricelaw.com'">
+
+          <span class="info-icon">✉</span>
+
+          <span>contact@jillianricelaw.com</span>
+
+        </div>
+
+
+
+        <div class="info-item" onclick="window.location.href='tel:+15551234567'">
+
+          <span class="info-icon">☎</span>
+
+          <span>+(555) 123-4567</span>
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+
+    <div class="form-card">
+
+      <h3 class="form-title">Contact Us</h3>
+
+
+
+      <form onsubmit="jdrSubmitForm(event)">
+
+        <div class="form-row">
+
+          <input type="text" placeholder="First Name" required>
+
+          <input type="text" placeholder="Last Name" required>
+
+        </div>
+
+
+
+        <input class="email-field" type="email" placeholder="Email Address" required>
+
+
+
+        <textarea placeholder="Type Message..." required></textarea>
+
+
+
+        <button class="submit-btn" type="submit">
+
+          Submit →
+
+        </button>
+
+      </form>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+
+<div id="jdrContactPopup">Clicked</div>
+
+
+
+<script type="rocketlazyloadscript">
+
+function jdrContactPopup(message){
+
+  const popup = document.getElementById("jdrContactPopup");
+
+  popup.textContent = message;
+
+  popup.classList.add("show");
+
+
+
+  setTimeout(function(){
+
+    popup.classList.remove("show");
+
+  },1800);
+
+}
+
+
+
+function jdrSubmitForm(event){
+
+  event.preventDefault();
+
+  jdrContactPopup("Form submitted successfully");
+
+  event.target.reset();
+
+}
+
+</script>
+
+
+
+</body>
+
 </html>				</div>
 		
 </div>
 <div class="elementor-element elementor-element-29b2d127 e-con-full e-flex e-con e-parent" data-id="29b2d127" data-element_type="container" data-e-type="container">
 				<div class="elementor-element elementor-element-1422841d elementor-widget elementor-widget-html" data-id="1422841d" data-element_type="widget" data-e-type="widget" data-widget_type="html.default">
-					<style>
-#jdr-footer{
-  width:100%;
-  background:#000;
-  color:#fff;
-  font-family:Inter, Arial, sans-serif;
-  overflow:hidden;
-}
-
-#jdr-footer *{
-  box-sizing:border-box;
-}
-
-#jdr-footer .footer-container{
-  width:100%;
-  max-width:1400px;
-  margin:0 auto;
-  padding:76px 60px 42px;
-}
-
-#jdr-footer .footer-top{
-  display:grid;
-  grid-template-columns:1fr 1fr 1fr;
-  gap:40px;
-  align-items:start;
-}
-
-#jdr-footer .footer-col{
-  opacity:0;
-  transform:translateY(30px);
-  animation:jdrFadeUp .8s ease forwards;
-}
-
-#jdr-footer .footer-col:nth-child(2){
-  text-align:center;
-  animation-delay:.15s;
-}
-
-#jdr-footer .footer-col:nth-child(3){
-  text-align:right;
-  animation-delay:.3s;
-}
-
-#jdr-footer h3{
-  font-size:20px;
-  font-weight:700;
-  color:#ddd;
-  margin:0 0 18px;
-}
-
-#jdr-footer a,
-#jdr-footer p{
-  color:#d6d6d6;
-  font-size:12px;
-  line-height:1.5;
-  text-decoration:none;
-  margin:0 0 13px;
-  display:block;
-  transition:.35s ease;
-}
-
-#jdr-footer a:hover{
-  color:#ff5a00;
-  transform:translateX(6px);
-}
-
-#jdr-footer .footer-col:nth-child(2) a:hover,
-#jdr-footer .footer-col:nth-child(3) a:hover{
-  transform:none;
-}
-
-#jdr-footer .footer-bottom{
-  margin-top:95px;
-  display:grid;
-  grid-template-columns:1fr 1fr 1fr;
-  align-items:center;
-}
-
-#jdr-footer .footer-bottom div:nth-child(2){
-  text-align:center;
-}
-
-#jdr-footer .footer-bottom div:nth-child(3){
-  text-align:right;
-}
-
-#jdr-footer .footer-bottom p,
-#jdr-footer .footer-bottom a{
-  font-size:11px;
-  margin:0;
-}
-
-#jdr-footer .footer-title{
-  margin:80px 0 0;
-  text-align:center;
-  text-transform:uppercase;
-  font-size:clamp(62px, 8.9vw, 128px);
-  line-height:.9;
-  font-weight:400;
-  letter-spacing:-4px;
-}
-
-#jdr-footer .footer-title .line{
-  display:block;
-  overflow:hidden;
-}
-
-#jdr-footer .footer-title .word{
-  display:inline-block;
-  opacity:0;
-  transform:translateY(100%);
-  animation:jdrWordReveal .95s cubic-bezier(.19,1,.22,1) forwards;
-}
-
-#jdr-footer .footer-title .line:nth-child(1) .word{
-  animation-delay:.35s;
-}
-
-#jdr-footer .footer-title .line:nth-child(2) .word:nth-child(1){
-  animation-delay:.55s;
-}
-
-#jdr-footer .footer-title .line:nth-child(2) .word:nth-child(2){
-  animation-delay:.72s;
-}
-
-#jdr-footer .footer-title .line:nth-child(3) .word{
-  animation-delay:.9s;
-}
-
-#jdr-footer .orange{
-  color:#ff5a00;
-}
-
-@keyframes jdrFadeUp{
-  to{
-    opacity:1;
-    transform:translateY(0);
-  }
-}
-
-@keyframes jdrWordReveal{
-  to{
-    opacity:1;
-    transform:translateY(0);
-  }
-}
-
-@media(max-width:992px){
-  #jdr-footer .footer-container{
-    padding:60px 35px 40px;
-  }
-
-  #jdr-footer .footer-top{
-    grid-template-columns:1fr;
-    text-align:center;
-    gap:34px;
-  }
-
-  #jdr-footer .footer-col,
-  #jdr-footer .footer-col:nth-child(2),
-  #jdr-footer .footer-col:nth-child(3){
-    text-align:center;
-  }
-
-  #jdr-footer .footer-bottom{
-    margin-top:60px;
-    grid-template-columns:1fr;
-    gap:16px;
-    text-align:center;
-  }
-
-  #jdr-footer .footer-bottom div,
-  #jdr-footer .footer-bottom div:nth-child(3){
-    text-align:center;
-  }
-
-  #jdr-footer .footer-title{
-    font-size:clamp(48px, 12vw, 92px);
-    letter-spacing:-2px;
-    margin-top:60px;
-  }
-}
-
-@media(max-width:520px){
-  #jdr-footer .footer-container{
-    padding:46px 20px 34px;
-  }
-
-  #jdr-footer h3{
-    font-size:18px;
-  }
-
-  #jdr-footer .footer-title{
-    font-size:43px;
-    line-height:.96;
-    letter-spacing:-1px;
-  }
-}
-</style>
-
-<footer id="jdr-footer">
-  <div class="footer-container">
-
-    <div class="footer-top">
-
-      <div class="footer-col">
-        <h3>Quick Links</h3>
-        <a href="#">Home</a>
-        <a href="#">Services</a>
-        <a href="#">About Us</a>
-        <a href="#">Contact Us</a>
-      </div>
-
-      <div class="footer-col">
-        <h3>Follow Me</h3>
-        <p>contact@jillianricelaw.com</p>
-        <p>(555) 123-4567</p>
-      </div>
-
-      <div class="footer-col">
-        <h3>Office Hours</h3>
-        <p>Monday - Friday</p>
-        <p>9:00 AM - 5:00 PM</p>
-      </div>
-
-    </div>
-
-    <div class="footer-bottom">
-      <div>
-        <p>© 2026 Law Offices of Jillian D. Rice, Esq. All Rights Reserved.</p>
-      </div>
-
-      <div>
-        <a href="#">Privacy Policy</a>
-      </div>
-
-      <div>
-        <a href="#">Terms &amp; Conditions</a>
-      </div>
-    </div>
-
-    <h1 class="footer-title">
-      <span class="line">
-        <span class="word">Guiding You</span>
-      </span>
-      <span class="line">
-        <span class="word">Through</span>
-        <span class="word orange">Legal</span>
-      </span>
-      <span class="line">
-        <span class="word">Challenges</span>
-      </span>
-    </h1>
-
-  </div>
-</footer>
-
-<script type="rocketlazyloadscript">
-const jdrFooterTitle = document.querySelector("#jdr-footer .footer-title");
-
-if(jdrFooterTitle){
-  window.addEventListener("mousemove", function(e){
-    const x = (e.clientX / window.innerWidth - 0.5) * 8;
-    const y = (e.clientY / window.innerHeight - 0.5) * 8;
-    jdrFooterTitle.style.transform = `translate(${x}px, ${y}px)`;
-  });
-}
+					<style>
+
+#jdr-footer{
+
+  width:100%;
+
+  background:#000;
+
+  color:#fff;
+
+  font-family:Inter, Arial, sans-serif;
+
+  overflow:hidden;
+
+}
+
+
+
+#jdr-footer *{
+
+  box-sizing:border-box;
+
+}
+
+
+
+#jdr-footer .footer-container{
+
+  width:100%;
+
+  max-width:1400px;
+
+  margin:0 auto;
+
+  padding:76px 60px 42px;
+
+}
+
+
+
+#jdr-footer .footer-top{
+
+  display:grid;
+
+  grid-template-columns:1fr 1fr 1fr;
+
+  gap:40px;
+
+  align-items:start;
+
+}
+
+
+
+#jdr-footer .footer-col{
+
+  opacity:0;
+
+  transform:translateY(30px);
+
+  animation:jdrFadeUp .8s ease forwards;
+
+}
+
+
+
+#jdr-footer .footer-col:nth-child(2){
+
+  text-align:center;
+
+  animation-delay:.15s;
+
+}
+
+
+
+#jdr-footer .footer-col:nth-child(3){
+
+  text-align:right;
+
+  animation-delay:.3s;
+
+}
+
+
+
+#jdr-footer h3{
+
+  font-size:20px;
+
+  font-weight:700;
+
+  color:#ddd;
+
+  margin:0 0 18px;
+
+}
+
+
+
+#jdr-footer a,
+
+#jdr-footer p{
+
+  color:#d6d6d6;
+
+  font-size:12px;
+
+  line-height:1.5;
+
+  text-decoration:none;
+
+  margin:0 0 13px;
+
+  display:block;
+
+  transition:.35s ease;
+
+}
+
+
+
+#jdr-footer a:hover{
+
+  color:#ff5a00;
+
+  transform:translateX(6px);
+
+}
+
+
+
+#jdr-footer .footer-col:nth-child(2) a:hover,
+
+#jdr-footer .footer-col:nth-child(3) a:hover{
+
+  transform:none;
+
+}
+
+
+
+#jdr-footer .footer-bottom{
+
+  margin-top:95px;
+
+  display:grid;
+
+  grid-template-columns:1fr 1fr 1fr;
+
+  align-items:center;
+
+}
+
+
+
+#jdr-footer .footer-bottom div:nth-child(2){
+
+  text-align:center;
+
+}
+
+
+
+#jdr-footer .footer-bottom div:nth-child(3){
+
+  text-align:right;
+
+}
+
+
+
+#jdr-footer .footer-bottom p,
+
+#jdr-footer .footer-bottom a{
+
+  font-size:11px;
+
+  margin:0;
+
+}
+
+
+
+#jdr-footer .footer-title{
+
+  margin:80px 0 0;
+
+  text-align:center;
+
+  text-transform:uppercase;
+
+  font-size:clamp(62px, 8.9vw, 128px);
+
+  line-height:.9;
+
+  font-weight:400;
+
+  letter-spacing:-4px;
+
+}
+
+
+
+#jdr-footer .footer-title .line{
+
+  display:block;
+
+  overflow:hidden;
+
+}
+
+
+
+#jdr-footer .footer-title .word{
+
+  display:inline-block;
+
+  opacity:0;
+
+  transform:translateY(100%);
+
+  animation:jdrWordReveal .95s cubic-bezier(.19,1,.22,1) forwards;
+
+}
+
+
+
+#jdr-footer .footer-title .line:nth-child(1) .word{
+
+  animation-delay:.35s;
+
+}
+
+
+
+#jdr-footer .footer-title .line:nth-child(2) .word:nth-child(1){
+
+  animation-delay:.55s;
+
+}
+
+
+
+#jdr-footer .footer-title .line:nth-child(2) .word:nth-child(2){
+
+  animation-delay:.72s;
+
+}
+
+
+
+#jdr-footer .footer-title .line:nth-child(3) .word{
+
+  animation-delay:.9s;
+
+}
+
+
+
+#jdr-footer .orange{
+
+  color:#ff5a00;
+
+}
+
+
+
+@keyframes jdrFadeUp{
+
+  to{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+  }
+
+}
+
+
+
+@keyframes jdrWordReveal{
+
+  to{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+  }
+
+}
+
+
+
+@media(max-width:992px){
+
+  #jdr-footer .footer-container{
+
+    padding:60px 35px 40px;
+
+  }
+
+
+
+  #jdr-footer .footer-top{
+
+    grid-template-columns:1fr;
+
+    text-align:center;
+
+    gap:34px;
+
+  }
+
+
+
+  #jdr-footer .footer-col,
+
+  #jdr-footer .footer-col:nth-child(2),
+
+  #jdr-footer .footer-col:nth-child(3){
+
+    text-align:center;
+
+  }
+
+
+
+  #jdr-footer .footer-bottom{
+
+    margin-top:60px;
+
+    grid-template-columns:1fr;
+
+    gap:16px;
+
+    text-align:center;
+
+  }
+
+
+
+  #jdr-footer .footer-bottom div,
+
+  #jdr-footer .footer-bottom div:nth-child(3){
+
+    text-align:center;
+
+  }
+
+
+
+  #jdr-footer .footer-title{
+
+    font-size:clamp(48px, 12vw, 92px);
+
+    letter-spacing:-2px;
+
+    margin-top:60px;
+
+  }
+
+}
+
+
+
+@media(max-width:520px){
+
+  #jdr-footer .footer-container{
+
+    padding:46px 20px 34px;
+
+  }
+
+
+
+  #jdr-footer h3{
+
+    font-size:18px;
+
+  }
+
+
+
+  #jdr-footer .footer-title{
+
+    font-size:43px;
+
+    line-height:.96;
+
+    letter-spacing:-1px;
+
+  }
+
+}
+
+</style>
+
+
+
+<footer id="jdr-footer">
+
+  <div class="footer-container">
+
+
+
+    <div class="footer-top">
+
+
+
+      <div class="footer-col">
+
+        <h3>Quick Links</h3>
+
+        <a href="#">Home</a>
+
+        <a href="#">Services</a>
+
+        <a href="#">About Us</a>
+
+        <a href="#">Contact Us</a>
+
+      </div>
+
+
+
+      <div class="footer-col">
+
+        <h3>Follow Me</h3>
+
+        <p>contact@jillianricelaw.com</p>
+
+        <p>(555) 123-4567</p>
+
+      </div>
+
+
+
+      <div class="footer-col">
+
+        <h3>Office Hours</h3>
+
+        <p>Monday - Friday</p>
+
+        <p>9:00 AM - 5:00 PM</p>
+
+      </div>
+
+
+
+    </div>
+
+
+
+    <div class="footer-bottom">
+
+      <div>
+
+        <p>© 2026 Law Offices of Jillian D. Rice, Esq. All Rights Reserved.</p>
+
+      </div>
+
+
+
+      <div>
+
+        <a href="#">Privacy Policy</a>
+
+      </div>
+
+
+
+      <div>
+
+        <a href="#">Terms &amp; Conditions</a>
+
+      </div>
+
+    </div>
+
+
+
+    <h1 class="footer-title">
+
+      <span class="line">
+
+        <span class="word">Guiding You</span>
+
+      </span>
+
+      <span class="line">
+
+        <span class="word">Through</span>
+
+        <span class="word orange">Legal</span>
+
+      </span>
+
+      <span class="line">
+
+        <span class="word">Challenges</span>
+
+      </span>
+
+    </h1>
+
+
+
+  </div>
+
+</footer>
+
+
+
+<script type="rocketlazyloadscript">
+
+const jdrFooterTitle = document.querySelector("#jdr-footer .footer-title");
+
+
+
+if(jdrFooterTitle){
+
+  window.addEventListener("mousemove", function(e){
+
+    const x = (e.clientX / window.innerWidth - 0.5) * 8;
+
+    const y = (e.clientY / window.innerHeight - 0.5) * 8;
+
+    jdrFooterTitle.style.transform = `translate(${x}px, ${y}px)`;
+
+  });
+
+}
+
 </script>				</div>
 				</div>
 		<div class="elementor-element elementor-element-5f43bb1 e-con e-atomic-element e-flexbox-base e-default-div e-256718a " data-id="5f43bb1" data-element_type="e-flexbox" data-e-type="e-flexbox" data-interaction-id="5f43bb1">
     		<div class="elementor-element elementor-element-b3eabad elementor-widget elementor-widget-html" data-id="b3eabad" data-element_type="widget" data-e-type="widget" data-widget_type="html.default">
-					<style>
-@media (max-width: 1024px) {
-  html,
-  body {
-    width: 100% !important;
-    max-width: 100% !important;
-    margin: 0 !important;
-    padding: 0 !important;
-    overflow-x: hidden !important;
-  }
-
-  #page,
-  .site,
-  .site-content,
-  .elementor-location-single,
-  .elementor-location-archive {
-    overflow-x: hidden !important;
-    max-width: 100vw !important;
-  }
-
-  #hf-scale-holder {
-    width: 100vw !important;
-    max-width: 100vw !important;
-    overflow: hidden !important;
-    position: relative !important;
-    margin: 0 auto !important;
-  }
-
-  #hf-scale-wrapper {
-    width: 1440px !important;
-    max-width: 1440px !important;
-    position: relative !important;
-    left: 0 !important;
-    right: auto !important;
-    transform-origin: top left !important;
-    overflow: hidden !important;
-  }
-
-  #hf-scale-wrapper * {
-    box-sizing: border-box !important;
-  }
-
-  #hf-scale-wrapper img,
-  #hf-scale-wrapper video,
-  #hf-scale-wrapper iframe,
-  #hf-scale-wrapper svg,
-  #hf-scale-wrapper canvas {
-    max-width: 100% !important;
-    height: auto !important;
-  }
-}
-</style>
-
-<script type="rocketlazyloadscript">
-(function () {
-  const DESIGN_WIDTH = 1440;
-
-  function getPage() {
-    return (
-      document.querySelector(".elementor[data-elementor-type='wp-page']") ||
-      document.querySelector(".elementor")
-    );
-  }
-
-  function wrapPage() {
-    if (window.innerWidth > 1024) return;
-
-    const page = getPage();
-    if (!page || page.closest("#hf-scale-wrapper")) return;
-
-    const holder = document.createElement("div");
-    holder.id = "hf-scale-holder";
-
-    const wrapper = document.createElement("div");
-    wrapper.id = "hf-scale-wrapper";
-
-    page.parentNode.insertBefore(holder, page);
-    holder.appendChild(wrapper);
-    wrapper.appendChild(page);
-
-    resizePage();
-  }
-
-  function resizePage() {
-    const wrapper = document.getElementById("hf-scale-wrapper");
-    const holder = document.getElementById("hf-scale-holder");
-
-    if (!wrapper || !holder) return;
-
-    const viewportWidth = document.documentElement.clientWidth;
-    const scale = viewportWidth / DESIGN_WIDTH;
-
-    wrapper.style.width = DESIGN_WIDTH + "px";
-    wrapper.style.transform = "scale(" + scale + ")";
-    wrapper.style.transformOrigin = "top left";
-
-    setTimeout(function () {
-      holder.style.height = wrapper.scrollHeight * scale + "px";
-    }, 250);
-  }
-
-  window.addEventListener("load", function () {
-    wrapPage();
-    resizePage();
-  });
-
-  window.addEventListener("resize", resizePage);
-})();
+					<style>
+
+@media (max-width: 1024px) {
+
+  html,
+
+  body {
+
+    width: 100% !important;
+
+    max-width: 100% !important;
+
+    margin: 0 !important;
+
+    padding: 0 !important;
+
+    overflow-x: hidden !important;
+
+  }
+
+
+
+  #page,
+
+  .site,
+
+  .site-content,
+
+  .elementor-location-single,
+
+  .elementor-location-archive {
+
+    overflow-x: hidden !important;
+
+    max-width: 100vw !important;
+
+  }
+
+
+
+  #hf-scale-holder {
+
+    width: 100vw !important;
+
+    max-width: 100vw !important;
+
+    overflow: hidden !important;
+
+    position: relative !important;
+
+    margin: 0 auto !important;
+
+  }
+
+
+
+  #hf-scale-wrapper {
+
+    width: 1440px !important;
+
+    max-width: 1440px !important;
+
+    position: relative !important;
+
+    left: 0 !important;
+
+    right: auto !important;
+
+    transform-origin: top left !important;
+
+    overflow: hidden !important;
+
+  }
+
+
+
+  #hf-scale-wrapper * {
+
+    box-sizing: border-box !important;
+
+  }
+
+
+
+  #hf-scale-wrapper img,
+
+  #hf-scale-wrapper video,
+
+  #hf-scale-wrapper iframe,
+
+  #hf-scale-wrapper svg,
+
+  #hf-scale-wrapper canvas {
+
+    max-width: 100% !important;
+
+    height: auto !important;
+
+  }
+
+}
+
+</style>
+
+
+
+<script type="rocketlazyloadscript">
+
+(function () {
+
+  const DESIGN_WIDTH = 1440;
+
+
+
+  function getPage() {
+
+    return (
+
+      document.querySelector(".elementor[data-elementor-type='wp-page']") ||
+
+      document.querySelector(".elementor")
+
+    );
+
+  }
+
+
+
+  function wrapPage() {
+
+    if (window.innerWidth > 1024) return;
+
+
+
+    const page = getPage();
+
+    if (!page || page.closest("#hf-scale-wrapper")) return;
+
+
+
+    const holder = document.createElement("div");
+
+    holder.id = "hf-scale-holder";
+
+
+
+    const wrapper = document.createElement("div");
+
+    wrapper.id = "hf-scale-wrapper";
+
+
+
+    page.parentNode.insertBefore(holder, page);
+
+    holder.appendChild(wrapper);
+
+    wrapper.appendChild(page);
+
+
+
+    resizePage();
+
+  }
+
+
+
+  function resizePage() {
+
+    const wrapper = document.getElementById("hf-scale-wrapper");
+
+    const holder = document.getElementById("hf-scale-holder");
+
+
+
+    if (!wrapper || !holder) return;
+
+
+
+    const viewportWidth = document.documentElement.clientWidth;
+
+    const scale = viewportWidth / DESIGN_WIDTH;
+
+
+
+    wrapper.style.width = DESIGN_WIDTH + "px";
+
+    wrapper.style.transform = "scale(" + scale + ")";
+
+    wrapper.style.transformOrigin = "top left";
+
+
+
+    setTimeout(function () {
+
+      holder.style.height = wrapper.scrollHeight * scale + "px";
+
+    }, 250);
+
+  }
+
+
+
+  window.addEventListener("load", function () {
+
+    wrapPage();
+
+    resizePage();
+
+  });
+
+
+
+  window.addEventListener("resize", resizePage);
+
+})();
+
 </script>				</div>
 		
 </div>
@@ -2817,7 +5303,7 @@ if(jdrFooterTitle){
 				} )();
 			</script>
 			<script id="fluentform-elementor-js-extra">
-var fluentformElementor = {"adminUrl":"https://lawfirm.hummingflow.digital/wp-admin/admin.php"};
+var fluentformElementor = {"adminUrl":"https://khanzafeermalik.github.io/portfolio/lawfirm/wp-admin/admin.php"};
 //# sourceURL=fluentform-elementor-js-extra
 </script>
 <script type="rocketlazyloadscript" id="fluentform-elementor-js" src="/portfolio/lawfirm/wp-content/plugins/fluentform/assets/js/fluent-forms-elementor-widget.js"></script>
@@ -2830,7 +5316,7 @@ angieCanvasTemplateData = {"templateSlug":"angie-canvas"};
 //# sourceURL=rocket-browser-checker-js-after
 </script>
 <script id="rocket-preload-links-js-extra">
-var RocketPreloadLinksConfig = {"excludeUris":"/(.+/)?feed/?.+/?|/(?:.+/)?embed/|/(index\\.php/)?wp\\-json(/.*|$)|/wp-admin/|/logout/|/wp-login.php","usesTrailingSlash":"1","imageExt":"jpg|jpeg|gif|png|tiff|bmp|webp|avif","fileExt":"jpg|jpeg|gif|png|tiff|bmp|webp|avif|php|pdf|html|htm","siteUrl":"https://lawfirm.hummingflow.digital","onHoverDelay":"100","rateThrottle":"3"};
+var RocketPreloadLinksConfig = {"excludeUris":"/(.+/)?feed/?.+/?|/(?:.+/)?embed/|/(index\\.php/)?wp\\-json(/.*|$)|/wp-admin/|/logout/|/wp-login.php","usesTrailingSlash":"1","imageExt":"jpg|jpeg|gif|png|tiff|bmp|webp|avif","fileExt":"jpg|jpeg|gif|png|tiff|bmp|webp|avif|php|pdf|html|htm","siteUrl":"https://khanzafeermalik.github.io/portfolio/lawfirm","onHoverDelay":"100","rateThrottle":"3"};
 //# sourceURL=rocket-preload-links-js-extra
 </script>
 <script type="rocketlazyloadscript" id="rocket-preload-links-js-after">
@@ -2845,7 +5331,7 @@ var RocketPreloadLinksConfig = {"excludeUris":"/(.+/)?feed/?.+/?|/(?:.+/)?embed/
 <script type="rocketlazyloadscript" id="elementor-frontend-modules-js" src="/portfolio/lawfirm/wp-content/plugins/elementor/assets/js/frontend-modules.min.js"></script>
 <script type="rocketlazyloadscript" id="jquery-ui-core-js" src="/portfolio/lawfirm/wp-includes/js/jquery/ui/core.min.js"></script>
 <script type="rocketlazyloadscript" id="elementor-frontend-js-before">
-var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false,"isScriptDebug":false},"i18n":{"shareOnFacebook":"Share on Facebook","shareOnX":"Share on X","pinIt":"Pin it","download":"Download","downloadImage":"Download image","fullscreen":"Fullscreen","zoom":"Zoom","share":"Share","playVideo":"Play Video","previous":"Previous","next":"Next","close":"Close","a11yCarouselPrevSlideMessage":"Previous slide","a11yCarouselNextSlideMessage":"Next slide","a11yCarouselFirstSlideMessage":"This is the first slide","a11yCarouselLastSlideMessage":"This is the last slide","a11yCarouselPaginationBulletMessage":"Go to slide"},"is_rtl":false,"breakpoints":{"xs":0,"sm":480,"md":768,"lg":1025,"xl":1440,"xxl":1600},"responsive":{"breakpoints":{"mobile":{"label":"Mobile Portrait","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Mobile Landscape","value":880,"default_value":880,"direction":"max","is_enabled":false},"tablet":{"label":"Tablet Portrait","value":1024,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablet Landscape","value":1200,"default_value":1200,"direction":"max","is_enabled":false},"laptop":{"label":"Laptop","value":1366,"default_value":1366,"direction":"max","is_enabled":false},"widescreen":{"label":"Widescreen","value":1280,"default_value":2400,"direction":"min","is_enabled":true}},"hasCustomBreakpoints":true},"version":"4.4.4","is_static":false,"experimentalFeatures":{"e_font_icon_svg":true,"additional_custom_breakpoints":true,"container":true,"e_optimized_markup":true,"hello-theme-header-footer":true,"e_mcp_revision_snapshots":true,"nested-elements":true,"e_atomic_elements":true,"e_opt_in_v4":true,"import-export-customization":true},"urls":{"assets":"https:\/\/khanzafeermalik.github.io\/portfolio\/lawfirm\/wp-content\/plugins\/elementor\/assets\/","ajaxurl":"https:\/\/lawfirm.hummingflow.digital\/wp-admin\/admin-ajax.php","uploadUrl":"https:\/\/khanzafeermalik.github.io\/portfolio\/lawfirm\/wp-content\/uploads"},"nonces":{"floatingButtonsClickTracking":"1ef6a6734c","atomicFormsSendForm":"6dc69ba10d"},"swiperClass":"swiper","settings":{"page":[],"editorPreferences":[]},"kit":{"active_breakpoints":["viewport_mobile","viewport_tablet","viewport_widescreen"],"viewport_widescreen":1280,"global_image_lightbox":"yes","lightbox_enable_counter":"yes","lightbox_enable_fullscreen":"yes","lightbox_enable_zoom":"yes","lightbox_enable_share":"yes","lightbox_title_src":"title","lightbox_description_src":"description","hello_header_logo_type":"title","hello_footer_logo_type":"logo"},"post":{"id":10,"title":"lawfirm.hummingflow.digital","excerpt":"","featuredImage":false}};
+var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false,"isScriptDebug":false},"i18n":{"shareOnFacebook":"Share on Facebook","shareOnX":"Share on X","pinIt":"Pin it","download":"Download","downloadImage":"Download image","fullscreen":"Fullscreen","zoom":"Zoom","share":"Share","playVideo":"Play Video","previous":"Previous","next":"Next","close":"Close","a11yCarouselPrevSlideMessage":"Previous slide","a11yCarouselNextSlideMessage":"Next slide","a11yCarouselFirstSlideMessage":"This is the first slide","a11yCarouselLastSlideMessage":"This is the last slide","a11yCarouselPaginationBulletMessage":"Go to slide"},"is_rtl":false,"breakpoints":{"xs":0,"sm":480,"md":768,"lg":1025,"xl":1440,"xxl":1600},"responsive":{"breakpoints":{"mobile":{"label":"Mobile Portrait","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Mobile Landscape","value":880,"default_value":880,"direction":"max","is_enabled":false},"tablet":{"label":"Tablet Portrait","value":1024,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablet Landscape","value":1200,"default_value":1200,"direction":"max","is_enabled":false},"laptop":{"label":"Laptop","value":1366,"default_value":1366,"direction":"max","is_enabled":false},"widescreen":{"label":"Widescreen","value":1280,"default_value":2400,"direction":"min","is_enabled":true}},"hasCustomBreakpoints":true},"version":"4.4.4","is_static":false,"experimentalFeatures":{"e_font_icon_svg":true,"additional_custom_breakpoints":true,"container":true,"e_optimized_markup":true,"hello-theme-header-footer":true,"e_mcp_revision_snapshots":true,"nested-elements":true,"e_atomic_elements":true,"e_opt_in_v4":true,"import-export-customization":true},"urls":{"assets":"https:\/\/khanzafeermalik.github.io\/portfolio\/lawfirm\/wp-content\/plugins\/elementor\/assets\/","ajaxurl":"https:\/\/khanzafeermalik.github.io\/portfolio\/lawfirm\/wp-admin\/admin-ajax.php","uploadUrl":"https:\/\/khanzafeermalik.github.io\/portfolio\/lawfirm\/wp-content\/uploads"},"nonces":{"floatingButtonsClickTracking":"1ef6a6734c","atomicFormsSendForm":"6dc69ba10d"},"swiperClass":"swiper","settings":{"page":[],"editorPreferences":[]},"kit":{"active_breakpoints":["viewport_mobile","viewport_tablet","viewport_widescreen"],"viewport_widescreen":1280,"global_image_lightbox":"yes","lightbox_enable_counter":"yes","lightbox_enable_fullscreen":"yes","lightbox_enable_zoom":"yes","lightbox_enable_share":"yes","lightbox_title_src":"title","lightbox_description_src":"description","hello_header_logo_type":"title","hello_footer_logo_type":"logo"},"post":{"id":10,"title":"JDR Law — Family Law","excerpt":"","featuredImage":false}};
 //# sourceURL=elementor-frontend-js-before
 </script>
 <script type="rocketlazyloadscript" id="elementor-frontend-js" src="/portfolio/lawfirm/wp-content/plugins/elementor/assets/js/frontend.min.js"></script>

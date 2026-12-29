@@ -320,299 +320,592 @@ practice down.</h2>				</div>
 				</div>
 		<div class="elementor-element elementor-element-a44df45 e-con-full e-flex elementor-invisible e-con e-child" data-id="a44df45" data-element_type="container" data-e-type="container" data-settings="{&quot;animation&quot;:&quot;fadeInRight&quot;}">
 				<div class="elementor-element elementor-element-85d315e elementor-widget elementor-widget-html" data-id="85d315e" data-element_type="widget" data-e-type="widget" data-widget_type="html.default">
-					<!-- ==========================================================
-  PAX FAQ Accordion Component
-  - Namespaced with "pax-" classes to avoid theme/Elementor conflicts
-  - Background is transparent by default (assumes parent container already has bg)
-  - Uses Inter font-family — make sure Inter is enqueued on your site/theme,
-    otherwise it will fall back to the sans-serif stack.
-  - Paste this whole block into an Elementor HTML widget.
-=========================================================== -->
-<div class="pax-faq-wrapper">
-
-  <div class="pax-faq-item pax-faq-item--active">
-    <div class="pax-faq-header" role="button" tabindex="0" aria-expanded="true">
-      <span class="pax-faq-left">
-        <span class="pax-faq-number">01</span>
-        <span class="pax-faq-heading">Operational Optimization</span>
-      </span>
-      <span class="pax-faq-toggle" aria-hidden="true"></span>
-    </div>
-    <div class="pax-faq-body">
-      <div class="pax-faq-body-inner">
-        <div class="pax-faq-desc-box">
-          <p class="pax-faq-desc">Streamlined workflows and automated intake so your clinical team can focus on patients, not paperwork</p>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div class="pax-faq-item">
-    <div class="pax-faq-header" role="button" tabindex="0" aria-expanded="false">
-      <span class="pax-faq-left">
-        <span class="pax-faq-number">02</span>
-        <span class="pax-faq-heading">Financial Management</span>
-      </span>
-      <span class="pax-faq-toggle" aria-hidden="true"></span>
-    </div>
-    <div class="pax-faq-body">
-      <div class="pax-faq-body-inner">
-        <div class="pax-faq-desc-box">
-          <p class="pax-faq-desc">Replace this with your Financial Management description.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div class="pax-faq-item">
-    <div class="pax-faq-header" role="button" tabindex="0" aria-expanded="false">
-      <span class="pax-faq-left">
-        <span class="pax-faq-number">03</span>
-        <span class="pax-faq-heading">Patient Scheduling</span>
-      </span>
-      <span class="pax-faq-toggle" aria-hidden="true"></span>
-    </div>
-    <div class="pax-faq-body">
-      <div class="pax-faq-body-inner">
-        <div class="pax-faq-desc-box">
-          <p class="pax-faq-desc">Replace this with your Patient Scheduling description.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div class="pax-faq-item">
-    <div class="pax-faq-header" role="button" tabindex="0" aria-expanded="false">
-      <span class="pax-faq-left">
-        <span class="pax-faq-number">04</span>
-        <span class="pax-faq-heading">Compliance Support</span>
-      </span>
-      <span class="pax-faq-toggle" aria-hidden="true"></span>
-    </div>
-    <div class="pax-faq-body">
-      <div class="pax-faq-body-inner">
-        <div class="pax-faq-desc-box">
-          <p class="pax-faq-desc">Replace this with your Compliance Support description.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-
-</div>
-
-<style>
-  .pax-faq-wrapper {
-    --pax-teal: #00BBA7;
-    --pax-heading-color: #F5F7FA;
-    --pax-desc-color: #B9C6DC;
-    --pax-card-bg: rgba(255, 255, 255, 0.03);
-    --pax-card-border: rgba(255, 255, 255, 0.08);
-    --pax-card-border-active: rgba(0, 187, 167, 0.35);
-    --pax-toggle-bg: rgba(255, 255, 255, 0.08);
-    --pax-dashed-border: rgba(0, 187, 167, 0.45);
-    --pax-dashed-bg: rgba(0, 187, 167, 0.06);
-
-    width: 100%;
-    max-width: 640px;
-    margin: 0 auto;
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-    background: transparent;
-    font-family: 'Inter', sans-serif;
-    box-sizing: border-box;
-  }
-
-  .pax-faq-wrapper * {
-    box-sizing: border-box;
-  }
-
-  .pax-faq-item {
-    background: var(--pax-card-bg);
-    border: 1px solid var(--pax-card-border);
-    border-radius: 16px;
-    transition: border-color 0.4s cubic-bezier(0.4, 0, 0.2, 1), background 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-  }
-
-  .pax-faq-item--active {
-    border-color: var(--pax-card-border-active);
-  }
-
-  .pax-faq-header {
-    width: 100% !important;
-    display: flex !important;
-    align-items: center !important;
-    justify-content: space-between !important;
-    gap: 16px !important;
-    background: transparent !important;
-    background-color: transparent !important;
-    background-image: none !important;
-    border: none !important;
-    box-shadow: none !important;
-    outline: none !important;
-    cursor: pointer !important;
-    padding: 22px 26px !important;
-    margin: 0 !important;
-    text-align: left !important;
-    font-family: inherit !important;
-    color: inherit !important;
-    text-decoration: none !important;
-    border-radius: 0 !important;
-    -webkit-appearance: none !important;
-    appearance: none !important;
-    -webkit-tap-highlight-color: transparent;
-    user-select: none;
-  }
-
-  .pax-faq-left {
-    display: flex;
-    align-items: center;
-    gap: 14px;
-    min-width: 0;
-  }
-
-  .pax-faq-number {
-    font-size: 16px;
-    font-weight: 700;
-    color: var(--pax-teal);
-    letter-spacing: 0.3px;
-    flex-shrink: 0;
-  }
-
-  .pax-faq-heading {
-    font-size: 20px;
-    font-weight: 600;
-    line-height: 1.3;
-    color: var(--pax-heading-color);
-  }
-
-  .pax-faq-toggle {
-    position: relative;
-    width: 32px;
-    height: 32px;
-    min-width: 32px;
-    border-radius: 50%;
-    background: var(--pax-toggle-bg);
-    transition: background 0.35s cubic-bezier(0.4, 0, 0.2, 1);
-  }
-
-  .pax-faq-toggle::before,
-  .pax-faq-toggle::after {
-    content: '';
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    background: #FFFFFF;
-    transform: translate(-50%, -50%);
-    border-radius: 2px;
-    transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
-  }
-
-  .pax-faq-toggle::before {
-    width: 12px;
-    height: 2px;
-  }
-
-  .pax-faq-toggle::after {
-    width: 2px;
-    height: 12px;
-  }
-
-  .pax-faq-item--active .pax-faq-toggle {
-    background: var(--pax-teal);
-  }
-
-  .pax-faq-item--active .pax-faq-toggle::after {
-    transform: translate(-50%, -50%) scale(0);
-  }
-
-  .pax-faq-body {
-    display: grid;
-    grid-template-rows: 0fr;
-    transition: grid-template-rows 0.45s cubic-bezier(0.4, 0, 0.2, 1);
-  }
-
-  .pax-faq-item--active .pax-faq-body {
-    grid-template-rows: 1fr;
-  }
-
-  .pax-faq-body-inner {
-    overflow: hidden;
-  }
-
-  .pax-faq-desc-box {
-    margin: 0 26px 24px 26px;
-    padding: 18px 20px;
-    border: 1px dashed var(--pax-dashed-border);
-    background: var(--pax-dashed-bg);
-    border-radius: 12px;
-    opacity: 0;
-    transform: translateY(-8px);
-    transition: opacity 0.3s ease, transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
-  }
-
-  .pax-faq-item--active .pax-faq-desc-box {
-    opacity: 1;
-    transform: translateY(0);
-    transition: opacity 0.4s ease 0.1s, transform 0.4s cubic-bezier(0.4, 0, 0.2, 1) 0.1s;
-  }
-
-  .pax-faq-desc {
-    margin: 0;
-    font-size: 16px;
-    font-weight: 400;
-    line-height: 1.6;
-    color: var(--pax-desc-color);
-  }
-
-  @media (max-width: 480px) {
-    .pax-faq-header {
-      padding: 18px 18px !important;
-    }
-    .pax-faq-heading {
-      font-size: 18px;
-    }
-    .pax-faq-desc-box {
-      margin: 0 18px 18px 18px;
-    }
-  }
-</style>
-
-<script>
-  (function () {
-    var paxFaqItems = document.querySelectorAll('.pax-faq-item');
-
-    function togglePaxFaqItem(item, header) {
-      var isActive = item.classList.contains('pax-faq-item--active');
-
-      // Accordion behavior: close all, then open the clicked one if it wasn't already open
-      paxFaqItems.forEach(function (otherItem) {
-        otherItem.classList.remove('pax-faq-item--active');
-        otherItem.querySelector('.pax-faq-header').setAttribute('aria-expanded', 'false');
-      });
-
-      if (!isActive) {
-        item.classList.add('pax-faq-item--active');
-        header.setAttribute('aria-expanded', 'true');
-      }
-    }
-
-    paxFaqItems.forEach(function (item) {
-      var header = item.querySelector('.pax-faq-header');
-
-      header.addEventListener('click', function () {
-        togglePaxFaqItem(item, header);
-      });
-
-      // Since the header is a div (not a native button), wire up keyboard activation
-      header.addEventListener('keydown', function (e) {
-        if (e.key === 'Enter' || e.key === ' ' || e.key === 'Spacebar') {
-          e.preventDefault();
-          togglePaxFaqItem(item, header);
-        }
-      });
-    });
-  })();
+					<!-- ==========================================================
+
+  PAX FAQ Accordion Component
+
+  - Namespaced with "pax-" classes to avoid theme/Elementor conflicts
+
+  - Background is transparent by default (assumes parent container already has bg)
+
+  - Uses Inter font-family — make sure Inter is enqueued on your site/theme,
+
+    otherwise it will fall back to the sans-serif stack.
+
+  - Paste this whole block into an Elementor HTML widget.
+
+=========================================================== -->
+
+<div class="pax-faq-wrapper">
+
+
+
+  <div class="pax-faq-item pax-faq-item--active">
+
+    <div class="pax-faq-header" role="button" tabindex="0" aria-expanded="true">
+
+      <span class="pax-faq-left">
+
+        <span class="pax-faq-number">01</span>
+
+        <span class="pax-faq-heading">Operational Optimization</span>
+
+      </span>
+
+      <span class="pax-faq-toggle" aria-hidden="true"></span>
+
+    </div>
+
+    <div class="pax-faq-body">
+
+      <div class="pax-faq-body-inner">
+
+        <div class="pax-faq-desc-box">
+
+          <p class="pax-faq-desc">Streamlined workflows and automated intake so your clinical team can focus on patients, not paperwork</p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+
+  <div class="pax-faq-item">
+
+    <div class="pax-faq-header" role="button" tabindex="0" aria-expanded="false">
+
+      <span class="pax-faq-left">
+
+        <span class="pax-faq-number">02</span>
+
+        <span class="pax-faq-heading">Financial Management</span>
+
+      </span>
+
+      <span class="pax-faq-toggle" aria-hidden="true"></span>
+
+    </div>
+
+    <div class="pax-faq-body">
+
+      <div class="pax-faq-body-inner">
+
+        <div class="pax-faq-desc-box">
+
+          <p class="pax-faq-desc">Replace this with your Financial Management description.</p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+
+  <div class="pax-faq-item">
+
+    <div class="pax-faq-header" role="button" tabindex="0" aria-expanded="false">
+
+      <span class="pax-faq-left">
+
+        <span class="pax-faq-number">03</span>
+
+        <span class="pax-faq-heading">Patient Scheduling</span>
+
+      </span>
+
+      <span class="pax-faq-toggle" aria-hidden="true"></span>
+
+    </div>
+
+    <div class="pax-faq-body">
+
+      <div class="pax-faq-body-inner">
+
+        <div class="pax-faq-desc-box">
+
+          <p class="pax-faq-desc">Replace this with your Patient Scheduling description.</p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+
+  <div class="pax-faq-item">
+
+    <div class="pax-faq-header" role="button" tabindex="0" aria-expanded="false">
+
+      <span class="pax-faq-left">
+
+        <span class="pax-faq-number">04</span>
+
+        <span class="pax-faq-heading">Compliance Support</span>
+
+      </span>
+
+      <span class="pax-faq-toggle" aria-hidden="true"></span>
+
+    </div>
+
+    <div class="pax-faq-body">
+
+      <div class="pax-faq-body-inner">
+
+        <div class="pax-faq-desc-box">
+
+          <p class="pax-faq-desc">Replace this with your Compliance Support description.</p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+
+</div>
+
+
+
+<style>
+
+  .pax-faq-wrapper {
+
+    --pax-teal: #00BBA7;
+
+    --pax-heading-color: #F5F7FA;
+
+    --pax-desc-color: #B9C6DC;
+
+    --pax-card-bg: rgba(255, 255, 255, 0.03);
+
+    --pax-card-border: rgba(255, 255, 255, 0.08);
+
+    --pax-card-border-active: rgba(0, 187, 167, 0.35);
+
+    --pax-toggle-bg: rgba(255, 255, 255, 0.08);
+
+    --pax-dashed-border: rgba(0, 187, 167, 0.45);
+
+    --pax-dashed-bg: rgba(0, 187, 167, 0.06);
+
+
+
+    width: 100%;
+
+    max-width: 640px;
+
+    margin: 0 auto;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 16px;
+
+    background: transparent;
+
+    font-family: 'Inter', sans-serif;
+
+    box-sizing: border-box;
+
+  }
+
+
+
+  .pax-faq-wrapper * {
+
+    box-sizing: border-box;
+
+  }
+
+
+
+  .pax-faq-item {
+
+    background: var(--pax-card-bg);
+
+    border: 1px solid var(--pax-card-border);
+
+    border-radius: 16px;
+
+    transition: border-color 0.4s cubic-bezier(0.4, 0, 0.2, 1), background 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+
+  }
+
+
+
+  .pax-faq-item--active {
+
+    border-color: var(--pax-card-border-active);
+
+  }
+
+
+
+  .pax-faq-header {
+
+    width: 100% !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+
+    justify-content: space-between !important;
+
+    gap: 16px !important;
+
+    background: transparent !important;
+
+    background-color: transparent !important;
+
+    background-image: none !important;
+
+    border: none !important;
+
+    box-shadow: none !important;
+
+    outline: none !important;
+
+    cursor: pointer !important;
+
+    padding: 22px 26px !important;
+
+    margin: 0 !important;
+
+    text-align: left !important;
+
+    font-family: inherit !important;
+
+    color: inherit !important;
+
+    text-decoration: none !important;
+
+    border-radius: 0 !important;
+
+    -webkit-appearance: none !important;
+
+    appearance: none !important;
+
+    -webkit-tap-highlight-color: transparent;
+
+    user-select: none;
+
+  }
+
+
+
+  .pax-faq-left {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    min-width: 0;
+
+  }
+
+
+
+  .pax-faq-number {
+
+    font-size: 16px;
+
+    font-weight: 700;
+
+    color: var(--pax-teal);
+
+    letter-spacing: 0.3px;
+
+    flex-shrink: 0;
+
+  }
+
+
+
+  .pax-faq-heading {
+
+    font-size: 20px;
+
+    font-weight: 600;
+
+    line-height: 1.3;
+
+    color: var(--pax-heading-color);
+
+  }
+
+
+
+  .pax-faq-toggle {
+
+    position: relative;
+
+    width: 32px;
+
+    height: 32px;
+
+    min-width: 32px;
+
+    border-radius: 50%;
+
+    background: var(--pax-toggle-bg);
+
+    transition: background 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+
+  }
+
+
+
+  .pax-faq-toggle::before,
+
+  .pax-faq-toggle::after {
+
+    content: '';
+
+    position: absolute;
+
+    top: 50%;
+
+    left: 50%;
+
+    background: #FFFFFF;
+
+    transform: translate(-50%, -50%);
+
+    border-radius: 2px;
+
+    transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+
+  }
+
+
+
+  .pax-faq-toggle::before {
+
+    width: 12px;
+
+    height: 2px;
+
+  }
+
+
+
+  .pax-faq-toggle::after {
+
+    width: 2px;
+
+    height: 12px;
+
+  }
+
+
+
+  .pax-faq-item--active .pax-faq-toggle {
+
+    background: var(--pax-teal);
+
+  }
+
+
+
+  .pax-faq-item--active .pax-faq-toggle::after {
+
+    transform: translate(-50%, -50%) scale(0);
+
+  }
+
+
+
+  .pax-faq-body {
+
+    display: grid;
+
+    grid-template-rows: 0fr;
+
+    transition: grid-template-rows 0.45s cubic-bezier(0.4, 0, 0.2, 1);
+
+  }
+
+
+
+  .pax-faq-item--active .pax-faq-body {
+
+    grid-template-rows: 1fr;
+
+  }
+
+
+
+  .pax-faq-body-inner {
+
+    overflow: hidden;
+
+  }
+
+
+
+  .pax-faq-desc-box {
+
+    margin: 0 26px 24px 26px;
+
+    padding: 18px 20px;
+
+    border: 1px dashed var(--pax-dashed-border);
+
+    background: var(--pax-dashed-bg);
+
+    border-radius: 12px;
+
+    opacity: 0;
+
+    transform: translateY(-8px);
+
+    transition: opacity 0.3s ease, transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+
+  }
+
+
+
+  .pax-faq-item--active .pax-faq-desc-box {
+
+    opacity: 1;
+
+    transform: translateY(0);
+
+    transition: opacity 0.4s ease 0.1s, transform 0.4s cubic-bezier(0.4, 0, 0.2, 1) 0.1s;
+
+  }
+
+
+
+  .pax-faq-desc {
+
+    margin: 0;
+
+    font-size: 16px;
+
+    font-weight: 400;
+
+    line-height: 1.6;
+
+    color: var(--pax-desc-color);
+
+  }
+
+
+
+  @media (max-width: 480px) {
+
+    .pax-faq-header {
+
+      padding: 18px 18px !important;
+
+    }
+
+    .pax-faq-heading {
+
+      font-size: 18px;
+
+    }
+
+    .pax-faq-desc-box {
+
+      margin: 0 18px 18px 18px;
+
+    }
+
+  }
+
+</style>
+
+
+
+<script>
+
+  (function () {
+
+    var paxFaqItems = document.querySelectorAll('.pax-faq-item');
+
+
+
+    function togglePaxFaqItem(item, header) {
+
+      var isActive = item.classList.contains('pax-faq-item--active');
+
+
+
+      // Accordion behavior: close all, then open the clicked one if it wasn't already open
+
+      paxFaqItems.forEach(function (otherItem) {
+
+        otherItem.classList.remove('pax-faq-item--active');
+
+        otherItem.querySelector('.pax-faq-header').setAttribute('aria-expanded', 'false');
+
+      });
+
+
+
+      if (!isActive) {
+
+        item.classList.add('pax-faq-item--active');
+
+        header.setAttribute('aria-expanded', 'true');
+
+      }
+
+    }
+
+
+
+    paxFaqItems.forEach(function (item) {
+
+      var header = item.querySelector('.pax-faq-header');
+
+
+
+      header.addEventListener('click', function () {
+
+        togglePaxFaqItem(item, header);
+
+      });
+
+
+
+      // Since the header is a div (not a native button), wire up keyboard activation
+
+      header.addEventListener('keydown', function (e) {
+
+        if (e.key === 'Enter' || e.key === ' ' || e.key === 'Spacebar') {
+
+          e.preventDefault();
+
+          togglePaxFaqItem(item, header);
+
+        }
+
+      });
+
+    });
+
+  })();
+
 </script>				</div>
 				</div>
 					</div>
@@ -626,461 +919,916 @@ practice down.</h2>				</div>
 				<div class="elementor-element elementor-element-5923ddd elementor-widget__width-initial elementor-widget-mobile__width-inherit elementor-invisible elementor-widget elementor-widget-text-editor" data-id="5923ddd" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;fadeInUp&quot;}" data-widget_type="text-editor.default">
 									<p>Our comprehensive practice management services are designed to handle every detail ensuring run smoothly and efficiently. From Strategic planning to daily tasks, we cover all aspects to support your practice&#8217;s success including:</p>								</div>
 				<div class="elementor-element elementor-element-b36a75a animated-slow elementor-invisible elementor-widget elementor-widget-html" data-id="b36a75a" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;fadeIn&quot;}" data-widget_type="html.default">
-					<!-- ============================================================
-     HCW Feature Tabs Widget — self-contained, Divi/WordPress safe
-     Paste this entire block into a Divi "Code" module (or the
-     WordPress Custom HTML block). All classes are prefixed with
-     "hcw-" and hardened with !important so the theme's global
-     CSS cannot leak in or override this component.
-     ============================================================ -->
-<div class="hcw-tabs-widget">
-  <style>
-    /* Load Inter (falls back gracefully if the request is blocked) */
-    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
-
-    .hcw-tabs-widget, .hcw-tabs-widget * {
-      box-sizing: border-box !important;
-      margin: 0 !important;
-      padding: 0 !important;
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !important;
-      -webkit-font-smoothing: antialiased !important;
-      list-style: none !important;
-      text-decoration: none !important;
-      border: none !important;
-      box-shadow: none !important;
-      float: none !important;
-    }
-
-    .hcw-tabs-widget {
-      --hcw-teal: #00BBA7;
-      --hcw-icon-bg: #DDFFFA;
-      --hcw-heading-size: 20px;
-      --hcw-text-size: 16px;
-      display: block !important;
-      width: 100% !important;
-      /*background: #EDEDED !important;*/
-      padding: 0 !important;
-    }
-
-    .hcw-tabs-inner {
-      display: flex !important;
-      align-items: stretch !important;
-      gap: 200px !important;
-      max-width: none !important;
-      width: 100% !important;
-      margin: 0 !important;
-    }
-
-    /* ---------------- LEFT: TAB LIST ---------------- */
-    .hcw-tabs-list {
-      display: flex !important;
-      flex-direction: column !important;
-      gap: 20px !important;
-      width: 600px !important;
-      flex: 0 0 600px !important;
-    }
-
-    .hcw-tab-item {
-      display: flex !important;
-      align-items: center !important;
-      gap: 20px !important;
-      width: 100% !important;
-      background: #ffffff !important;
-      border-radius: 14px !important;
-      padding: 15px 15px !important;
-      cursor: pointer !important;
-      transition: background-color 0.25s ease, transform 0.15s ease !important;
-      text-align: left !important;
-      -webkit-appearance: none !important;
-      appearance: none !important;
-      flex-shrink: 0 !important;
-    }
-
-    .hcw-tab-item:hover {
-      background: var(--hcw-teal) !important;
-    }
-
-    .hcw-tab-item:hover .hcw-tab-label {
-      color: #ffffff !important;
-    }
-
-    .hcw-tab-item.is-active {
-      background: var(--hcw-teal) !important;
-    }
-
-    .hcw-tab-item.is-active .hcw-tab-label {
-      color: #ffffff !important;
-    }
-
-    .hcw-tab-icon {
-      display: flex !important;
-      align-items: center !important;
-      justify-content: center !important;
-      width: 48px !important;
-      height: 48px !important;
-      min-width: 48px !important;
-      border-radius: 10px !important;
-      background: var(--hcw-icon-bg) !important;
-      flex-shrink: 0 !important;
-    }
-
-    .hcw-tab-icon svg {
-      width: 24px !important;
-      height: 24px !important;
-      display: block !important;
-    }
-
-    .hcw-tab-label {
-      font-size: var(--hcw-heading-size) !important;
-      line-height: 1.25 !important;
-      font-weight: 600 !important;
-      color: #1a1a1a !important;
-      transition: color 0.25s ease !important;
-    }
-
-    /* ---------------- RIGHT: CONTENT PANEL ---------------- */
-    .hcw-tab-content {
-      flex: 1 1 auto !important;
-      display: flex !important;
-      align-items: center !important;
-      min-width: 0 !important;
-    }
-
-    .hcw-content-panel {
-      display: none !important;
-      flex-direction: column !important;
-      gap: 24px !important;
-      width: 100% !important;
-      animation: hcw-fade 0.35s ease !important;
-    }
-
-    .hcw-content-panel.is-active {
-      display: flex !important;
-    }
-
-    @keyframes hcw-fade {
-      from { opacity: 0; transform: translateY(6px); }
-      to   { opacity: 1; transform: translateY(0); }
-    }
-
-    .hcw-content-text {
-      font-size: var(--hcw-text-size) !important;
-      line-height: 1.6 !important;
-      font-weight: 400 !important;
-      color: #333333 !important;
-      max-width: 560px !important;
-    }
-
-    .hcw-content-image {
-      width: 100% !important;
-      max-width: 560px !important;
-      border-radius: 18px !important;
-      overflow: hidden !important;
-      line-height: 0 !important;
-    }
-
-    .hcw-content-image img {
-      width: 100% !important;
-      height: 340px !important;
-      object-fit: cover !important;
-      display: block !important;
-    }
-
-    /* ---------------- TABLET ---------------- */
-    @media (max-width: 900px) {
-      .hcw-tabs-inner {
-        flex-direction: column !important;
-        gap: 28px !important;
-      }
-      .hcw-tabs-list {
-        width: 100% !important;
-        flex: 1 1 auto !important;
-      }
-      .hcw-content-image img { height: 300px !important; }
-    }
-
-    /* ---------------- PHONE (horizontal scrollable tabs) ---------------- */
-    @media (max-width: 600px) {
-      .hcw-tabs-list {
-        flex-direction: row !important;
-        flex-wrap: nowrap !important;
-        overflow-x: auto !important;
-        -webkit-overflow-scrolling: touch !important;
-        gap: 12px !important;
-        padding-bottom: 10px !important;
-        scroll-snap-type: x proximity !important;
-      }
-
-      .hcw-tabs-list::-webkit-scrollbar { height: 6px !important; }
-      .hcw-tabs-list::-webkit-scrollbar-thumb {
-        background: var(--hcw-teal) !important;
-        border-radius: 10px !important;
-      }
-      .hcw-tabs-list::-webkit-scrollbar-track { background: #dcdcdc !important; }
-
-      .hcw-tab-item {
-        flex: 0 0 auto !important;
-        width: auto !important;
-        white-space: nowrap !important;
-        padding: 14px 16px !important;
-        scroll-snap-align: start !important;
-      }
-
-      .hcw-tab-icon {
-        width: 40px !important;
-        height: 40px !important;
-        min-width: 40px !important;
-      }
-
-      .hcw-tab-icon svg { width: 20px !important; height: 20px !important; }
-
-      .hcw-tab-label {
-        font-size: 16px !important;
-      }
-
-      .hcw-content-text { font-size: 15px !important; }
-
-      .hcw-content-image img { height: 220px !important; }
-    }
-  </style>
-
-  <div class="hcw-tabs-inner">
-
-    <!-- ================= TAB LIST ================= -->
-    <div class="hcw-tabs-list" role="tablist">
-
-      <button class="hcw-tab-item is-active" data-hcw-tab="0" role="tab" aria-selected="true">
-        <span class="hcw-tab-icon">
-          <svg width="43" height="42" viewBox="0 0 43 42" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M39.0894 7.78546H30.8909C30.8909 6.90574 30.8909 6.02237 30.9603 5.0076C31.0954 3.17882 30.1463 2.43416 29.5367 2.09834C28.5876 1.6238 27.2334 1.68951 26.2186 2.2991C24.93 1.01421 23.167 0.200195 21.2031 0.200195C17.4105 0.200195 14.2932 3.17882 14.2932 6.90574C14.2932 7.17586 14.2932 7.51168 14.2932 7.78546H3.32046C1.62673 7.78546 0.203125 9.20541 0.203125 10.8991V32.2277C0.203125 33.9214 1.62673 35.3413 3.32046 35.3413H15.4467L13.3441 40.0137H11.1101C10.705 40.0137 10.4312 40.2838 10.4312 40.6926C10.4312 41.0978 10.705 41.3679 11.1101 41.3679H31.2961C31.705 41.3679 31.9751 41.0978 31.9751 40.6926C31.9751 40.2838 31.705 40.0137 31.2961 40.0137H29.0622L26.9633 35.3413H39.0894C40.7832 35.3413 42.2031 33.9214 42.2031 32.2277V10.8991C42.2031 9.13971 40.7832 7.78546 39.0894 7.78546ZM28.9928 3.31388C29.4673 3.58765 29.7411 4.12788 29.6718 4.87254C29.4016 9.1397 29.6718 12.184 31.9057 15.232C30.6865 15.0969 29.4673 14.6224 28.5876 13.8778C28.1131 13.4726 27.5035 12.7936 27.3684 11.9139C27.9087 10.5597 28.1824 8.86593 28.1824 6.90574C28.1824 5.61719 27.7736 4.398 27.164 3.38323C27.7079 3.11311 28.4526 3.11311 28.9928 3.31388ZM21.2031 1.55445C24.2511 1.55445 26.8282 3.92347 26.8282 6.90574C26.8282 6.97144 26.8282 7.0408 26.8282 7.1065C25.6054 6.76703 24.9958 5.88732 24.3205 4.53307C24.2511 4.3323 24.0503 4.19724 23.8459 4.19724C23.6415 4.12789 23.4407 4.19724 23.2363 4.39801C20.7979 6.76703 18.0894 7.6504 15.6474 6.83639C15.7168 3.92347 18.1551 1.55445 21.2031 1.55445ZM24.8607 28.435H25.8098C26.2186 28.435 26.4887 28.1649 26.4887 27.7597C26.4887 27.3509 26.2186 27.0808 25.8098 27.0808H25.5396V24.0328C25.5396 23.1531 26.2186 22.4778 27.0983 22.4778C27.978 22.4778 28.657 23.1531 28.657 24.0328V27.0808H28.3832C27.978 27.0808 27.7079 27.3509 27.7079 27.7597C27.7079 28.1649 27.978 28.435 28.3832 28.435H29.3323C29.7411 28.435 30.0112 28.1649 30.0112 27.7597V24.0328C30.0112 22.6786 29.0622 21.5287 27.7736 21.2586V18.9553C29.9419 19.835 31.5005 22.0033 31.5005 24.5073V29.9243H10.9751V24.5073C10.9751 21.9339 12.5994 19.6999 14.9721 18.8896V21.463C13.888 21.7331 13.074 22.7479 13.074 23.9671C13.074 25.3871 14.2275 26.5405 15.6474 26.5405C17.071 26.5405 18.2245 25.3871 18.2245 23.9671C18.2245 22.7479 17.4105 21.7988 16.3264 21.463V18.4807C16.5308 18.4807 16.8009 18.415 17.0053 18.415H17.4799L20.5278 26.1317C20.6629 26.4055 20.8636 26.5405 21.1374 26.5405C21.4075 26.5405 21.6777 26.3361 21.747 26.1317L24.795 18.415H25.2695C25.6054 18.415 25.9448 18.4807 26.2843 18.4807V21.1235C24.9958 21.463 24.0503 22.5435 24.0503 23.8977V27.6247C24.1854 28.0956 24.4555 28.435 24.8607 28.435ZM15.6474 22.7479C16.3264 22.7479 16.8666 23.2882 16.8666 23.9671C16.8666 24.6424 16.3264 25.1863 15.6474 25.1863C14.9721 25.1863 14.4282 24.6424 14.4282 23.9671C14.4282 23.2882 14.9721 22.7479 15.6474 22.7479ZM19.3086 19.2254L18.699 17.6704V16.1811C19.5094 16.5863 20.3234 16.7907 21.2031 16.7907C22.0828 16.7907 22.8969 16.5863 23.7109 16.1811V17.6704L23.1013 19.2254H19.3086ZM22.5574 20.5796L21.2031 24.0328L19.8489 20.5796H22.5574ZM21.2031 15.4364C18.699 15.4364 16.0562 13.1331 15.6474 8.25999C18.2245 8.93529 21.0024 8.12128 23.5064 5.95667C24.1854 7.1065 25.1345 8.12128 26.6895 8.46076C26.5544 9.67995 26.2843 10.6947 25.9448 11.6438C24.93 14.2172 23.0319 15.4364 21.2031 15.4364ZM1.55737 10.8991C1.55737 9.95006 2.37139 9.13971 3.32046 9.13971H14.4282C14.702 11.1693 15.3773 12.9287 16.3957 14.2172C16.6658 14.6224 17.0053 14.9619 17.3411 15.232V17.1265H17.071C13.0083 17.1265 9.68653 20.4446 9.68653 24.5073V29.9243H1.55737V10.8991ZM27.5728 40.0137H14.7677L16.8666 35.3413H25.4046L27.5728 40.0137ZM40.8489 32.1583C40.8489 33.1074 40.0349 33.9214 39.0894 33.9214H3.32046C2.37139 33.9214 1.55737 33.1074 1.55737 32.1583V31.2129H40.8489V32.1583ZM40.8489 29.8586H32.7891V24.4416C32.7891 20.3789 29.4673 17.0608 25.4046 17.0608H25.1345V15.1663C25.6747 14.6918 26.1492 14.1479 26.5544 13.5383C26.8282 14.0128 27.2334 14.4873 27.7079 14.8925C28.9928 15.9767 30.8909 16.5863 32.7197 16.5863C32.9898 16.5863 33.1943 16.5863 33.4644 16.5205C33.7345 16.5205 33.9389 16.3161 34.0083 16.1117C34.074 15.911 34.074 15.5715 33.8732 15.4364C32.0444 13.4032 31.2304 11.4394 31.026 9.00465H39.1552C40.1042 9.00465 40.9182 9.81501 40.9182 10.7641V29.8586H40.8489Z" fill="#00BBA7" stroke="#00BBA7" stroke-width="0.4"/>
-          </svg>
-        </span>
-        <span class="hcw-tab-label">Online Doctor Consultation</span>
-      </button>
-
-      <button class="hcw-tab-item" data-hcw-tab="1" role="tab" aria-selected="false">
-        <span class="hcw-tab-icon">
-          <svg width="43" height="48" viewBox="0 0 43 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M28.7769 39.4015H13.7633C13.5383 39.4015 13.3444 39.3243 13.1816 39.1667C13.0223 39.0125 12.9427 38.8213 12.9427 38.6033V38.4759C12.9392 37.054 12.6726 35.6825 12.1429 34.3578C11.6131 33.0332 10.8548 31.8494 9.86798 30.7998C9.53211 30.4443 9.22049 30.0755 8.92271 29.6898C8.62839 29.3075 8.35139 28.9084 8.09516 28.4993C7.83547 28.0868 7.60002 27.6677 7.38534 27.2351C7.17067 26.8025 6.97676 26.3598 6.8071 25.9071C6.63397 25.4577 6.48508 25.0017 6.36043 24.5355C6.23232 24.0727 6.1319 23.6033 6.05227 23.1271C5.97263 22.6542 5.91723 22.178 5.8826 21.6985C5.85144 21.2189 5.84451 20.7394 5.85836 20.2598C5.87221 19.7769 5.91376 19.3008 5.97609 18.8246C6.03842 18.3484 6.12498 17.8755 6.23232 17.406C6.34312 16.9366 6.4747 16.4738 6.63051 16.0177C6.78632 15.5616 6.96291 15.1156 7.16374 14.6763C7.3611 14.237 7.58271 13.8078 7.82508 13.3886C8.06746 12.9694 8.33061 12.5636 8.61108 12.1679C8.89501 11.7722 9.19625 11.3933 9.5148 11.0277C9.83682 10.6622 10.1727 10.3101 10.5259 9.97475C10.8825 9.64276 11.253 9.32418 11.6373 9.02237C12.0251 8.72391 12.4268 8.44222 12.8388 8.18065C13.2543 7.91572 13.6802 7.67427 14.1165 7.45295C14.5562 7.22826 15.0029 7.02706 15.4634 6.84597C15.9205 6.66488 16.3845 6.50391 16.8588 6.36642C17.3332 6.23228 17.8145 6.11491 18.2992 6.02437C18.784 5.93047 19.2722 5.86005 19.7639 5.8131C20.2556 5.76615 20.7507 5.74268 21.2459 5.74268C21.741 5.74268 22.2327 5.7628 22.7244 5.80975C23.216 5.85334 23.7077 5.92376 24.1925 6.01431C24.6772 6.10485 25.1585 6.21887 25.6329 6.35301C26.1073 6.4905 26.5747 6.64811 27.0318 6.82585C27.4888 7.00693 27.9389 7.20814 28.3787 7.42947C28.8184 7.6508 29.2443 7.89225 29.6598 8.15382C30.0753 8.41539 30.4735 8.69373 30.8613 8.99219C31.2491 9.29065 31.6196 9.60923 31.9763 9.94122C32.3329 10.2732 32.6722 10.6253 32.9942 10.9909C33.3128 11.353 33.6175 11.7353 33.9014 12.1277C34.1854 12.52 34.4485 12.9258 34.6909 13.345C34.9333 13.7642 35.1583 14.1901 35.3592 14.6294C35.56 15.0687 35.7366 15.5147 35.8958 15.9708C36.0517 16.4268 36.1867 16.8896 36.2975 17.3557C36.4083 17.8252 36.4949 18.2981 36.5607 18.7743C36.623 19.2505 36.6645 19.73 36.6818 20.2095C36.6992 20.6891 36.6922 21.1686 36.6611 21.6482C36.6299 22.1277 36.5745 22.6039 36.4983 23.0801C36.4187 23.553 36.3183 24.0224 36.1936 24.4886C36.069 24.9514 35.9235 25.4108 35.7539 25.8601C35.5842 26.3129 35.3903 26.7555 35.1791 27.1881C34.9644 27.6207 34.729 28.0433 34.4727 28.4557C34.22 28.8682 33.943 29.2639 33.6487 29.6496C33.3543 30.0352 33.0393 30.4074 32.7103 30.7629C31.7166 31.8159 30.9513 33.0097 30.4147 34.3377C29.878 35.669 29.6079 37.0473 29.601 38.4759V38.6033C29.601 38.8213 29.5213 39.0125 29.3586 39.1667C29.1993 39.3243 29.0054 39.4015 28.7769 39.4015ZM14.5666 37.8018H27.9701C28.0601 36.2961 28.4029 34.8441 29.0089 33.4524C29.6113 32.0607 30.4389 30.8065 31.4846 29.6898C32.0801 29.0526 32.6064 28.3652 33.0635 27.6308C33.5205 26.893 33.9014 26.1217 34.2061 25.3135C34.5074 24.5053 34.7324 23.677 34.8709 22.8253C35.0094 21.9768 35.0648 21.1217 35.0337 20.2632C35.0025 19.4014 34.8883 18.5529 34.6909 17.7146C34.4901 16.8762 34.2131 16.0647 33.853 15.2799C33.4928 14.4919 33.0566 13.7474 32.551 13.0432C32.042 12.339 31.4673 11.6884 30.8302 11.0881C30.1931 10.4912 29.504 9.95799 28.7596 9.49186C28.0186 9.02237 27.236 8.63001 26.412 8.30808C25.5913 7.98615 24.7465 7.7447 23.8774 7.58038C23.0083 7.41941 22.1288 7.33893 21.2424 7.33893C20.3595 7.33893 19.48 7.42276 18.6109 7.59044C17.7418 7.75476 16.8969 7.99956 16.0763 8.32485C15.2557 8.65013 14.4766 9.04584 13.7356 9.51533C12.9946 9.98817 12.3056 10.5214 11.6685 11.1216C11.0349 11.7219 10.4635 12.3725 9.958 13.0801C9.45247 13.7877 9.01966 14.5321 8.66302 15.3202C8.30638 16.1083 8.02937 16.9198 7.83547 17.7582C7.63811 18.5999 7.52731 19.4483 7.49961 20.3068C7.47191 21.1686 7.53077 22.0204 7.67273 22.8722C7.8147 23.7206 8.03976 24.5489 8.34446 25.3538C8.65263 26.162 9.03697 26.9333 9.49749 27.6677C9.958 28.4021 10.4843 29.0895 11.0799 29.7267C12.1256 30.8367 12.9462 32.0842 13.5452 33.4692C14.1442 34.8575 14.4835 36.3028 14.5666 37.8018Z" fill="#00BBA7" stroke="#00BBA7" stroke-width="0.4"/>
-            <path d="M27.2282 43.3225H15.2928C15.0643 43.3225 14.8704 43.2421 14.7111 43.0878C14.5519 42.9302 14.4688 42.7424 14.4688 42.5211V38.6042C14.4688 38.3829 14.5519 38.1951 14.7111 38.0375C14.8704 37.8832 15.0643 37.8027 15.2928 37.8027H27.2282C27.4533 37.8027 27.6472 37.8832 27.8099 38.0375C27.9692 38.1951 28.0488 38.3829 28.0488 38.6042V42.5211C28.0488 42.7424 27.9692 42.9302 27.8099 43.0878C27.6472 43.2421 27.4533 43.3225 27.2282 43.3225ZM16.1135 41.7229H26.4041V39.4023H16.1135V41.7229Z" fill="#00BBA7" stroke="#00BBA7" stroke-width="0.4"/>
-            <path d="M21.2584 47.7277C20.9053 47.7277 20.559 47.6942 20.2128 47.6271C19.8665 47.5601 19.5341 47.4595 19.2086 47.3287C18.8831 47.1979 18.575 47.0369 18.2807 46.8491C17.9898 46.658 17.7197 46.4434 17.4704 46.2019C17.2211 45.9605 16.9995 45.6955 16.8022 45.4139C16.6083 45.1288 16.4421 44.827 16.307 44.5118C16.172 44.1965 16.0716 43.8713 16.0023 43.5359C15.9331 43.2006 15.8984 42.8619 15.8984 42.5198C15.8984 42.3018 15.9781 42.1107 16.1374 41.9564C16.3001 41.7988 16.494 41.7217 16.7191 41.7217C16.9476 41.7217 17.1415 41.7988 17.3008 41.9564C17.4635 42.1107 17.5431 42.3018 17.5431 42.5198C17.5466 42.7545 17.5743 42.9859 17.6228 43.2173C17.6747 43.4454 17.7474 43.67 17.8409 43.8847C17.9379 44.0993 18.0521 44.3039 18.1906 44.4984C18.3257 44.6929 18.4815 44.8706 18.6512 45.0349C18.8243 45.1992 19.0113 45.3468 19.2121 45.4742C19.4129 45.605 19.6276 45.7123 19.8492 45.8029C20.0743 45.89 20.3028 45.9571 20.5417 46.0041C20.7771 46.0477 21.0161 46.0711 21.2584 46.0711C21.5008 46.0711 21.7397 46.0477 21.9752 46.0041C22.2141 45.9571 22.4426 45.89 22.6677 45.8029C22.8893 45.7123 23.104 45.605 23.3048 45.4742C23.5056 45.3468 23.6926 45.1992 23.8657 45.0349C24.0389 44.8706 24.1912 44.6929 24.3262 44.4984C24.4647 44.3039 24.579 44.0993 24.676 43.8847C24.7694 43.67 24.8422 43.4454 24.8941 43.2173C24.9426 42.9859 24.9703 42.7545 24.9737 42.5198C24.9737 42.3018 25.0568 42.1107 25.2161 41.9564C25.3754 41.7988 25.5693 41.7217 25.7978 41.7217C26.0263 41.7217 26.2203 41.7988 26.3795 41.9564C26.5388 42.1107 26.6184 42.3018 26.6184 42.5198C26.6184 42.8619 26.5838 43.2006 26.5146 43.5359C26.4453 43.8713 26.3449 44.1965 26.2099 44.5118C26.0748 44.827 25.9086 45.1288 25.7147 45.4139C25.5174 45.6955 25.2958 45.9605 25.0465 46.2019C24.7971 46.4434 24.5271 46.658 24.2362 46.8491C23.9419 47.0403 23.6337 47.1979 23.3083 47.3287C22.9828 47.4628 22.6504 47.5601 22.3041 47.6271C21.9579 47.6942 21.6116 47.7277 21.2584 47.7277Z" fill="#00BBA7" stroke="#00BBA7" stroke-width="0.4"/>
-            <mask id="mask0_5301_4903" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="19" y="-1" width="4" height="6">
-              <path d="M19.6484 0.169434H22.3077V3.94544H19.6484V0.169434Z" fill="white" stroke="white" stroke-width="0.4"/>
-            </mask>
-            <g mask="url(#mask0_5301_4903)">
-              <path d="M21.2659 3.63415C21.0409 3.63415 20.847 3.55702 20.6842 3.40276C20.525 3.24515 20.4453 3.05735 20.4453 2.83602V0.998321C20.4453 0.780346 20.525 0.589198 20.6842 0.434938C20.847 0.280679 21.0409 0.200195 21.2659 0.200195C21.4945 0.200195 21.6884 0.280679 21.8476 0.434938C22.0069 0.589198 22.09 0.780346 22.09 0.998321V2.83602C22.09 3.05735 22.0104 3.24515 21.8476 3.40276C21.6884 3.55702 21.4945 3.63415 21.2659 3.63415Z" fill="#00BBA7" stroke="#00BBA7" stroke-width="0.4"/>
-            </g>
-            <path d="M34.4164 8.78828C34.2502 8.78828 34.0979 8.74134 33.9594 8.65415C33.8209 8.5636 33.7205 8.44288 33.6581 8.29532C33.5923 8.14442 33.5785 7.99016 33.6097 7.83254C33.6443 7.67493 33.717 7.53744 33.8347 7.42342L35.1713 6.12563C35.2474 6.04179 35.3375 5.97808 35.4379 5.93113C35.5417 5.88418 35.6491 5.8607 35.7599 5.85735C35.8742 5.854 35.985 5.87077 36.0888 5.91101C36.1927 5.95125 36.2862 6.01161 36.3658 6.08874C36.4489 6.16587 36.5078 6.25641 36.5493 6.35702C36.5944 6.46098 36.6117 6.56493 36.6082 6.6756C36.6082 6.78626 36.5805 6.89022 36.5355 6.99082C36.487 7.08807 36.4212 7.17527 36.3381 7.24904L35.0016 8.54683C34.8389 8.7078 34.645 8.78493 34.4164 8.78828Z" fill="#00BBA7" stroke="#00BBA7" stroke-width="0.4"/>
-            <mask id="mask1_5301_4903" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="38" y="19" width="5" height="4">
-              <path d="M38.2812 19.3975H42.6994V21.9729H38.2812V19.3975Z" fill="white" stroke="white" stroke-width="0.4"/>
-            </mask>
-            <g mask="url(#mask1_5301_4903)">
-              <path d="M41.8709 21.4609H39.9769C39.7518 21.4609 39.5579 21.3805 39.3952 21.2262C39.2359 21.0686 39.1562 20.8808 39.1562 20.6595C39.1562 20.4415 39.2359 20.2503 39.3952 20.0961C39.5579 19.9385 39.7518 19.8613 39.9769 19.8613H41.8709C42.0959 19.8613 42.2898 19.9385 42.4491 20.0961C42.6119 20.2503 42.6915 20.4415 42.6915 20.6595C42.6915 20.8808 42.6119 21.0686 42.4491 21.2262C42.2898 21.3805 42.0959 21.4609 41.8709 21.4609Z" fill="#00BBA7" stroke="#00BBA7" stroke-width="0.4"/>
-            </g>
-            <path d="M36.0184 35.5385C35.7899 35.5385 35.596 35.4613 35.4367 35.3037L34.1002 34.0059C33.9478 33.8517 33.8717 33.6639 33.8751 33.4459C33.8786 33.2313 33.9582 33.0468 34.114 32.8926C34.2733 32.7383 34.4637 32.6612 34.6853 32.6578C34.9104 32.6545 35.1009 32.7282 35.2636 32.8792L36.6001 34.1769C36.7179 34.291 36.7906 34.4251 36.8252 34.5861C36.8564 34.7437 36.839 34.8979 36.7767 35.0455C36.7144 35.1964 36.614 35.3138 36.4755 35.4043C36.337 35.4949 36.1846 35.5385 36.0184 35.5385Z" fill="#00BBA7" stroke="#00BBA7" stroke-width="0.4"/>
-            <path d="M7.12904 35.79C6.96283 35.79 6.81048 35.7464 6.67198 35.6558C6.53348 35.5653 6.43307 35.4446 6.36728 35.297C6.30495 35.1461 6.28764 34.9918 6.32227 34.8342C6.35343 34.6766 6.4296 34.5391 6.54733 34.4251L7.88387 33.1273C8.04315 32.9731 8.23705 32.8926 8.46557 32.8926C8.6941 32.8926 8.888 32.9731 9.04728 33.1273C9.20656 33.2849 9.28966 33.4727 9.28966 33.6941C9.28966 33.912 9.20656 34.1032 9.04728 34.2574L7.71074 35.5552C7.55146 35.7128 7.35756 35.79 7.12904 35.79Z" fill="#00BBA7" stroke="#00BBA7" stroke-width="0.4"/>
-            <mask id="mask2_5301_4903" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="-1" y="19" width="6" height="4">
-              <path d="M0.195312 19.3975H4.58927V21.9729H0.195312V19.3975Z" fill="white" stroke="white" stroke-width="0.4"/>
-            </mask>
-            <g mask="url(#mask2_5301_4903)">
-              <path d="M2.91429 21.8121H1.02375C0.795219 21.8121 0.601317 21.7349 0.44204 21.5773C0.282764 21.4231 0.203125 21.2353 0.203125 21.0139C0.203125 20.7926 0.282764 20.6048 0.44204 20.4506C0.601317 20.293 0.795219 20.2158 1.02375 20.2158H2.91429C3.14282 20.2158 3.33672 20.293 3.49599 20.4506C3.65873 20.6048 3.73837 20.7926 3.73837 21.0139C3.73837 21.2353 3.65873 21.4231 3.49599 21.5773C3.33672 21.7349 3.14282 21.8121 2.91429 21.8121Z" fill="#00BBA7" stroke="#00BBA7" stroke-width="0.4"/>
-            </g>
-            <path d="M8.21353 9.03288C7.98501 9.03288 7.7911 8.95575 7.63183 8.79814L6.29529 7.50035C6.21565 7.42657 6.15333 7.33938 6.10831 7.24213C6.0633 7.14152 6.04253 7.03757 6.03906 6.93026C6.03906 6.82295 6.05984 6.71899 6.10139 6.61838C6.14294 6.52113 6.2018 6.43059 6.28144 6.35681C6.35762 6.27968 6.44764 6.22267 6.55152 6.18243C6.65539 6.13884 6.76273 6.12207 6.87353 6.12207C6.98433 6.12207 7.08821 6.14554 7.19209 6.18914C7.2925 6.23273 7.38253 6.2931 7.4587 6.37023L8.79524 7.66802C8.91297 7.78204 8.98568 7.91953 9.0203 8.07714C9.05147 8.23811 9.03762 8.38902 8.97183 8.53992C8.9095 8.68748 8.80909 8.8082 8.67059 8.89874C8.53209 8.98929 8.37974 9.03288 8.21353 9.03288Z" fill="#00BBA7" stroke="#00BBA7" stroke-width="0.4"/>
-            <path d="M21.2706 30.988C20.5746 30.988 19.8821 30.9209 19.1965 30.7902C18.511 30.656 17.8462 30.4615 17.2021 30.2033C16.5581 29.9417 15.9452 29.6231 15.3635 29.2476C14.7853 28.872 14.2486 28.4427 13.7534 27.9632C13.2583 27.4836 12.8186 26.9605 12.4308 26.3971C12.043 25.8337 11.714 25.2402 11.4474 24.6131C11.1808 23.986 10.98 23.3387 10.8449 22.6748C10.7064 22.0108 10.6406 21.3401 10.6406 20.6593C10.6406 19.9819 10.7064 19.3112 10.8449 18.6439C10.98 17.9799 11.1808 17.336 11.4474 16.7089C11.714 16.0818 12.043 15.4849 12.4308 14.9215C12.8186 14.3581 13.2583 13.8384 13.7534 13.3588C14.2486 12.8793 14.7853 12.45 15.3635 12.0744C15.9452 11.6955 16.5581 11.3769 17.2021 11.1187C17.8462 10.8605 18.511 10.6626 19.1965 10.5318C19.8821 10.3977 20.5746 10.334 21.2706 10.334C21.97 10.334 22.6625 10.3977 23.3447 10.5318C24.0302 10.6626 24.695 10.8605 25.3391 11.1187C25.9866 11.3769 26.5994 11.6955 27.1777 12.0744C27.7594 12.45 28.2961 12.8793 28.7912 13.3588C29.2829 13.8384 29.7226 14.3581 30.1105 14.9215C30.4983 15.4849 30.8272 16.0818 31.0938 16.7089C31.3604 17.336 31.5647 17.9799 31.6998 18.6439C31.8348 19.3112 31.904 19.9819 31.904 20.6593C31.904 21.3367 31.8348 22.0108 31.6963 22.6748C31.5613 23.3387 31.3604 23.986 31.0903 24.6097C30.8237 25.2368 30.4948 25.8304 30.107 26.3971C29.7192 26.9605 29.2794 27.4803 28.7878 27.9598C28.2926 28.4394 27.7559 28.8686 27.1742 29.2442C26.596 29.6198 25.9831 29.9384 25.3391 30.1999C24.695 30.4582 24.0302 30.656 23.3447 30.7868C22.6591 30.9209 21.97 30.988 21.2706 30.988ZM21.2706 11.9302C20.682 11.9302 20.0968 11.9872 19.5186 12.0979C18.9403 12.2119 18.3759 12.3762 17.8323 12.5976C17.2852 12.8156 16.7693 13.0838 16.2776 13.4024C15.786 13.721 15.3324 14.0832 14.9169 14.4889C14.4979 14.8947 14.1274 15.334 13.7985 15.8102C13.4695 16.2864 13.1925 16.7928 12.9674 17.3193C12.7424 17.8491 12.5727 18.3957 12.455 18.9591C12.3407 19.5191 12.2853 20.0892 12.2853 20.6627C12.2853 21.2361 12.3407 21.8029 12.455 22.3662C12.5727 22.9263 12.7424 23.4729 12.9674 24.0027C13.1925 24.5326 13.4695 25.0356 13.7985 25.5118C14.1274 25.988 14.4979 26.4306 14.9169 26.8331C15.3324 27.2388 15.7894 27.601 16.2776 27.9196C16.7693 28.2382 17.2887 28.5064 17.8323 28.7278C18.3794 28.9457 18.9403 29.1134 19.5186 29.2241C20.0968 29.3347 20.682 29.3918 21.2706 29.3918C21.8627 29.3918 22.4479 29.3347 23.0261 29.2241C23.6044 29.1101 24.1653 28.9457 24.7124 28.7278C25.256 28.5064 25.7754 28.2382 26.2636 27.9196C26.7553 27.601 27.2088 27.2388 27.6278 26.8331C28.0433 26.4273 28.4173 25.988 28.7462 25.5118C29.0717 25.0356 29.3487 24.5326 29.5738 24.0027C29.8023 23.4729 29.9719 22.9263 30.0862 22.3629C30.2005 21.8029 30.2593 21.2328 30.2593 20.6593C30.2593 20.0859 30.2005 19.5191 30.0828 18.9591C29.9685 18.3957 29.7988 17.8491 29.5703 17.3226C29.3452 16.7928 29.0682 16.2897 28.7393 15.8136C28.4138 15.3374 28.0399 14.8947 27.6244 14.4923C27.2054 14.0865 26.7518 13.7243 26.2636 13.4058C25.7719 13.0872 25.2525 12.8189 24.7089 12.5976C24.1653 12.3796 23.6009 12.2119 23.0226 12.1013C22.4444 11.9872 21.8627 11.9336 21.2706 11.9302Z" fill="#00BBA7" stroke="#00BBA7" stroke-width="0.4"/>
-            <path d="M19.6495 24.2576C19.4244 24.2542 19.2305 24.1771 19.0678 24.0228L16.5471 21.5681C16.3843 21.4105 16.3047 21.2227 16.3047 21.0047C16.3047 20.7834 16.3843 20.5956 16.5436 20.438C16.7063 20.2804 16.9002 20.2032 17.1253 20.2032C17.3538 20.2032 17.5477 20.2804 17.707 20.438L19.6495 22.326L24.826 17.2991C24.9887 17.1516 25.1792 17.0778 25.4042 17.0812C25.6258 17.0845 25.8163 17.1616 25.9755 17.3159C26.1314 17.4668 26.211 17.6513 26.2145 17.8692C26.2179 18.0872 26.1417 18.2716 25.9894 18.4293L20.2312 24.0228C20.0719 24.1771 19.878 24.2542 19.6495 24.2576Z" fill="#00BBA7" stroke="#00BBA7" stroke-width="0.4"/>
-          </svg>
-        </span>
-        <span class="hcw-tab-label">Health Tips &amp; Advice</span>
-      </button>
-
-      <button class="hcw-tab-item" data-hcw-tab="2" role="tab" aria-selected="false">
-        <span class="hcw-tab-icon">
-          <svg width="46" height="46" viewBox="0 0 46 46" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <mask id="mask0_5301_5094" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="-1" width="46" height="47">
-              <path d="M0.296875 0.270508H45.5469V45.5205H0.296875V0.270508Z" fill="white" stroke="white" stroke-width="0.6"/>
-            </mask>
-            <g mask="url(#mask0_5301_5094)">
-              <path fill-rule="evenodd" clip-rule="evenodd" d="M23.794 25.9937C23.4087 26.3621 22.898 26.5635 22.3514 26.5635C21.8048 26.5635 21.2881 26.3621 20.9088 25.9937C20.1322 25.2485 20.3383 23.5679 21.0014 22.5234L22.3514 20.417L23.6955 22.5234C24.3615 23.5679 24.5646 25.2485 23.794 25.9937ZM22.9159 18.8573C22.7934 18.6674 22.5784 18.5523 22.3514 18.5523C22.1184 18.5523 21.9034 18.6674 21.7809 18.8573L19.8694 21.8529C18.9255 23.3291 18.6956 25.6801 19.962 26.9002C20.5981 27.5074 21.4464 27.844 22.3514 27.844C23.2504 27.844 24.0987 27.5074 24.7319 26.9002C26.0013 25.6801 25.7713 23.3291 24.8304 21.8529L22.9159 18.8573ZM43.9698 42.2809L42.2017 43.9786C41.8791 44.2923 41.3445 44.2894 41.0219 43.9786L32.9038 36.1718C32.7455 36.0221 32.6559 35.8207 32.6559 35.6049C32.6559 35.3891 32.7455 35.1876 32.9038 35.038L34.666 33.3402C34.8273 33.1819 35.0423 33.1043 35.2574 33.1043C35.4724 33.1043 35.6845 33.1819 35.8487 33.3402L43.9698 41.1442C44.1252 41.2939 44.2118 41.4953 44.2118 41.7111C44.2118 41.9269 44.1252 42.1284 43.9698 42.2809ZM31.7509 30.9173C31.3297 31.3892 30.8697 31.8295 30.3799 32.2323L32.16 33.9416L33.525 32.6237L31.7509 30.9173ZM11.3092 23.1967C11.3092 29.0469 16.2643 33.8064 22.3514 33.8064C28.4325 33.8064 33.3876 29.0469 33.3876 23.1967C33.3876 17.3495 28.4325 12.59 22.3514 12.59C16.2643 12.59 11.3092 17.3495 11.3092 23.1967ZM14.6694 39.0666C14.6694 41.9039 12.268 44.2117 9.31701 44.2117C6.36605 44.2117 3.96466 41.9039 3.96466 39.0666V27.4556H10.8014C11.6019 29.4584 12.949 31.1993 14.6694 32.5115V39.0666ZM1.63197 4.76294V2.84647C1.63197 2.14721 2.21739 1.58033 2.94915 1.58033H15.6908C16.4166 1.58033 17.008 2.14721 17.008 2.84647V4.76294C17.008 5.45931 16.4166 6.02907 15.6908 6.02907H2.94915C2.21739 6.02907 1.63197 5.45931 1.63197 4.76294ZM9.98008 23.1967C9.98008 24.2269 10.1205 25.2226 10.3743 26.175H3.96466V21.9191H5.77168C6.13905 21.9191 6.43176 21.6313 6.43176 21.2774C6.43176 20.9263 6.13607 20.6386 5.77168 20.6386H3.96466V17.4243H8.13423C8.50161 17.4243 8.7973 17.1394 8.7973 16.7855C8.7973 16.4315 8.50161 16.1438 8.13423 16.1438H3.96466V12.9295H5.77168C6.13905 12.9295 6.43176 12.6446 6.43176 12.2907C6.43176 11.9368 6.13607 11.649 5.77168 11.649H3.96466V7.3096H14.6694V13.8849C11.817 16.0632 9.98008 19.43 9.98008 23.1967ZM44.9107 40.2407L36.7896 32.4338C36.2161 31.8813 35.3977 31.7057 34.663 31.9043L32.5662 29.89C33.9252 27.9822 34.7167 25.6772 34.7167 23.1967C34.7167 16.6416 29.1673 11.3094 22.3514 11.3094C20.0307 11.3094 17.8593 11.9252 16.0044 12.9986V7.28945C17.3157 7.13982 18.3371 6.0636 18.3371 4.76294V2.84647C18.3371 1.44221 17.1514 0.299805 15.6908 0.299805H2.94915C1.48562 0.299805 0.296875 1.44221 0.296875 2.84647V4.76294C0.296875 6.0636 1.31836 7.13982 2.63554 7.28945V39.0666C2.63554 42.6089 5.6313 45.4923 9.31701 45.4923C13.0027 45.4923 16.0044 42.6089 16.0044 39.0666V33.4006C17.8593 34.4711 20.0307 35.0869 22.3514 35.0869C24.932 35.0869 27.3274 34.3244 29.3106 33.0179L31.4074 35.0351C31.3536 35.2193 31.3267 35.4092 31.3267 35.6049C31.3267 36.1631 31.5507 36.6868 31.9569 37.0782L40.078 44.8851C40.5022 45.2908 41.0577 45.4923 41.6103 45.4923C42.1658 45.4923 42.7214 45.2908 43.1455 44.8851L44.9107 43.1844C45.3169 42.7931 45.5469 42.2694 45.5469 41.714C45.5469 41.1557 45.3169 40.632 44.9107 40.2407ZM22.3514 31.1302C26.9003 31.1302 30.6039 27.5735 30.6039 23.1967C30.6039 18.8228 26.9003 15.2661 22.3514 15.2661C17.7995 15.2661 14.0959 18.8228 14.0959 23.1967C14.0959 27.5735 17.7995 31.1302 22.3514 31.1302ZM22.3514 13.9856C17.0618 13.9856 12.7608 18.1178 12.7608 23.1967C12.7608 28.2785 17.0618 32.4108 22.3514 32.4108C27.635 32.4108 31.936 28.2785 31.936 23.1967C31.936 18.1178 27.635 13.9856 22.3514 13.9856Z" fill="#00BBA7" stroke="#00BBA7" stroke-width="0.6"/>
-            </g>
-          </svg>
-        </span>
-        <span class="hcw-tab-label">Lab Test At Home</span>
-      </button>
-
-      <button class="hcw-tab-item" data-hcw-tab="3" role="tab" aria-selected="false">
-        <span class="hcw-tab-icon">
-          <svg width="45" height="45" viewBox="0 0 45 45" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <mask id="mask0_5301_5100" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="2" y="0" width="40" height="45">
-              <path d="M3.30469 0.5H41.3261V43.7499H3.30469V0.5Z" fill="white" stroke="white"/>
-            </mask>
-            <g mask="url(#mask0_5301_5100)">
-              <path d="M22.1164 0.500002C24.6413 0.497252 26.2475 2.9095 25.5847 5.29974C25.5792 5.32174 25.5902 5.3465 25.6122 5.352C25.6149 5.352 25.6149 5.352 25.6149 5.352C31.1542 6.76854 35.4503 11.6123 36.0334 17.4022C36.0857 17.9276 36.1077 19.1131 36.0967 20.9559C36.0939 21.143 36.0967 23.5415 36.0994 28.1597C36.0994 29.8925 36.8145 31.5511 38.1897 32.5991C38.3877 32.7504 38.6655 32.9484 38.8663 33.1492C39.8702 34.1532 40.4835 35.3689 40.7063 36.7992C40.7311 36.9532 40.7503 37.4456 40.7641 38.2818C40.7696 38.6256 40.7256 38.8621 40.6376 38.9859C40.412 39.2995 40.1755 39.3352 39.7492 39.3352C32.8787 39.338 28.5716 39.3352 26.8279 39.3325C26.8141 39.3325 26.8059 39.3407 26.8031 39.3545C26.6711 41.819 24.5313 43.7526 22.1219 43.7526C19.7098 43.7526 17.57 41.819 17.4353 39.3545C17.4353 39.3435 17.4243 39.3325 17.4133 39.3325C15.6695 39.338 11.3597 39.3407 4.48919 39.3407C4.06563 39.3407 3.82635 39.305 3.60357 38.9914C3.5128 38.8649 3.47155 38.6311 3.47705 38.2845C3.4908 37.4511 3.5073 36.9587 3.53206 36.802C3.75759 35.3744 4.37092 34.1587 5.37482 33.1547C5.57284 32.9539 5.85063 32.7531 6.04866 32.6018C7.42386 31.5539 8.13896 29.898 8.13896 28.1624C8.14171 23.547 8.14171 21.1457 8.14171 20.9615C8.12796 19.1158 8.14996 17.9331 8.20222 17.4077C8.7853 11.615 13.0787 6.76854 18.6179 5.35475C18.6399 5.34925 18.6537 5.32449 18.6482 5.30249C18.6454 5.30249 18.6454 5.30249 18.6454 5.30249C17.9826 2.9095 19.5888 0.500002 22.1164 0.500002ZM22.1164 4.93116C22.859 4.93116 23.4751 4.96417 23.9675 5.03293C24.0005 5.03568 24.0307 5.01918 24.0417 4.98617C24.303 4.23802 24.237 3.56688 23.8382 2.97276C23.4586 2.40064 22.7985 2.05132 22.1164 2.05132C21.4371 2.05132 20.777 2.40064 20.3947 2.97276C19.9986 3.56688 19.9299 4.23802 20.1912 4.98617C20.2022 5.01643 20.2352 5.03568 20.2654 5.03293C20.7577 4.96417 21.3766 4.93116 22.1164 4.93116ZM7.96018 32.9264C7.94918 32.9402 7.94918 32.9594 7.96293 32.9677C7.96843 32.9732 7.97394 32.9759 7.98219 32.9759C12.9961 32.9677 15.9886 32.9649 16.9595 32.9649C17.1822 32.9649 17.339 32.9869 17.4325 33.0309C18.1614 33.372 17.9138 34.5052 17.1327 34.5107C13.527 34.5245 9.91571 34.5245 6.29895 34.5135C6.24669 34.5135 6.19443 34.5355 6.15868 34.5767C5.38582 35.4899 5.01452 36.5434 5.04202 37.7399C5.04202 37.7646 5.06127 37.7812 5.08327 37.7812C8.70004 37.7757 12.4626 37.7757 16.3709 37.7894C16.5717 37.7894 16.9622 37.7949 17.5425 37.8087C18.5079 37.8279 19.6191 37.7894 20.4442 37.7894C23.9042 37.7867 30.1393 37.7867 39.1496 37.7867C39.1881 37.7867 39.2184 37.7536 39.2184 37.7179C39.2184 36.3866 38.7645 35.2506 37.8514 34.3099C37.5489 33.9964 37.0621 33.7076 36.7843 33.4573C35.5383 32.3268 34.8645 30.8057 34.6197 29.0894C34.5455 28.5695 34.5675 28.0992 34.5647 27.3703C34.562 26.8999 34.5647 24.5152 34.5702 20.2105C34.5702 18.6867 34.5317 17.6498 34.4492 17.1079C33.9844 14.0245 32.3809 11.2052 29.9853 9.2578C26.8251 6.68877 22.5565 5.80034 18.673 6.94457C15.7163 7.8165 13.3785 9.55211 11.6622 12.1486C10.6748 13.6422 10.0477 15.298 9.78094 17.1217C9.69843 17.68 9.66267 18.6372 9.67093 19.996C9.67643 20.7744 9.68193 23.1316 9.68468 27.0677C9.68743 28.2697 9.64342 29.1004 9.55816 29.5625C9.31612 30.8305 8.7853 31.9527 7.96018 32.9264ZM22.1219 42.1958C22.6308 42.1986 23.1148 42.0775 23.5686 41.8382C24.4405 41.3789 24.9906 40.6527 25.2134 39.6653C25.2381 39.5553 25.2519 39.4562 25.2491 39.371C25.2491 39.3545 25.2354 39.338 25.2161 39.338C25.1694 39.338 24.138 39.338 22.1247 39.3352C20.1087 39.3352 19.0773 39.3325 19.0305 39.3352C19.014 39.3352 19.0002 39.349 18.9975 39.3682C18.9975 39.4535 19.0085 39.5498 19.0333 39.6625C19.256 40.65 19.8034 41.3761 20.6752 41.8355C21.1318 42.0775 21.6131 42.1958 22.1219 42.1958Z" fill="#00BBA7" stroke="#00BBA7"/>
-            </g>
-            <mask id="mask1_5301_5100" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="14" width="5" height="16">
-              <path d="M0.5 15.3638H3.9985V29.4467H0.5V15.3638Z" fill="white" stroke="white"/>
-            </mask>
-            <g mask="url(#mask1_5301_5100)">
-              <path d="M2.02372 22.3779C2.02372 24.1383 2.46928 26.0251 3.42091 27.5132C3.6657 27.8983 3.87748 28.1843 3.69595 28.6024C3.58044 28.8665 3.37416 29.0178 3.07436 29.0563C2.64805 29.1113 2.44453 28.883 2.22174 28.5227C1.07758 26.6743 0.5 24.5508 0.5 22.3779C0.5 20.2049 1.08308 18.0815 2.22724 16.2331C2.45003 15.8728 2.65355 15.6445 3.07987 15.7023C3.37966 15.7408 3.58869 15.8921 3.70145 16.1561C3.88298 16.5742 3.6712 16.8603 3.42641 17.2453C2.47478 18.7334 2.02372 20.6203 2.02372 22.3779Z" fill="#00BBA7" stroke="#00BBA7"/>
-            </g>
-            <mask id="mask2_5301_5100" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="39" y="14" width="6" height="16">
-              <path d="M39.9062 15.3638H43.7485V29.4467H39.9062V15.3638Z" fill="white" stroke="white"/>
-            </mask>
-            <g mask="url(#mask2_5301_5100)">
-              <path d="M43.7384 22.3778C43.7384 24.5479 43.1553 26.6741 42.0111 28.5225C41.7883 28.8828 41.5848 29.1111 41.1558 29.0534C40.856 29.0149 40.6497 28.8636 40.5369 28.5995C40.3554 28.1814 40.5672 27.8926 40.812 27.5103C41.7636 26.0223 42.2147 24.1354 42.2147 22.375C42.2147 20.6174 41.7691 18.7278 40.8175 17.2397C40.5727 16.8546 40.3609 16.5686 40.5424 16.1505C40.6579 15.8864 40.8642 15.7351 41.164 15.6966C41.5903 15.6416 41.7938 15.8699 42.0166 16.2302C43.1608 18.0786 43.7411 20.2048 43.7384 22.3778Z" fill="#00BBA7" stroke="#00BBA7"/>
-            </g>
-            <path d="M5.30959 22.3643C5.30684 23.4976 5.60388 24.5785 6.20072 25.61C6.29148 25.7668 6.29698 25.9538 6.21997 26.1739C6.03019 26.6992 5.32334 26.8505 4.95204 26.4462C4.83102 26.3141 4.70725 26.1051 4.57799 25.819C4.03616 24.6281 3.79688 23.5966 3.79688 22.3616C3.79963 21.1238 4.04166 20.0951 4.58899 18.9041C4.71826 18.6181 4.84477 18.4118 4.96579 18.2797C5.33709 17.8754 6.04394 18.0322 6.23097 18.5576C6.31073 18.7749 6.30248 18.9619 6.21172 19.1187C5.61213 20.1474 5.31234 21.2284 5.30959 22.3643Z" fill="#00BBA7" stroke="#00BBA7"/>
-            <path d="M40.4432 22.3724C40.4432 23.6074 40.2011 24.6389 39.6566 25.8271C39.5273 26.1132 39.4008 26.3194 39.2797 26.4515C38.9084 26.8558 38.2043 26.7018 38.0146 26.1764C37.9376 25.9591 37.9431 25.7693 38.0338 25.6126C38.6334 24.5866 38.9332 23.5056 38.9332 22.3724C38.9359 21.2392 38.6362 20.1582 38.0393 19.1295C37.9486 18.9727 37.9431 18.7857 38.0201 18.5656C38.2098 18.0403 38.9167 17.889 39.288 18.2933C39.4063 18.4253 39.5328 18.6316 39.6621 18.9177C40.2039 20.1059 40.4459 21.1374 40.4432 22.3724Z" fill="#00BBA7" stroke="#00BBA7"/>
-          </svg>
-        </span>
-        <span class="hcw-tab-label">Medicine Reminders</span>
-      </button>
-
-      <button class="hcw-tab-item" data-hcw-tab="4" role="tab" aria-selected="false">
-        <span class="hcw-tab-icon">
-          <svg width="43" height="45" viewBox="0 0 43 45" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M23.894 39.1503C23.627 39.1503 23.381 39.0207 23.2332 38.7994C23.0258 38.4587 23.1438 38.0254 23.509 37.833L34.3383 31.9912C34.7035 31.7977 35.1668 31.9089 35.3742 32.2496C35.5816 32.5902 35.4625 33.0235 35.0984 33.217L24.2779 39.0577C24.1599 39.1226 24.022 39.1503 23.894 39.1503ZM18.134 39.1503C18.005 39.1503 17.877 39.1226 17.7589 39.0577L6.92963 33.217C6.56446 33.0235 6.44641 32.5902 6.65272 32.2496C6.86012 31.9089 7.32348 31.7977 7.68865 31.9912L18.518 37.833C18.8831 38.0254 19.0012 38.4587 18.7949 38.7994C18.6459 39.0299 18.39 39.1503 18.134 39.1503ZM37.6028 28.6474C37.1891 28.6474 36.8437 28.3334 36.8437 27.9372V16.2651C36.8437 15.8781 37.1791 15.5559 37.6028 15.5559C38.0275 15.5559 38.3629 15.8688 38.3629 16.2651V27.9372C38.3629 28.3334 38.0275 28.6474 37.6028 28.6474ZM4.42419 28.6474C4.00937 28.6474 3.66406 28.3334 3.66406 27.9372V16.2651C3.66406 15.8781 3.99944 15.5559 4.42419 15.5559C4.84783 15.5559 5.18321 15.8688 5.18321 16.2651V27.9372C5.18321 28.3334 4.8379 28.6474 4.42419 28.6474ZM34.7233 12.3129C34.5954 12.3129 34.4663 12.2851 34.3482 12.2203L23.5189 6.37959C23.1537 6.1861 23.0357 5.7528 23.2431 5.41214C23.4494 5.07147 23.9139 4.96032 24.2779 5.15381L35.1084 10.9955C35.4724 11.188 35.5916 11.6213 35.3842 11.962C35.2363 12.1832 34.9793 12.3129 34.7233 12.3129ZM7.30362 12.3129C7.03774 12.3129 6.79062 12.1832 6.64279 11.962C6.43648 11.6213 6.55453 11.188 6.9197 10.9955L17.749 5.15381C18.1142 4.96032 18.5775 5.07147 18.7849 5.41214C18.9913 5.7528 18.8732 6.1861 18.508 6.37959L7.67872 12.2203C7.56068 12.2759 7.4327 12.3129 7.30362 12.3129Z" fill="#00BBA7" stroke="#00BBA7" stroke-width="0.8"/>
-            <mask id="mask0_5301_5119" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="16" y="0" width="10" height="9">
-              <path d="M16.8828 0.399902H25.3556V8.06435H16.8828V0.399902Z" fill="white" stroke="white" stroke-width="0.8"/>
-            </mask>
-            <g mask="url(#mask0_5301_5119)">
-              <path d="M21.0127 8.02833C18.7644 8.02833 16.9297 6.31471 16.9297 4.21412C16.9297 2.11352 18.7644 0.399902 21.0127 0.399902C23.2611 0.399902 25.0958 2.11352 25.0958 4.21412C25.0958 6.31471 23.2611 8.02833 21.0127 8.02833ZM21.0127 1.80991C19.5929 1.80991 18.4389 2.88748 18.4389 4.21412C18.4389 5.54076 19.5929 6.61936 21.0127 6.61936C22.4326 6.61936 23.5866 5.54076 23.5866 4.21412C23.5866 2.88748 22.4326 1.80991 21.0127 1.80991Z" fill="#00BBA7" stroke="#00BBA7" stroke-width="0.8"/>
-            </g>
-            <mask id="mask1_5301_5119" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="16" y="35" width="10" height="10">
-              <path d="M16.8828 35.9927H25.3556V43.8208H16.8828V35.9927Z" fill="white" stroke="white" stroke-width="0.8"/>
-            </mask>
-            <g mask="url(#mask1_5301_5119)">
-              <path d="M21.0127 43.8208C18.7644 43.8208 16.9297 42.1072 16.9297 40.0066C16.9297 37.906 18.7644 36.1924 21.0127 36.1924C23.2611 36.1924 25.0958 37.906 25.0958 40.0066C25.0958 42.1072 23.2611 43.8208 21.0127 43.8208ZM21.0127 37.6024C19.5929 37.6024 18.4389 38.68 18.4389 40.0066C18.4389 41.3332 19.5929 42.4108 21.0127 42.4108C22.4326 42.4108 23.5866 41.3332 23.5866 40.0066C23.5866 38.68 22.4326 37.6024 21.0127 37.6024Z" fill="#00BBA7" stroke="#00BBA7" stroke-width="0.8"/>
-            </g>
-            <mask id="mask2_5301_5119" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="-1" y="26" width="11" height="10">
-              <path d="M0.382812 27.2974H8.69456V34.9381H0.382812V27.2974Z" fill="white" stroke="white" stroke-width="0.8"/>
-            </mask>
-            <g mask="url(#mask2_5301_5119)">
-              <path d="M4.42115 34.81C4.07584 34.81 3.7206 34.7647 3.37529 34.6813C2.33936 34.423 1.47222 33.7972 0.939358 32.9307C0.406497 32.0651 0.258664 31.0513 0.534472 30.0839C0.811383 29.1164 1.48215 28.3065 2.40886 27.8083C3.33558 27.3112 4.42116 27.1733 5.45709 27.4306C6.49192 27.6889 7.36016 28.3157 7.89302 29.1813C8.42588 30.0468 8.57372 31.0606 8.29681 32.0281C8.021 32.9955 7.35023 33.8065 6.42352 34.3036C5.81123 34.635 5.12171 34.81 4.42115 34.81ZM4.41123 28.5823C3.9578 28.5823 3.50327 28.6934 3.09948 28.9137C2.48829 29.2461 2.05362 29.7803 1.86607 30.4153C1.67852 31.0513 1.77781 31.7152 2.13305 32.2864C2.48829 32.8576 3.05977 33.2631 3.74046 33.4381C4.42116 33.613 5.13164 33.5204 5.74283 33.189C6.35402 32.8576 6.78759 32.3224 6.97514 31.6874C7.16268 31.0513 7.0645 30.3885 6.70926 29.8173C6.35402 29.2461 5.78254 28.8406 5.10185 28.6657C4.87458 28.6101 4.64732 28.5823 4.41123 28.5823Z" fill="#00BBA7" stroke="#00BBA7" stroke-width="0.8"/>
-            </g>
-            <mask id="mask3_5301_5119" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="-1" y="8" width="11" height="10">
-              <path d="M0.382812 9.38135H8.69456V17.0221H0.382812V9.38135Z" fill="white" stroke="white" stroke-width="0.8"/>
-            </mask>
-            <g mask="url(#mask3_5301_5119)">
-              <path d="M4.41318 16.9092C3.71262 16.9092 3.03193 16.7342 2.41081 16.4028C0.497808 15.3716 -0.163028 13.0775 0.941307 11.2805C1.47417 10.4149 2.34131 9.78816 3.37724 9.52984C4.41318 9.27254 5.49765 9.40119 6.42547 9.90755C7.35218 10.4057 8.02295 11.2157 8.29876 12.1831C8.57567 13.1506 8.43666 14.1643 7.89497 15.0299C7.36211 15.8965 6.49387 16.5222 5.45904 16.7805C5.11373 16.8732 4.75849 16.9092 4.41318 16.9092ZM2.135 11.9258C1.40466 13.1042 1.83823 14.6151 3.10143 15.2975C4.36353 15.9788 5.98087 15.5733 6.71121 14.3949C7.44044 13.2154 7.00687 11.7045 5.74478 11.0222C5.13359 10.6908 4.4231 10.6084 3.74241 10.7741C3.05179 10.9491 2.49024 11.3546 2.135 11.9258Z" fill="#00BBA7" stroke="#00BBA7" stroke-width="0.8"/>
-            </g>
-            <mask id="mask4_5301_5119" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="33" y="26" width="10" height="10">
-              <path d="M33.5391 27.2974H41.628V34.9381H33.5391V27.2974Z" fill="white" stroke="white" stroke-width="0.8"/>
-            </mask>
-            <g mask="url(#mask4_5301_5119)">
-              <path d="M37.5999 34.8101C36.9004 34.8101 36.2197 34.6351 35.5986 34.3037C34.6708 33.8066 34 32.9956 33.7242 32.0282C33.4484 31.0607 33.5863 30.0469 34.128 29.1814C34.6708 28.3158 35.5291 27.689 36.565 27.4307C37.5999 27.1734 38.6854 27.3021 39.6122 27.8084C40.54 28.3066 41.2107 29.1165 41.4865 30.084C41.7624 31.0514 41.6245 32.0652 41.0817 32.9308C40.5499 33.7973 39.6817 34.4231 38.6457 34.6814C38.3004 34.7648 37.9452 34.8101 37.5999 34.8101ZM37.6098 28.5824C37.3836 28.5824 37.1464 28.6102 36.9203 28.6658C36.2396 28.8407 35.667 29.2462 35.3118 29.8174C34.9565 30.3886 34.8683 31.0514 35.0459 31.6875C35.2334 32.3225 35.667 32.8577 36.2782 33.1891C36.8905 33.5205 37.5999 33.6039 38.2806 33.4382C38.9612 33.2632 39.5338 32.8577 39.8891 32.2865C40.2432 31.7153 40.3326 31.0514 40.1549 30.4154C39.9674 29.7804 39.5338 29.2462 38.9215 28.9138C38.5178 28.6935 38.0643 28.5824 37.6098 28.5824Z" fill="#00BBA7" stroke="#00BBA7" stroke-width="0.8"/>
-            </g>
-            <mask id="mask5_5301_5119" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="33" y="8" width="10" height="10">
-              <path d="M33.5391 9.38135H41.628V17.0221H33.5391V9.38135Z" fill="white" stroke="white" stroke-width="0.8"/>
-            </mask>
-            <g mask="url(#mask5_5301_5119)">
-              <path d="M37.6076 16.9096C37.2623 16.9096 36.9081 16.8643 36.5628 16.7809C35.5269 16.5226 34.6587 15.8969 34.1258 15.0303C33.594 14.1647 33.4462 13.151 33.722 12.1835C33.9978 11.2161 34.6686 10.4061 35.5964 9.90794C36.5231 9.41084 37.6076 9.27293 38.6435 9.53023C39.6795 9.78856 40.5477 10.4153 41.0795 11.2809C41.6123 12.1465 41.7602 13.1602 41.4843 14.1277C41.2085 15.0951 40.5378 15.9061 39.61 16.4032C38.9888 16.7439 38.2982 16.9096 37.6076 16.9096ZM37.5977 10.6912C37.1442 10.6912 36.6908 10.8023 36.2859 11.0226C35.6747 11.355 35.2412 11.8892 35.0536 12.5242C34.8661 13.1602 34.9642 13.824 35.3195 14.3953C35.6747 14.9665 36.2473 15.372 36.9269 15.5469C37.6076 15.7219 38.3181 15.6293 38.9293 15.2979C39.5416 14.9665 39.9751 14.4313 40.1627 13.7963C40.3502 13.1602 40.2509 12.4974 39.8957 11.9262C39.5416 11.355 38.969 10.9495 38.2883 10.7745C38.0522 10.719 37.8249 10.6912 37.5977 10.6912Z" fill="#00BBA7" stroke="#00BBA7" stroke-width="0.8"/>
-            </g>
-            <path d="M23.0034 33.3178H19.0185C18.6048 33.3178 18.2595 33.0049 18.2595 32.6086V31.0978C17.5192 30.9043 16.8198 30.6274 16.149 30.2775L15.005 31.3468C14.866 31.4755 14.6696 31.5496 14.4721 31.5496C14.2746 31.5496 14.0772 31.4755 13.9393 31.3468L11.1282 28.7203C10.9903 28.5917 10.9109 28.4074 10.9109 28.2232C10.9109 28.039 10.9903 27.8548 11.1282 27.7261L12.2723 26.6568C11.8972 26.031 11.6015 25.3672 11.3941 24.6859H9.76684C9.35312 24.6859 9.00781 24.372 9.00781 23.9757V20.2541C9.00781 19.8671 9.34319 19.545 9.76684 19.545H11.3853C11.5916 18.8534 11.8872 18.1998 12.2623 17.5731L11.1183 16.5048C10.8226 16.2279 10.8226 15.7761 11.1183 15.5003L13.9293 12.8748C14.0672 12.7451 14.2647 12.672 14.4622 12.672C14.6597 12.672 14.856 12.7451 14.995 12.8748L16.1391 13.9431C16.8099 13.5931 17.5192 13.3163 18.2496 13.1228V11.6027C18.2496 11.2157 18.585 10.8936 19.0086 10.8936H22.9935C23.4083 10.8936 23.7525 11.2064 23.7525 11.6027V13.1135C24.4928 13.307 25.1933 13.5839 25.8641 13.9338L27.0081 12.8655C27.146 12.7358 27.3435 12.6627 27.5399 12.6627C27.7374 12.6627 27.9348 12.7358 28.0728 12.8655L30.8838 15.491C31.0217 15.6196 31.1011 15.8039 31.1011 15.9881C31.1011 16.1723 31.0217 16.3565 30.8838 16.4862L29.7397 17.5545C30.1148 18.1813 30.4105 18.8441 30.6179 19.5265H32.2551C32.6688 19.5265 33.0141 19.8394 33.0141 20.2356V23.9572C33.0141 24.3442 32.6787 24.6673 32.2551 24.6673H30.6378C30.4304 25.3579 30.1347 26.0125 29.7596 26.6383L30.9036 27.7076C31.0415 27.8362 31.121 28.0205 31.121 28.2047C31.121 28.3889 31.0415 28.5732 30.9036 28.7018L28.0926 31.3283C27.9547 31.457 27.7572 31.5311 27.5597 31.5311C27.3634 31.5311 27.1659 31.457 27.028 31.3283L25.8839 30.259C25.2132 30.6089 24.5027 30.8858 23.7724 31.0793V32.6086C23.7624 32.9956 23.4182 33.3178 23.0034 33.3178ZM19.7787 31.8995H22.2444V30.5451C22.2444 30.2137 22.4904 29.9276 22.8357 29.8535C23.8121 29.6507 24.7388 29.2915 25.5772 28.7944C25.874 28.6195 26.2679 28.6565 26.5249 28.8871L27.5498 29.8442L29.2962 28.214L28.2702 27.2558C28.0143 27.016 27.9746 26.6568 28.172 26.3717C28.7137 25.5792 29.0988 24.7219 29.3062 23.81C29.3845 23.4879 29.6901 23.2573 30.0453 23.2573H31.495V20.954H30.0453C29.6901 20.954 29.3845 20.7234 29.3062 20.4013C29.0888 19.4894 28.7038 18.6228 28.172 17.8407C27.9845 17.5638 28.0242 17.1953 28.2702 16.9555L29.2962 15.9974L27.5498 14.3671L26.5249 15.3253C26.2778 15.5641 25.8839 15.6011 25.5772 15.4169C24.73 14.9105 23.8121 14.5513 22.8357 14.3578C22.4904 14.2837 22.2444 13.9987 22.2444 13.6662V12.3128H19.7787V13.6662C19.7787 13.9987 19.5315 14.2837 19.1862 14.3578C18.2099 14.5606 17.2831 14.9198 16.4447 15.4169C16.149 15.5919 15.7541 15.5558 15.4981 15.3253L14.4721 14.3671L12.7257 15.9974L13.7517 16.9555C14.0088 17.1953 14.0474 17.5545 13.851 17.8407C13.3082 18.6321 12.9232 19.4894 12.7158 20.4013C12.6374 20.7234 12.3318 20.954 11.9766 20.954H10.527V23.2573H11.9766C12.3318 23.2573 12.6374 23.4879 12.7158 23.81C12.9331 24.7219 13.3181 25.5885 13.851 26.3717C14.0374 26.6475 13.9988 27.016 13.7517 27.2558L12.7257 28.214L14.4721 29.8442L15.4981 28.8871C15.7541 28.6473 16.1391 28.6102 16.4447 28.7944C17.2931 29.3008 18.2099 29.66 19.1862 29.8535C19.5315 29.9276 19.7787 30.2137 19.7787 30.5451V31.8995Z" fill="#00BBA7" stroke="#00BBA7" stroke-width="0.8"/>
-            <path d="M21.0175 27.0627C18.0884 27.0627 15.7109 24.8427 15.7109 22.106C15.7109 19.3704 18.0884 17.1494 21.0175 17.1494C23.9466 17.1494 26.324 19.3704 26.324 22.106C26.324 24.8427 23.9466 27.0627 21.0175 27.0627ZM21.0175 18.5687C18.9269 18.5687 17.2301 20.1526 17.2301 22.106C17.2301 24.0595 18.9269 25.6444 21.0175 25.6444C23.1081 25.6444 24.8049 24.0595 24.8049 22.106C24.8049 20.1526 23.1081 18.5687 21.0175 18.5687Z" fill="#00BBA7" stroke="#00BBA7" stroke-width="0.8"/>
-            <path d="M21.009 12.3131C20.5953 12.3131 20.25 11.9992 20.25 11.603V7.31947C20.25 6.93249 20.5854 6.61035 21.009 6.61035C21.4238 6.61035 21.7691 6.92323 21.7691 7.31947V11.603C21.7691 11.99 21.4238 12.3131 21.009 12.3131Z" fill="#00BBA7" stroke="#00BBA7" stroke-width="0.8"/>
-            <path d="M21.009 37.6022C20.5953 37.6022 20.25 37.2883 20.25 36.8921V32.6085C20.25 32.2216 20.5854 31.8994 21.009 31.8994C21.4338 31.8994 21.7691 32.2123 21.7691 32.6085V36.8921C21.7691 37.279 21.4238 37.6022 21.009 37.6022Z" fill="#00BBA7" stroke="#00BBA7" stroke-width="0.8"/>
-          </svg>
-        </span>
-        <span class="hcw-tab-label">Technology Integration</span>
-      </button>
-
-    </div>
-
-    <!-- ================= CONTENT PANELS ================= -->
-    <div class="hcw-tab-content">
-
-      <div class="hcw-content-panel is-active" data-hcw-panel="0">
-        <p class="hcw-content-text">Enhance efficiency with streamlined processes and workflows, reducing bottlenecks and improving overall practice productivity.</p>
-        <div class="hcw-content-image">
-          <img decoding="async" src="/portfolio/healthcare/wp-content/uploads/2026/07/ig_0e368ca52d14807e016a4def7cd558819491b9704f951ad14a-1.png" alt="Online doctor consultation">
-        </div>
-      </div>
-
-      <div class="hcw-content-panel" data-hcw-panel="1">
-        <p class="hcw-content-text">Get personalized health tips and expert advice to help you make informed decisions about your wellbeing every day.</p>
-        <div class="hcw-content-image">
-          <img decoding="async" src="/portfolio/healthcare/wp-content/uploads/2026/07/ig_0e368ca52d14807e016a4def7cd558819491b9704f951ad14a-1.png" alt="Health tips and advice">
-        </div>
-      </div>
-
-      <div class="hcw-content-panel" data-hcw-panel="2">
-        <p class="hcw-content-text">Book lab tests from the comfort of your home, with certified professionals collecting samples at a time that suits you.</p>
-        <div class="hcw-content-image">
-          <img decoding="async" src="/portfolio/healthcare/wp-content/uploads/2026/07/ig_0e368ca52d14807e016a4def7cd558819491b9704f951ad14a-1.png" alt="Lab test at home">
-        </div>
-      </div>
-
-      <div class="hcw-content-panel" data-hcw-panel="3">
-        <p class="hcw-content-text">Never miss a dose with smart medicine reminders that keep treatment on track and health goals in check.</p>
-        <div class="hcw-content-image">
-          <img decoding="async" src="/portfolio/healthcare/wp-content/uploads/2026/07/ig_0e368ca52d14807e016a4def7cd558819491b9704f951ad14a-1.png" alt="Medicine reminders">
-        </div>
-      </div>
-
-      <div class="hcw-content-panel" data-hcw-panel="4">
-        <p class="hcw-content-text">Seamlessly integrate with existing healthcare systems and devices for a connected, efficient care experience.</p>
-        <div class="hcw-content-image">
-          <img decoding="async" src="/portfolio/healthcare/wp-content/uploads/2026/07/ig_0e368ca52d14807e016a4def7cd558819491b9704f951ad14a-1.png" alt="Technology integration">
-        </div>
-      </div>
-
-    </div>
-  </div>
-</div>
-
-<script>
-  (function () {
-    function initHcwTabs(widget) {
-      if (widget.getAttribute('data-hcw-ready') === 'true') { return; }
-      widget.setAttribute('data-hcw-ready', 'true');
-
-      var list = widget.querySelector('.hcw-tabs-list');
-      if (!list) { return; }
-
-      // Event delegation on the list itself — works even if buttons
-      // get re-rendered by the page builder after this script runs.
-      list.addEventListener('click', function (e) {
-        var tab = e.target.closest('.hcw-tab-item');
-        if (!tab || !list.contains(tab)) { return; }
-
-        var target = tab.getAttribute('data-hcw-tab');
-        var tabs = widget.querySelectorAll('.hcw-tab-item');
-        var panels = widget.querySelectorAll('.hcw-content-panel');
-
-        tabs.forEach(function (t) {
-          t.classList.remove('is-active');
-          t.setAttribute('aria-selected', 'false');
-        });
-        panels.forEach(function (p) { p.classList.remove('is-active'); });
-
-        tab.classList.add('is-active');
-        tab.setAttribute('aria-selected', 'true');
-
-        var activePanel = widget.querySelector('.hcw-content-panel[data-hcw-panel="' + target + '"]');
-        if (activePanel) { activePanel.classList.add('is-active'); }
-
-        // On phone, keep the active tab in view when scrolling horizontally
-        if (window.innerWidth <= 600 && tab.scrollIntoView) {
-          tab.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
-        }
-      });
-    }
-
-    function initAll() {
-      var widgets = document.querySelectorAll('.hcw-tabs-widget');
-      widgets.forEach(initHcwTabs);
-    }
-
-    if (document.readyState === 'loading') {
-      document.addEventListener('DOMContentLoaded', initAll);
-    } else {
-      initAll();
-    }
-
-    // Divi's Visual Builder can re-render modules after load — this
-    // catches that case and (re)binds any widget that isn't wired up yet.
-    window.addEventListener('load', initAll);
-  })();
+					<!-- ============================================================
+
+     HCW Feature Tabs Widget — self-contained, Divi/WordPress safe
+
+     Paste this entire block into a Divi "Code" module (or the
+
+     WordPress Custom HTML block). All classes are prefixed with
+
+     "hcw-" and hardened with !important so the theme's global
+
+     CSS cannot leak in or override this component.
+
+     ============================================================ -->
+
+<div class="hcw-tabs-widget">
+
+  <style>
+
+    /* Load Inter (falls back gracefully if the request is blocked) */
+
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+
+
+    .hcw-tabs-widget, .hcw-tabs-widget * {
+
+      box-sizing: border-box !important;
+
+      margin: 0 !important;
+
+      padding: 0 !important;
+
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !important;
+
+      -webkit-font-smoothing: antialiased !important;
+
+      list-style: none !important;
+
+      text-decoration: none !important;
+
+      border: none !important;
+
+      box-shadow: none !important;
+
+      float: none !important;
+
+    }
+
+
+
+    .hcw-tabs-widget {
+
+      --hcw-teal: #00BBA7;
+
+      --hcw-icon-bg: #DDFFFA;
+
+      --hcw-heading-size: 20px;
+
+      --hcw-text-size: 16px;
+
+      display: block !important;
+
+      width: 100% !important;
+
+      /*background: #EDEDED !important;*/
+
+      padding: 0 !important;
+
+    }
+
+
+
+    .hcw-tabs-inner {
+
+      display: flex !important;
+
+      align-items: stretch !important;
+
+      gap: 200px !important;
+
+      max-width: none !important;
+
+      width: 100% !important;
+
+      margin: 0 !important;
+
+    }
+
+
+
+    /* ---------------- LEFT: TAB LIST ---------------- */
+
+    .hcw-tabs-list {
+
+      display: flex !important;
+
+      flex-direction: column !important;
+
+      gap: 20px !important;
+
+      width: 600px !important;
+
+      flex: 0 0 600px !important;
+
+    }
+
+
+
+    .hcw-tab-item {
+
+      display: flex !important;
+
+      align-items: center !important;
+
+      gap: 20px !important;
+
+      width: 100% !important;
+
+      background: #ffffff !important;
+
+      border-radius: 14px !important;
+
+      padding: 15px 15px !important;
+
+      cursor: pointer !important;
+
+      transition: background-color 0.25s ease, transform 0.15s ease !important;
+
+      text-align: left !important;
+
+      -webkit-appearance: none !important;
+
+      appearance: none !important;
+
+      flex-shrink: 0 !important;
+
+    }
+
+
+
+    .hcw-tab-item:hover {
+
+      background: var(--hcw-teal) !important;
+
+    }
+
+
+
+    .hcw-tab-item:hover .hcw-tab-label {
+
+      color: #ffffff !important;
+
+    }
+
+
+
+    .hcw-tab-item.is-active {
+
+      background: var(--hcw-teal) !important;
+
+    }
+
+
+
+    .hcw-tab-item.is-active .hcw-tab-label {
+
+      color: #ffffff !important;
+
+    }
+
+
+
+    .hcw-tab-icon {
+
+      display: flex !important;
+
+      align-items: center !important;
+
+      justify-content: center !important;
+
+      width: 48px !important;
+
+      height: 48px !important;
+
+      min-width: 48px !important;
+
+      border-radius: 10px !important;
+
+      background: var(--hcw-icon-bg) !important;
+
+      flex-shrink: 0 !important;
+
+    }
+
+
+
+    .hcw-tab-icon svg {
+
+      width: 24px !important;
+
+      height: 24px !important;
+
+      display: block !important;
+
+    }
+
+
+
+    .hcw-tab-label {
+
+      font-size: var(--hcw-heading-size) !important;
+
+      line-height: 1.25 !important;
+
+      font-weight: 600 !important;
+
+      color: #1a1a1a !important;
+
+      transition: color 0.25s ease !important;
+
+    }
+
+
+
+    /* ---------------- RIGHT: CONTENT PANEL ---------------- */
+
+    .hcw-tab-content {
+
+      flex: 1 1 auto !important;
+
+      display: flex !important;
+
+      align-items: center !important;
+
+      min-width: 0 !important;
+
+    }
+
+
+
+    .hcw-content-panel {
+
+      display: none !important;
+
+      flex-direction: column !important;
+
+      gap: 24px !important;
+
+      width: 100% !important;
+
+      animation: hcw-fade 0.35s ease !important;
+
+    }
+
+
+
+    .hcw-content-panel.is-active {
+
+      display: flex !important;
+
+    }
+
+
+
+    @keyframes hcw-fade {
+
+      from { opacity: 0; transform: translateY(6px); }
+
+      to   { opacity: 1; transform: translateY(0); }
+
+    }
+
+
+
+    .hcw-content-text {
+
+      font-size: var(--hcw-text-size) !important;
+
+      line-height: 1.6 !important;
+
+      font-weight: 400 !important;
+
+      color: #333333 !important;
+
+      max-width: 560px !important;
+
+    }
+
+
+
+    .hcw-content-image {
+
+      width: 100% !important;
+
+      max-width: 560px !important;
+
+      border-radius: 18px !important;
+
+      overflow: hidden !important;
+
+      line-height: 0 !important;
+
+    }
+
+
+
+    .hcw-content-image img {
+
+      width: 100% !important;
+
+      height: 340px !important;
+
+      object-fit: cover !important;
+
+      display: block !important;
+
+    }
+
+
+
+    /* ---------------- TABLET ---------------- */
+
+    @media (max-width: 900px) {
+
+      .hcw-tabs-inner {
+
+        flex-direction: column !important;
+
+        gap: 28px !important;
+
+      }
+
+      .hcw-tabs-list {
+
+        width: 100% !important;
+
+        flex: 1 1 auto !important;
+
+      }
+
+      .hcw-content-image img { height: 300px !important; }
+
+    }
+
+
+
+    /* ---------------- PHONE (horizontal scrollable tabs) ---------------- */
+
+    @media (max-width: 600px) {
+
+      .hcw-tabs-list {
+
+        flex-direction: row !important;
+
+        flex-wrap: nowrap !important;
+
+        overflow-x: auto !important;
+
+        -webkit-overflow-scrolling: touch !important;
+
+        gap: 12px !important;
+
+        padding-bottom: 10px !important;
+
+        scroll-snap-type: x proximity !important;
+
+      }
+
+
+
+      .hcw-tabs-list::-webkit-scrollbar { height: 6px !important; }
+
+      .hcw-tabs-list::-webkit-scrollbar-thumb {
+
+        background: var(--hcw-teal) !important;
+
+        border-radius: 10px !important;
+
+      }
+
+      .hcw-tabs-list::-webkit-scrollbar-track { background: #dcdcdc !important; }
+
+
+
+      .hcw-tab-item {
+
+        flex: 0 0 auto !important;
+
+        width: auto !important;
+
+        white-space: nowrap !important;
+
+        padding: 14px 16px !important;
+
+        scroll-snap-align: start !important;
+
+      }
+
+
+
+      .hcw-tab-icon {
+
+        width: 40px !important;
+
+        height: 40px !important;
+
+        min-width: 40px !important;
+
+      }
+
+
+
+      .hcw-tab-icon svg { width: 20px !important; height: 20px !important; }
+
+
+
+      .hcw-tab-label {
+
+        font-size: 16px !important;
+
+      }
+
+
+
+      .hcw-content-text { font-size: 15px !important; }
+
+
+
+      .hcw-content-image img { height: 220px !important; }
+
+    }
+
+  </style>
+
+
+
+  <div class="hcw-tabs-inner">
+
+
+
+    <!-- ================= TAB LIST ================= -->
+
+    <div class="hcw-tabs-list" role="tablist">
+
+
+
+      <button class="hcw-tab-item is-active" data-hcw-tab="0" role="tab" aria-selected="true">
+
+        <span class="hcw-tab-icon">
+
+          <svg width="43" height="42" viewBox="0 0 43 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+            <path d="M39.0894 7.78546H30.8909C30.8909 6.90574 30.8909 6.02237 30.9603 5.0076C31.0954 3.17882 30.1463 2.43416 29.5367 2.09834C28.5876 1.6238 27.2334 1.68951 26.2186 2.2991C24.93 1.01421 23.167 0.200195 21.2031 0.200195C17.4105 0.200195 14.2932 3.17882 14.2932 6.90574C14.2932 7.17586 14.2932 7.51168 14.2932 7.78546H3.32046C1.62673 7.78546 0.203125 9.20541 0.203125 10.8991V32.2277C0.203125 33.9214 1.62673 35.3413 3.32046 35.3413H15.4467L13.3441 40.0137H11.1101C10.705 40.0137 10.4312 40.2838 10.4312 40.6926C10.4312 41.0978 10.705 41.3679 11.1101 41.3679H31.2961C31.705 41.3679 31.9751 41.0978 31.9751 40.6926C31.9751 40.2838 31.705 40.0137 31.2961 40.0137H29.0622L26.9633 35.3413H39.0894C40.7832 35.3413 42.2031 33.9214 42.2031 32.2277V10.8991C42.2031 9.13971 40.7832 7.78546 39.0894 7.78546ZM28.9928 3.31388C29.4673 3.58765 29.7411 4.12788 29.6718 4.87254C29.4016 9.1397 29.6718 12.184 31.9057 15.232C30.6865 15.0969 29.4673 14.6224 28.5876 13.8778C28.1131 13.4726 27.5035 12.7936 27.3684 11.9139C27.9087 10.5597 28.1824 8.86593 28.1824 6.90574C28.1824 5.61719 27.7736 4.398 27.164 3.38323C27.7079 3.11311 28.4526 3.11311 28.9928 3.31388ZM21.2031 1.55445C24.2511 1.55445 26.8282 3.92347 26.8282 6.90574C26.8282 6.97144 26.8282 7.0408 26.8282 7.1065C25.6054 6.76703 24.9958 5.88732 24.3205 4.53307C24.2511 4.3323 24.0503 4.19724 23.8459 4.19724C23.6415 4.12789 23.4407 4.19724 23.2363 4.39801C20.7979 6.76703 18.0894 7.6504 15.6474 6.83639C15.7168 3.92347 18.1551 1.55445 21.2031 1.55445ZM24.8607 28.435H25.8098C26.2186 28.435 26.4887 28.1649 26.4887 27.7597C26.4887 27.3509 26.2186 27.0808 25.8098 27.0808H25.5396V24.0328C25.5396 23.1531 26.2186 22.4778 27.0983 22.4778C27.978 22.4778 28.657 23.1531 28.657 24.0328V27.0808H28.3832C27.978 27.0808 27.7079 27.3509 27.7079 27.7597C27.7079 28.1649 27.978 28.435 28.3832 28.435H29.3323C29.7411 28.435 30.0112 28.1649 30.0112 27.7597V24.0328C30.0112 22.6786 29.0622 21.5287 27.7736 21.2586V18.9553C29.9419 19.835 31.5005 22.0033 31.5005 24.5073V29.9243H10.9751V24.5073C10.9751 21.9339 12.5994 19.6999 14.9721 18.8896V21.463C13.888 21.7331 13.074 22.7479 13.074 23.9671C13.074 25.3871 14.2275 26.5405 15.6474 26.5405C17.071 26.5405 18.2245 25.3871 18.2245 23.9671C18.2245 22.7479 17.4105 21.7988 16.3264 21.463V18.4807C16.5308 18.4807 16.8009 18.415 17.0053 18.415H17.4799L20.5278 26.1317C20.6629 26.4055 20.8636 26.5405 21.1374 26.5405C21.4075 26.5405 21.6777 26.3361 21.747 26.1317L24.795 18.415H25.2695C25.6054 18.415 25.9448 18.4807 26.2843 18.4807V21.1235C24.9958 21.463 24.0503 22.5435 24.0503 23.8977V27.6247C24.1854 28.0956 24.4555 28.435 24.8607 28.435ZM15.6474 22.7479C16.3264 22.7479 16.8666 23.2882 16.8666 23.9671C16.8666 24.6424 16.3264 25.1863 15.6474 25.1863C14.9721 25.1863 14.4282 24.6424 14.4282 23.9671C14.4282 23.2882 14.9721 22.7479 15.6474 22.7479ZM19.3086 19.2254L18.699 17.6704V16.1811C19.5094 16.5863 20.3234 16.7907 21.2031 16.7907C22.0828 16.7907 22.8969 16.5863 23.7109 16.1811V17.6704L23.1013 19.2254H19.3086ZM22.5574 20.5796L21.2031 24.0328L19.8489 20.5796H22.5574ZM21.2031 15.4364C18.699 15.4364 16.0562 13.1331 15.6474 8.25999C18.2245 8.93529 21.0024 8.12128 23.5064 5.95667C24.1854 7.1065 25.1345 8.12128 26.6895 8.46076C26.5544 9.67995 26.2843 10.6947 25.9448 11.6438C24.93 14.2172 23.0319 15.4364 21.2031 15.4364ZM1.55737 10.8991C1.55737 9.95006 2.37139 9.13971 3.32046 9.13971H14.4282C14.702 11.1693 15.3773 12.9287 16.3957 14.2172C16.6658 14.6224 17.0053 14.9619 17.3411 15.232V17.1265H17.071C13.0083 17.1265 9.68653 20.4446 9.68653 24.5073V29.9243H1.55737V10.8991ZM27.5728 40.0137H14.7677L16.8666 35.3413H25.4046L27.5728 40.0137ZM40.8489 32.1583C40.8489 33.1074 40.0349 33.9214 39.0894 33.9214H3.32046C2.37139 33.9214 1.55737 33.1074 1.55737 32.1583V31.2129H40.8489V32.1583ZM40.8489 29.8586H32.7891V24.4416C32.7891 20.3789 29.4673 17.0608 25.4046 17.0608H25.1345V15.1663C25.6747 14.6918 26.1492 14.1479 26.5544 13.5383C26.8282 14.0128 27.2334 14.4873 27.7079 14.8925C28.9928 15.9767 30.8909 16.5863 32.7197 16.5863C32.9898 16.5863 33.1943 16.5863 33.4644 16.5205C33.7345 16.5205 33.9389 16.3161 34.0083 16.1117C34.074 15.911 34.074 15.5715 33.8732 15.4364C32.0444 13.4032 31.2304 11.4394 31.026 9.00465H39.1552C40.1042 9.00465 40.9182 9.81501 40.9182 10.7641V29.8586H40.8489Z" fill="#00BBA7" stroke="#00BBA7" stroke-width="0.4"/>
+
+          </svg>
+
+        </span>
+
+        <span class="hcw-tab-label">Online Doctor Consultation</span>
+
+      </button>
+
+
+
+      <button class="hcw-tab-item" data-hcw-tab="1" role="tab" aria-selected="false">
+
+        <span class="hcw-tab-icon">
+
+          <svg width="43" height="48" viewBox="0 0 43 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+            <path d="M28.7769 39.4015H13.7633C13.5383 39.4015 13.3444 39.3243 13.1816 39.1667C13.0223 39.0125 12.9427 38.8213 12.9427 38.6033V38.4759C12.9392 37.054 12.6726 35.6825 12.1429 34.3578C11.6131 33.0332 10.8548 31.8494 9.86798 30.7998C9.53211 30.4443 9.22049 30.0755 8.92271 29.6898C8.62839 29.3075 8.35139 28.9084 8.09516 28.4993C7.83547 28.0868 7.60002 27.6677 7.38534 27.2351C7.17067 26.8025 6.97676 26.3598 6.8071 25.9071C6.63397 25.4577 6.48508 25.0017 6.36043 24.5355C6.23232 24.0727 6.1319 23.6033 6.05227 23.1271C5.97263 22.6542 5.91723 22.178 5.8826 21.6985C5.85144 21.2189 5.84451 20.7394 5.85836 20.2598C5.87221 19.7769 5.91376 19.3008 5.97609 18.8246C6.03842 18.3484 6.12498 17.8755 6.23232 17.406C6.34312 16.9366 6.4747 16.4738 6.63051 16.0177C6.78632 15.5616 6.96291 15.1156 7.16374 14.6763C7.3611 14.237 7.58271 13.8078 7.82508 13.3886C8.06746 12.9694 8.33061 12.5636 8.61108 12.1679C8.89501 11.7722 9.19625 11.3933 9.5148 11.0277C9.83682 10.6622 10.1727 10.3101 10.5259 9.97475C10.8825 9.64276 11.253 9.32418 11.6373 9.02237C12.0251 8.72391 12.4268 8.44222 12.8388 8.18065C13.2543 7.91572 13.6802 7.67427 14.1165 7.45295C14.5562 7.22826 15.0029 7.02706 15.4634 6.84597C15.9205 6.66488 16.3845 6.50391 16.8588 6.36642C17.3332 6.23228 17.8145 6.11491 18.2992 6.02437C18.784 5.93047 19.2722 5.86005 19.7639 5.8131C20.2556 5.76615 20.7507 5.74268 21.2459 5.74268C21.741 5.74268 22.2327 5.7628 22.7244 5.80975C23.216 5.85334 23.7077 5.92376 24.1925 6.01431C24.6772 6.10485 25.1585 6.21887 25.6329 6.35301C26.1073 6.4905 26.5747 6.64811 27.0318 6.82585C27.4888 7.00693 27.9389 7.20814 28.3787 7.42947C28.8184 7.6508 29.2443 7.89225 29.6598 8.15382C30.0753 8.41539 30.4735 8.69373 30.8613 8.99219C31.2491 9.29065 31.6196 9.60923 31.9763 9.94122C32.3329 10.2732 32.6722 10.6253 32.9942 10.9909C33.3128 11.353 33.6175 11.7353 33.9014 12.1277C34.1854 12.52 34.4485 12.9258 34.6909 13.345C34.9333 13.7642 35.1583 14.1901 35.3592 14.6294C35.56 15.0687 35.7366 15.5147 35.8958 15.9708C36.0517 16.4268 36.1867 16.8896 36.2975 17.3557C36.4083 17.8252 36.4949 18.2981 36.5607 18.7743C36.623 19.2505 36.6645 19.73 36.6818 20.2095C36.6992 20.6891 36.6922 21.1686 36.6611 21.6482C36.6299 22.1277 36.5745 22.6039 36.4983 23.0801C36.4187 23.553 36.3183 24.0224 36.1936 24.4886C36.069 24.9514 35.9235 25.4108 35.7539 25.8601C35.5842 26.3129 35.3903 26.7555 35.1791 27.1881C34.9644 27.6207 34.729 28.0433 34.4727 28.4557C34.22 28.8682 33.943 29.2639 33.6487 29.6496C33.3543 30.0352 33.0393 30.4074 32.7103 30.7629C31.7166 31.8159 30.9513 33.0097 30.4147 34.3377C29.878 35.669 29.6079 37.0473 29.601 38.4759V38.6033C29.601 38.8213 29.5213 39.0125 29.3586 39.1667C29.1993 39.3243 29.0054 39.4015 28.7769 39.4015ZM14.5666 37.8018H27.9701C28.0601 36.2961 28.4029 34.8441 29.0089 33.4524C29.6113 32.0607 30.4389 30.8065 31.4846 29.6898C32.0801 29.0526 32.6064 28.3652 33.0635 27.6308C33.5205 26.893 33.9014 26.1217 34.2061 25.3135C34.5074 24.5053 34.7324 23.677 34.8709 22.8253C35.0094 21.9768 35.0648 21.1217 35.0337 20.2632C35.0025 19.4014 34.8883 18.5529 34.6909 17.7146C34.4901 16.8762 34.2131 16.0647 33.853 15.2799C33.4928 14.4919 33.0566 13.7474 32.551 13.0432C32.042 12.339 31.4673 11.6884 30.8302 11.0881C30.1931 10.4912 29.504 9.95799 28.7596 9.49186C28.0186 9.02237 27.236 8.63001 26.412 8.30808C25.5913 7.98615 24.7465 7.7447 23.8774 7.58038C23.0083 7.41941 22.1288 7.33893 21.2424 7.33893C20.3595 7.33893 19.48 7.42276 18.6109 7.59044C17.7418 7.75476 16.8969 7.99956 16.0763 8.32485C15.2557 8.65013 14.4766 9.04584 13.7356 9.51533C12.9946 9.98817 12.3056 10.5214 11.6685 11.1216C11.0349 11.7219 10.4635 12.3725 9.958 13.0801C9.45247 13.7877 9.01966 14.5321 8.66302 15.3202C8.30638 16.1083 8.02937 16.9198 7.83547 17.7582C7.63811 18.5999 7.52731 19.4483 7.49961 20.3068C7.47191 21.1686 7.53077 22.0204 7.67273 22.8722C7.8147 23.7206 8.03976 24.5489 8.34446 25.3538C8.65263 26.162 9.03697 26.9333 9.49749 27.6677C9.958 28.4021 10.4843 29.0895 11.0799 29.7267C12.1256 30.8367 12.9462 32.0842 13.5452 33.4692C14.1442 34.8575 14.4835 36.3028 14.5666 37.8018Z" fill="#00BBA7" stroke="#00BBA7" stroke-width="0.4"/>
+
+            <path d="M27.2282 43.3225H15.2928C15.0643 43.3225 14.8704 43.2421 14.7111 43.0878C14.5519 42.9302 14.4688 42.7424 14.4688 42.5211V38.6042C14.4688 38.3829 14.5519 38.1951 14.7111 38.0375C14.8704 37.8832 15.0643 37.8027 15.2928 37.8027H27.2282C27.4533 37.8027 27.6472 37.8832 27.8099 38.0375C27.9692 38.1951 28.0488 38.3829 28.0488 38.6042V42.5211C28.0488 42.7424 27.9692 42.9302 27.8099 43.0878C27.6472 43.2421 27.4533 43.3225 27.2282 43.3225ZM16.1135 41.7229H26.4041V39.4023H16.1135V41.7229Z" fill="#00BBA7" stroke="#00BBA7" stroke-width="0.4"/>
+
+            <path d="M21.2584 47.7277C20.9053 47.7277 20.559 47.6942 20.2128 47.6271C19.8665 47.5601 19.5341 47.4595 19.2086 47.3287C18.8831 47.1979 18.575 47.0369 18.2807 46.8491C17.9898 46.658 17.7197 46.4434 17.4704 46.2019C17.2211 45.9605 16.9995 45.6955 16.8022 45.4139C16.6083 45.1288 16.4421 44.827 16.307 44.5118C16.172 44.1965 16.0716 43.8713 16.0023 43.5359C15.9331 43.2006 15.8984 42.8619 15.8984 42.5198C15.8984 42.3018 15.9781 42.1107 16.1374 41.9564C16.3001 41.7988 16.494 41.7217 16.7191 41.7217C16.9476 41.7217 17.1415 41.7988 17.3008 41.9564C17.4635 42.1107 17.5431 42.3018 17.5431 42.5198C17.5466 42.7545 17.5743 42.9859 17.6228 43.2173C17.6747 43.4454 17.7474 43.67 17.8409 43.8847C17.9379 44.0993 18.0521 44.3039 18.1906 44.4984C18.3257 44.6929 18.4815 44.8706 18.6512 45.0349C18.8243 45.1992 19.0113 45.3468 19.2121 45.4742C19.4129 45.605 19.6276 45.7123 19.8492 45.8029C20.0743 45.89 20.3028 45.9571 20.5417 46.0041C20.7771 46.0477 21.0161 46.0711 21.2584 46.0711C21.5008 46.0711 21.7397 46.0477 21.9752 46.0041C22.2141 45.9571 22.4426 45.89 22.6677 45.8029C22.8893 45.7123 23.104 45.605 23.3048 45.4742C23.5056 45.3468 23.6926 45.1992 23.8657 45.0349C24.0389 44.8706 24.1912 44.6929 24.3262 44.4984C24.4647 44.3039 24.579 44.0993 24.676 43.8847C24.7694 43.67 24.8422 43.4454 24.8941 43.2173C24.9426 42.9859 24.9703 42.7545 24.9737 42.5198C24.9737 42.3018 25.0568 42.1107 25.2161 41.9564C25.3754 41.7988 25.5693 41.7217 25.7978 41.7217C26.0263 41.7217 26.2203 41.7988 26.3795 41.9564C26.5388 42.1107 26.6184 42.3018 26.6184 42.5198C26.6184 42.8619 26.5838 43.2006 26.5146 43.5359C26.4453 43.8713 26.3449 44.1965 26.2099 44.5118C26.0748 44.827 25.9086 45.1288 25.7147 45.4139C25.5174 45.6955 25.2958 45.9605 25.0465 46.2019C24.7971 46.4434 24.5271 46.658 24.2362 46.8491C23.9419 47.0403 23.6337 47.1979 23.3083 47.3287C22.9828 47.4628 22.6504 47.5601 22.3041 47.6271C21.9579 47.6942 21.6116 47.7277 21.2584 47.7277Z" fill="#00BBA7" stroke="#00BBA7" stroke-width="0.4"/>
+
+            <mask id="mask0_5301_4903" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="19" y="-1" width="4" height="6">
+
+              <path d="M19.6484 0.169434H22.3077V3.94544H19.6484V0.169434Z" fill="white" stroke="white" stroke-width="0.4"/>
+
+            </mask>
+
+            <g mask="url(#mask0_5301_4903)">
+
+              <path d="M21.2659 3.63415C21.0409 3.63415 20.847 3.55702 20.6842 3.40276C20.525 3.24515 20.4453 3.05735 20.4453 2.83602V0.998321C20.4453 0.780346 20.525 0.589198 20.6842 0.434938C20.847 0.280679 21.0409 0.200195 21.2659 0.200195C21.4945 0.200195 21.6884 0.280679 21.8476 0.434938C22.0069 0.589198 22.09 0.780346 22.09 0.998321V2.83602C22.09 3.05735 22.0104 3.24515 21.8476 3.40276C21.6884 3.55702 21.4945 3.63415 21.2659 3.63415Z" fill="#00BBA7" stroke="#00BBA7" stroke-width="0.4"/>
+
+            </g>
+
+            <path d="M34.4164 8.78828C34.2502 8.78828 34.0979 8.74134 33.9594 8.65415C33.8209 8.5636 33.7205 8.44288 33.6581 8.29532C33.5923 8.14442 33.5785 7.99016 33.6097 7.83254C33.6443 7.67493 33.717 7.53744 33.8347 7.42342L35.1713 6.12563C35.2474 6.04179 35.3375 5.97808 35.4379 5.93113C35.5417 5.88418 35.6491 5.8607 35.7599 5.85735C35.8742 5.854 35.985 5.87077 36.0888 5.91101C36.1927 5.95125 36.2862 6.01161 36.3658 6.08874C36.4489 6.16587 36.5078 6.25641 36.5493 6.35702C36.5944 6.46098 36.6117 6.56493 36.6082 6.6756C36.6082 6.78626 36.5805 6.89022 36.5355 6.99082C36.487 7.08807 36.4212 7.17527 36.3381 7.24904L35.0016 8.54683C34.8389 8.7078 34.645 8.78493 34.4164 8.78828Z" fill="#00BBA7" stroke="#00BBA7" stroke-width="0.4"/>
+
+            <mask id="mask1_5301_4903" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="38" y="19" width="5" height="4">
+
+              <path d="M38.2812 19.3975H42.6994V21.9729H38.2812V19.3975Z" fill="white" stroke="white" stroke-width="0.4"/>
+
+            </mask>
+
+            <g mask="url(#mask1_5301_4903)">
+
+              <path d="M41.8709 21.4609H39.9769C39.7518 21.4609 39.5579 21.3805 39.3952 21.2262C39.2359 21.0686 39.1562 20.8808 39.1562 20.6595C39.1562 20.4415 39.2359 20.2503 39.3952 20.0961C39.5579 19.9385 39.7518 19.8613 39.9769 19.8613H41.8709C42.0959 19.8613 42.2898 19.9385 42.4491 20.0961C42.6119 20.2503 42.6915 20.4415 42.6915 20.6595C42.6915 20.8808 42.6119 21.0686 42.4491 21.2262C42.2898 21.3805 42.0959 21.4609 41.8709 21.4609Z" fill="#00BBA7" stroke="#00BBA7" stroke-width="0.4"/>
+
+            </g>
+
+            <path d="M36.0184 35.5385C35.7899 35.5385 35.596 35.4613 35.4367 35.3037L34.1002 34.0059C33.9478 33.8517 33.8717 33.6639 33.8751 33.4459C33.8786 33.2313 33.9582 33.0468 34.114 32.8926C34.2733 32.7383 34.4637 32.6612 34.6853 32.6578C34.9104 32.6545 35.1009 32.7282 35.2636 32.8792L36.6001 34.1769C36.7179 34.291 36.7906 34.4251 36.8252 34.5861C36.8564 34.7437 36.839 34.8979 36.7767 35.0455C36.7144 35.1964 36.614 35.3138 36.4755 35.4043C36.337 35.4949 36.1846 35.5385 36.0184 35.5385Z" fill="#00BBA7" stroke="#00BBA7" stroke-width="0.4"/>
+
+            <path d="M7.12904 35.79C6.96283 35.79 6.81048 35.7464 6.67198 35.6558C6.53348 35.5653 6.43307 35.4446 6.36728 35.297C6.30495 35.1461 6.28764 34.9918 6.32227 34.8342C6.35343 34.6766 6.4296 34.5391 6.54733 34.4251L7.88387 33.1273C8.04315 32.9731 8.23705 32.8926 8.46557 32.8926C8.6941 32.8926 8.888 32.9731 9.04728 33.1273C9.20656 33.2849 9.28966 33.4727 9.28966 33.6941C9.28966 33.912 9.20656 34.1032 9.04728 34.2574L7.71074 35.5552C7.55146 35.7128 7.35756 35.79 7.12904 35.79Z" fill="#00BBA7" stroke="#00BBA7" stroke-width="0.4"/>
+
+            <mask id="mask2_5301_4903" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="-1" y="19" width="6" height="4">
+
+              <path d="M0.195312 19.3975H4.58927V21.9729H0.195312V19.3975Z" fill="white" stroke="white" stroke-width="0.4"/>
+
+            </mask>
+
+            <g mask="url(#mask2_5301_4903)">
+
+              <path d="M2.91429 21.8121H1.02375C0.795219 21.8121 0.601317 21.7349 0.44204 21.5773C0.282764 21.4231 0.203125 21.2353 0.203125 21.0139C0.203125 20.7926 0.282764 20.6048 0.44204 20.4506C0.601317 20.293 0.795219 20.2158 1.02375 20.2158H2.91429C3.14282 20.2158 3.33672 20.293 3.49599 20.4506C3.65873 20.6048 3.73837 20.7926 3.73837 21.0139C3.73837 21.2353 3.65873 21.4231 3.49599 21.5773C3.33672 21.7349 3.14282 21.8121 2.91429 21.8121Z" fill="#00BBA7" stroke="#00BBA7" stroke-width="0.4"/>
+
+            </g>
+
+            <path d="M8.21353 9.03288C7.98501 9.03288 7.7911 8.95575 7.63183 8.79814L6.29529 7.50035C6.21565 7.42657 6.15333 7.33938 6.10831 7.24213C6.0633 7.14152 6.04253 7.03757 6.03906 6.93026C6.03906 6.82295 6.05984 6.71899 6.10139 6.61838C6.14294 6.52113 6.2018 6.43059 6.28144 6.35681C6.35762 6.27968 6.44764 6.22267 6.55152 6.18243C6.65539 6.13884 6.76273 6.12207 6.87353 6.12207C6.98433 6.12207 7.08821 6.14554 7.19209 6.18914C7.2925 6.23273 7.38253 6.2931 7.4587 6.37023L8.79524 7.66802C8.91297 7.78204 8.98568 7.91953 9.0203 8.07714C9.05147 8.23811 9.03762 8.38902 8.97183 8.53992C8.9095 8.68748 8.80909 8.8082 8.67059 8.89874C8.53209 8.98929 8.37974 9.03288 8.21353 9.03288Z" fill="#00BBA7" stroke="#00BBA7" stroke-width="0.4"/>
+
+            <path d="M21.2706 30.988C20.5746 30.988 19.8821 30.9209 19.1965 30.7902C18.511 30.656 17.8462 30.4615 17.2021 30.2033C16.5581 29.9417 15.9452 29.6231 15.3635 29.2476C14.7853 28.872 14.2486 28.4427 13.7534 27.9632C13.2583 27.4836 12.8186 26.9605 12.4308 26.3971C12.043 25.8337 11.714 25.2402 11.4474 24.6131C11.1808 23.986 10.98 23.3387 10.8449 22.6748C10.7064 22.0108 10.6406 21.3401 10.6406 20.6593C10.6406 19.9819 10.7064 19.3112 10.8449 18.6439C10.98 17.9799 11.1808 17.336 11.4474 16.7089C11.714 16.0818 12.043 15.4849 12.4308 14.9215C12.8186 14.3581 13.2583 13.8384 13.7534 13.3588C14.2486 12.8793 14.7853 12.45 15.3635 12.0744C15.9452 11.6955 16.5581 11.3769 17.2021 11.1187C17.8462 10.8605 18.511 10.6626 19.1965 10.5318C19.8821 10.3977 20.5746 10.334 21.2706 10.334C21.97 10.334 22.6625 10.3977 23.3447 10.5318C24.0302 10.6626 24.695 10.8605 25.3391 11.1187C25.9866 11.3769 26.5994 11.6955 27.1777 12.0744C27.7594 12.45 28.2961 12.8793 28.7912 13.3588C29.2829 13.8384 29.7226 14.3581 30.1105 14.9215C30.4983 15.4849 30.8272 16.0818 31.0938 16.7089C31.3604 17.336 31.5647 17.9799 31.6998 18.6439C31.8348 19.3112 31.904 19.9819 31.904 20.6593C31.904 21.3367 31.8348 22.0108 31.6963 22.6748C31.5613 23.3387 31.3604 23.986 31.0903 24.6097C30.8237 25.2368 30.4948 25.8304 30.107 26.3971C29.7192 26.9605 29.2794 27.4803 28.7878 27.9598C28.2926 28.4394 27.7559 28.8686 27.1742 29.2442C26.596 29.6198 25.9831 29.9384 25.3391 30.1999C24.695 30.4582 24.0302 30.656 23.3447 30.7868C22.6591 30.9209 21.97 30.988 21.2706 30.988ZM21.2706 11.9302C20.682 11.9302 20.0968 11.9872 19.5186 12.0979C18.9403 12.2119 18.3759 12.3762 17.8323 12.5976C17.2852 12.8156 16.7693 13.0838 16.2776 13.4024C15.786 13.721 15.3324 14.0832 14.9169 14.4889C14.4979 14.8947 14.1274 15.334 13.7985 15.8102C13.4695 16.2864 13.1925 16.7928 12.9674 17.3193C12.7424 17.8491 12.5727 18.3957 12.455 18.9591C12.3407 19.5191 12.2853 20.0892 12.2853 20.6627C12.2853 21.2361 12.3407 21.8029 12.455 22.3662C12.5727 22.9263 12.7424 23.4729 12.9674 24.0027C13.1925 24.5326 13.4695 25.0356 13.7985 25.5118C14.1274 25.988 14.4979 26.4306 14.9169 26.8331C15.3324 27.2388 15.7894 27.601 16.2776 27.9196C16.7693 28.2382 17.2887 28.5064 17.8323 28.7278C18.3794 28.9457 18.9403 29.1134 19.5186 29.2241C20.0968 29.3347 20.682 29.3918 21.2706 29.3918C21.8627 29.3918 22.4479 29.3347 23.0261 29.2241C23.6044 29.1101 24.1653 28.9457 24.7124 28.7278C25.256 28.5064 25.7754 28.2382 26.2636 27.9196C26.7553 27.601 27.2088 27.2388 27.6278 26.8331C28.0433 26.4273 28.4173 25.988 28.7462 25.5118C29.0717 25.0356 29.3487 24.5326 29.5738 24.0027C29.8023 23.4729 29.9719 22.9263 30.0862 22.3629C30.2005 21.8029 30.2593 21.2328 30.2593 20.6593C30.2593 20.0859 30.2005 19.5191 30.0828 18.9591C29.9685 18.3957 29.7988 17.8491 29.5703 17.3226C29.3452 16.7928 29.0682 16.2897 28.7393 15.8136C28.4138 15.3374 28.0399 14.8947 27.6244 14.4923C27.2054 14.0865 26.7518 13.7243 26.2636 13.4058C25.7719 13.0872 25.2525 12.8189 24.7089 12.5976C24.1653 12.3796 23.6009 12.2119 23.0226 12.1013C22.4444 11.9872 21.8627 11.9336 21.2706 11.9302Z" fill="#00BBA7" stroke="#00BBA7" stroke-width="0.4"/>
+
+            <path d="M19.6495 24.2576C19.4244 24.2542 19.2305 24.1771 19.0678 24.0228L16.5471 21.5681C16.3843 21.4105 16.3047 21.2227 16.3047 21.0047C16.3047 20.7834 16.3843 20.5956 16.5436 20.438C16.7063 20.2804 16.9002 20.2032 17.1253 20.2032C17.3538 20.2032 17.5477 20.2804 17.707 20.438L19.6495 22.326L24.826 17.2991C24.9887 17.1516 25.1792 17.0778 25.4042 17.0812C25.6258 17.0845 25.8163 17.1616 25.9755 17.3159C26.1314 17.4668 26.211 17.6513 26.2145 17.8692C26.2179 18.0872 26.1417 18.2716 25.9894 18.4293L20.2312 24.0228C20.0719 24.1771 19.878 24.2542 19.6495 24.2576Z" fill="#00BBA7" stroke="#00BBA7" stroke-width="0.4"/>
+
+          </svg>
+
+        </span>
+
+        <span class="hcw-tab-label">Health Tips &amp; Advice</span>
+
+      </button>
+
+
+
+      <button class="hcw-tab-item" data-hcw-tab="2" role="tab" aria-selected="false">
+
+        <span class="hcw-tab-icon">
+
+          <svg width="46" height="46" viewBox="0 0 46 46" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+            <mask id="mask0_5301_5094" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="-1" width="46" height="47">
+
+              <path d="M0.296875 0.270508H45.5469V45.5205H0.296875V0.270508Z" fill="white" stroke="white" stroke-width="0.6"/>
+
+            </mask>
+
+            <g mask="url(#mask0_5301_5094)">
+
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M23.794 25.9937C23.4087 26.3621 22.898 26.5635 22.3514 26.5635C21.8048 26.5635 21.2881 26.3621 20.9088 25.9937C20.1322 25.2485 20.3383 23.5679 21.0014 22.5234L22.3514 20.417L23.6955 22.5234C24.3615 23.5679 24.5646 25.2485 23.794 25.9937ZM22.9159 18.8573C22.7934 18.6674 22.5784 18.5523 22.3514 18.5523C22.1184 18.5523 21.9034 18.6674 21.7809 18.8573L19.8694 21.8529C18.9255 23.3291 18.6956 25.6801 19.962 26.9002C20.5981 27.5074 21.4464 27.844 22.3514 27.844C23.2504 27.844 24.0987 27.5074 24.7319 26.9002C26.0013 25.6801 25.7713 23.3291 24.8304 21.8529L22.9159 18.8573ZM43.9698 42.2809L42.2017 43.9786C41.8791 44.2923 41.3445 44.2894 41.0219 43.9786L32.9038 36.1718C32.7455 36.0221 32.6559 35.8207 32.6559 35.6049C32.6559 35.3891 32.7455 35.1876 32.9038 35.038L34.666 33.3402C34.8273 33.1819 35.0423 33.1043 35.2574 33.1043C35.4724 33.1043 35.6845 33.1819 35.8487 33.3402L43.9698 41.1442C44.1252 41.2939 44.2118 41.4953 44.2118 41.7111C44.2118 41.9269 44.1252 42.1284 43.9698 42.2809ZM31.7509 30.9173C31.3297 31.3892 30.8697 31.8295 30.3799 32.2323L32.16 33.9416L33.525 32.6237L31.7509 30.9173ZM11.3092 23.1967C11.3092 29.0469 16.2643 33.8064 22.3514 33.8064C28.4325 33.8064 33.3876 29.0469 33.3876 23.1967C33.3876 17.3495 28.4325 12.59 22.3514 12.59C16.2643 12.59 11.3092 17.3495 11.3092 23.1967ZM14.6694 39.0666C14.6694 41.9039 12.268 44.2117 9.31701 44.2117C6.36605 44.2117 3.96466 41.9039 3.96466 39.0666V27.4556H10.8014C11.6019 29.4584 12.949 31.1993 14.6694 32.5115V39.0666ZM1.63197 4.76294V2.84647C1.63197 2.14721 2.21739 1.58033 2.94915 1.58033H15.6908C16.4166 1.58033 17.008 2.14721 17.008 2.84647V4.76294C17.008 5.45931 16.4166 6.02907 15.6908 6.02907H2.94915C2.21739 6.02907 1.63197 5.45931 1.63197 4.76294ZM9.98008 23.1967C9.98008 24.2269 10.1205 25.2226 10.3743 26.175H3.96466V21.9191H5.77168C6.13905 21.9191 6.43176 21.6313 6.43176 21.2774C6.43176 20.9263 6.13607 20.6386 5.77168 20.6386H3.96466V17.4243H8.13423C8.50161 17.4243 8.7973 17.1394 8.7973 16.7855C8.7973 16.4315 8.50161 16.1438 8.13423 16.1438H3.96466V12.9295H5.77168C6.13905 12.9295 6.43176 12.6446 6.43176 12.2907C6.43176 11.9368 6.13607 11.649 5.77168 11.649H3.96466V7.3096H14.6694V13.8849C11.817 16.0632 9.98008 19.43 9.98008 23.1967ZM44.9107 40.2407L36.7896 32.4338C36.2161 31.8813 35.3977 31.7057 34.663 31.9043L32.5662 29.89C33.9252 27.9822 34.7167 25.6772 34.7167 23.1967C34.7167 16.6416 29.1673 11.3094 22.3514 11.3094C20.0307 11.3094 17.8593 11.9252 16.0044 12.9986V7.28945C17.3157 7.13982 18.3371 6.0636 18.3371 4.76294V2.84647C18.3371 1.44221 17.1514 0.299805 15.6908 0.299805H2.94915C1.48562 0.299805 0.296875 1.44221 0.296875 2.84647V4.76294C0.296875 6.0636 1.31836 7.13982 2.63554 7.28945V39.0666C2.63554 42.6089 5.6313 45.4923 9.31701 45.4923C13.0027 45.4923 16.0044 42.6089 16.0044 39.0666V33.4006C17.8593 34.4711 20.0307 35.0869 22.3514 35.0869C24.932 35.0869 27.3274 34.3244 29.3106 33.0179L31.4074 35.0351C31.3536 35.2193 31.3267 35.4092 31.3267 35.6049C31.3267 36.1631 31.5507 36.6868 31.9569 37.0782L40.078 44.8851C40.5022 45.2908 41.0577 45.4923 41.6103 45.4923C42.1658 45.4923 42.7214 45.2908 43.1455 44.8851L44.9107 43.1844C45.3169 42.7931 45.5469 42.2694 45.5469 41.714C45.5469 41.1557 45.3169 40.632 44.9107 40.2407ZM22.3514 31.1302C26.9003 31.1302 30.6039 27.5735 30.6039 23.1967C30.6039 18.8228 26.9003 15.2661 22.3514 15.2661C17.7995 15.2661 14.0959 18.8228 14.0959 23.1967C14.0959 27.5735 17.7995 31.1302 22.3514 31.1302ZM22.3514 13.9856C17.0618 13.9856 12.7608 18.1178 12.7608 23.1967C12.7608 28.2785 17.0618 32.4108 22.3514 32.4108C27.635 32.4108 31.936 28.2785 31.936 23.1967C31.936 18.1178 27.635 13.9856 22.3514 13.9856Z" fill="#00BBA7" stroke="#00BBA7" stroke-width="0.6"/>
+
+            </g>
+
+          </svg>
+
+        </span>
+
+        <span class="hcw-tab-label">Lab Test At Home</span>
+
+      </button>
+
+
+
+      <button class="hcw-tab-item" data-hcw-tab="3" role="tab" aria-selected="false">
+
+        <span class="hcw-tab-icon">
+
+          <svg width="45" height="45" viewBox="0 0 45 45" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+            <mask id="mask0_5301_5100" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="2" y="0" width="40" height="45">
+
+              <path d="M3.30469 0.5H41.3261V43.7499H3.30469V0.5Z" fill="white" stroke="white"/>
+
+            </mask>
+
+            <g mask="url(#mask0_5301_5100)">
+
+              <path d="M22.1164 0.500002C24.6413 0.497252 26.2475 2.9095 25.5847 5.29974C25.5792 5.32174 25.5902 5.3465 25.6122 5.352C25.6149 5.352 25.6149 5.352 25.6149 5.352C31.1542 6.76854 35.4503 11.6123 36.0334 17.4022C36.0857 17.9276 36.1077 19.1131 36.0967 20.9559C36.0939 21.143 36.0967 23.5415 36.0994 28.1597C36.0994 29.8925 36.8145 31.5511 38.1897 32.5991C38.3877 32.7504 38.6655 32.9484 38.8663 33.1492C39.8702 34.1532 40.4835 35.3689 40.7063 36.7992C40.7311 36.9532 40.7503 37.4456 40.7641 38.2818C40.7696 38.6256 40.7256 38.8621 40.6376 38.9859C40.412 39.2995 40.1755 39.3352 39.7492 39.3352C32.8787 39.338 28.5716 39.3352 26.8279 39.3325C26.8141 39.3325 26.8059 39.3407 26.8031 39.3545C26.6711 41.819 24.5313 43.7526 22.1219 43.7526C19.7098 43.7526 17.57 41.819 17.4353 39.3545C17.4353 39.3435 17.4243 39.3325 17.4133 39.3325C15.6695 39.338 11.3597 39.3407 4.48919 39.3407C4.06563 39.3407 3.82635 39.305 3.60357 38.9914C3.5128 38.8649 3.47155 38.6311 3.47705 38.2845C3.4908 37.4511 3.5073 36.9587 3.53206 36.802C3.75759 35.3744 4.37092 34.1587 5.37482 33.1547C5.57284 32.9539 5.85063 32.7531 6.04866 32.6018C7.42386 31.5539 8.13896 29.898 8.13896 28.1624C8.14171 23.547 8.14171 21.1457 8.14171 20.9615C8.12796 19.1158 8.14996 17.9331 8.20222 17.4077C8.7853 11.615 13.0787 6.76854 18.6179 5.35475C18.6399 5.34925 18.6537 5.32449 18.6482 5.30249C18.6454 5.30249 18.6454 5.30249 18.6454 5.30249C17.9826 2.9095 19.5888 0.500002 22.1164 0.500002ZM22.1164 4.93116C22.859 4.93116 23.4751 4.96417 23.9675 5.03293C24.0005 5.03568 24.0307 5.01918 24.0417 4.98617C24.303 4.23802 24.237 3.56688 23.8382 2.97276C23.4586 2.40064 22.7985 2.05132 22.1164 2.05132C21.4371 2.05132 20.777 2.40064 20.3947 2.97276C19.9986 3.56688 19.9299 4.23802 20.1912 4.98617C20.2022 5.01643 20.2352 5.03568 20.2654 5.03293C20.7577 4.96417 21.3766 4.93116 22.1164 4.93116ZM7.96018 32.9264C7.94918 32.9402 7.94918 32.9594 7.96293 32.9677C7.96843 32.9732 7.97394 32.9759 7.98219 32.9759C12.9961 32.9677 15.9886 32.9649 16.9595 32.9649C17.1822 32.9649 17.339 32.9869 17.4325 33.0309C18.1614 33.372 17.9138 34.5052 17.1327 34.5107C13.527 34.5245 9.91571 34.5245 6.29895 34.5135C6.24669 34.5135 6.19443 34.5355 6.15868 34.5767C5.38582 35.4899 5.01452 36.5434 5.04202 37.7399C5.04202 37.7646 5.06127 37.7812 5.08327 37.7812C8.70004 37.7757 12.4626 37.7757 16.3709 37.7894C16.5717 37.7894 16.9622 37.7949 17.5425 37.8087C18.5079 37.8279 19.6191 37.7894 20.4442 37.7894C23.9042 37.7867 30.1393 37.7867 39.1496 37.7867C39.1881 37.7867 39.2184 37.7536 39.2184 37.7179C39.2184 36.3866 38.7645 35.2506 37.8514 34.3099C37.5489 33.9964 37.0621 33.7076 36.7843 33.4573C35.5383 32.3268 34.8645 30.8057 34.6197 29.0894C34.5455 28.5695 34.5675 28.0992 34.5647 27.3703C34.562 26.8999 34.5647 24.5152 34.5702 20.2105C34.5702 18.6867 34.5317 17.6498 34.4492 17.1079C33.9844 14.0245 32.3809 11.2052 29.9853 9.2578C26.8251 6.68877 22.5565 5.80034 18.673 6.94457C15.7163 7.8165 13.3785 9.55211 11.6622 12.1486C10.6748 13.6422 10.0477 15.298 9.78094 17.1217C9.69843 17.68 9.66267 18.6372 9.67093 19.996C9.67643 20.7744 9.68193 23.1316 9.68468 27.0677C9.68743 28.2697 9.64342 29.1004 9.55816 29.5625C9.31612 30.8305 8.7853 31.9527 7.96018 32.9264ZM22.1219 42.1958C22.6308 42.1986 23.1148 42.0775 23.5686 41.8382C24.4405 41.3789 24.9906 40.6527 25.2134 39.6653C25.2381 39.5553 25.2519 39.4562 25.2491 39.371C25.2491 39.3545 25.2354 39.338 25.2161 39.338C25.1694 39.338 24.138 39.338 22.1247 39.3352C20.1087 39.3352 19.0773 39.3325 19.0305 39.3352C19.014 39.3352 19.0002 39.349 18.9975 39.3682C18.9975 39.4535 19.0085 39.5498 19.0333 39.6625C19.256 40.65 19.8034 41.3761 20.6752 41.8355C21.1318 42.0775 21.6131 42.1958 22.1219 42.1958Z" fill="#00BBA7" stroke="#00BBA7"/>
+
+            </g>
+
+            <mask id="mask1_5301_5100" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="14" width="5" height="16">
+
+              <path d="M0.5 15.3638H3.9985V29.4467H0.5V15.3638Z" fill="white" stroke="white"/>
+
+            </mask>
+
+            <g mask="url(#mask1_5301_5100)">
+
+              <path d="M2.02372 22.3779C2.02372 24.1383 2.46928 26.0251 3.42091 27.5132C3.6657 27.8983 3.87748 28.1843 3.69595 28.6024C3.58044 28.8665 3.37416 29.0178 3.07436 29.0563C2.64805 29.1113 2.44453 28.883 2.22174 28.5227C1.07758 26.6743 0.5 24.5508 0.5 22.3779C0.5 20.2049 1.08308 18.0815 2.22724 16.2331C2.45003 15.8728 2.65355 15.6445 3.07987 15.7023C3.37966 15.7408 3.58869 15.8921 3.70145 16.1561C3.88298 16.5742 3.6712 16.8603 3.42641 17.2453C2.47478 18.7334 2.02372 20.6203 2.02372 22.3779Z" fill="#00BBA7" stroke="#00BBA7"/>
+
+            </g>
+
+            <mask id="mask2_5301_5100" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="39" y="14" width="6" height="16">
+
+              <path d="M39.9062 15.3638H43.7485V29.4467H39.9062V15.3638Z" fill="white" stroke="white"/>
+
+            </mask>
+
+            <g mask="url(#mask2_5301_5100)">
+
+              <path d="M43.7384 22.3778C43.7384 24.5479 43.1553 26.6741 42.0111 28.5225C41.7883 28.8828 41.5848 29.1111 41.1558 29.0534C40.856 29.0149 40.6497 28.8636 40.5369 28.5995C40.3554 28.1814 40.5672 27.8926 40.812 27.5103C41.7636 26.0223 42.2147 24.1354 42.2147 22.375C42.2147 20.6174 41.7691 18.7278 40.8175 17.2397C40.5727 16.8546 40.3609 16.5686 40.5424 16.1505C40.6579 15.8864 40.8642 15.7351 41.164 15.6966C41.5903 15.6416 41.7938 15.8699 42.0166 16.2302C43.1608 18.0786 43.7411 20.2048 43.7384 22.3778Z" fill="#00BBA7" stroke="#00BBA7"/>
+
+            </g>
+
+            <path d="M5.30959 22.3643C5.30684 23.4976 5.60388 24.5785 6.20072 25.61C6.29148 25.7668 6.29698 25.9538 6.21997 26.1739C6.03019 26.6992 5.32334 26.8505 4.95204 26.4462C4.83102 26.3141 4.70725 26.1051 4.57799 25.819C4.03616 24.6281 3.79688 23.5966 3.79688 22.3616C3.79963 21.1238 4.04166 20.0951 4.58899 18.9041C4.71826 18.6181 4.84477 18.4118 4.96579 18.2797C5.33709 17.8754 6.04394 18.0322 6.23097 18.5576C6.31073 18.7749 6.30248 18.9619 6.21172 19.1187C5.61213 20.1474 5.31234 21.2284 5.30959 22.3643Z" fill="#00BBA7" stroke="#00BBA7"/>
+
+            <path d="M40.4432 22.3724C40.4432 23.6074 40.2011 24.6389 39.6566 25.8271C39.5273 26.1132 39.4008 26.3194 39.2797 26.4515C38.9084 26.8558 38.2043 26.7018 38.0146 26.1764C37.9376 25.9591 37.9431 25.7693 38.0338 25.6126C38.6334 24.5866 38.9332 23.5056 38.9332 22.3724C38.9359 21.2392 38.6362 20.1582 38.0393 19.1295C37.9486 18.9727 37.9431 18.7857 38.0201 18.5656C38.2098 18.0403 38.9167 17.889 39.288 18.2933C39.4063 18.4253 39.5328 18.6316 39.6621 18.9177C40.2039 20.1059 40.4459 21.1374 40.4432 22.3724Z" fill="#00BBA7" stroke="#00BBA7"/>
+
+          </svg>
+
+        </span>
+
+        <span class="hcw-tab-label">Medicine Reminders</span>
+
+      </button>
+
+
+
+      <button class="hcw-tab-item" data-hcw-tab="4" role="tab" aria-selected="false">
+
+        <span class="hcw-tab-icon">
+
+          <svg width="43" height="45" viewBox="0 0 43 45" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+            <path d="M23.894 39.1503C23.627 39.1503 23.381 39.0207 23.2332 38.7994C23.0258 38.4587 23.1438 38.0254 23.509 37.833L34.3383 31.9912C34.7035 31.7977 35.1668 31.9089 35.3742 32.2496C35.5816 32.5902 35.4625 33.0235 35.0984 33.217L24.2779 39.0577C24.1599 39.1226 24.022 39.1503 23.894 39.1503ZM18.134 39.1503C18.005 39.1503 17.877 39.1226 17.7589 39.0577L6.92963 33.217C6.56446 33.0235 6.44641 32.5902 6.65272 32.2496C6.86012 31.9089 7.32348 31.7977 7.68865 31.9912L18.518 37.833C18.8831 38.0254 19.0012 38.4587 18.7949 38.7994C18.6459 39.0299 18.39 39.1503 18.134 39.1503ZM37.6028 28.6474C37.1891 28.6474 36.8437 28.3334 36.8437 27.9372V16.2651C36.8437 15.8781 37.1791 15.5559 37.6028 15.5559C38.0275 15.5559 38.3629 15.8688 38.3629 16.2651V27.9372C38.3629 28.3334 38.0275 28.6474 37.6028 28.6474ZM4.42419 28.6474C4.00937 28.6474 3.66406 28.3334 3.66406 27.9372V16.2651C3.66406 15.8781 3.99944 15.5559 4.42419 15.5559C4.84783 15.5559 5.18321 15.8688 5.18321 16.2651V27.9372C5.18321 28.3334 4.8379 28.6474 4.42419 28.6474ZM34.7233 12.3129C34.5954 12.3129 34.4663 12.2851 34.3482 12.2203L23.5189 6.37959C23.1537 6.1861 23.0357 5.7528 23.2431 5.41214C23.4494 5.07147 23.9139 4.96032 24.2779 5.15381L35.1084 10.9955C35.4724 11.188 35.5916 11.6213 35.3842 11.962C35.2363 12.1832 34.9793 12.3129 34.7233 12.3129ZM7.30362 12.3129C7.03774 12.3129 6.79062 12.1832 6.64279 11.962C6.43648 11.6213 6.55453 11.188 6.9197 10.9955L17.749 5.15381C18.1142 4.96032 18.5775 5.07147 18.7849 5.41214C18.9913 5.7528 18.8732 6.1861 18.508 6.37959L7.67872 12.2203C7.56068 12.2759 7.4327 12.3129 7.30362 12.3129Z" fill="#00BBA7" stroke="#00BBA7" stroke-width="0.8"/>
+
+            <mask id="mask0_5301_5119" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="16" y="0" width="10" height="9">
+
+              <path d="M16.8828 0.399902H25.3556V8.06435H16.8828V0.399902Z" fill="white" stroke="white" stroke-width="0.8"/>
+
+            </mask>
+
+            <g mask="url(#mask0_5301_5119)">
+
+              <path d="M21.0127 8.02833C18.7644 8.02833 16.9297 6.31471 16.9297 4.21412C16.9297 2.11352 18.7644 0.399902 21.0127 0.399902C23.2611 0.399902 25.0958 2.11352 25.0958 4.21412C25.0958 6.31471 23.2611 8.02833 21.0127 8.02833ZM21.0127 1.80991C19.5929 1.80991 18.4389 2.88748 18.4389 4.21412C18.4389 5.54076 19.5929 6.61936 21.0127 6.61936C22.4326 6.61936 23.5866 5.54076 23.5866 4.21412C23.5866 2.88748 22.4326 1.80991 21.0127 1.80991Z" fill="#00BBA7" stroke="#00BBA7" stroke-width="0.8"/>
+
+            </g>
+
+            <mask id="mask1_5301_5119" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="16" y="35" width="10" height="10">
+
+              <path d="M16.8828 35.9927H25.3556V43.8208H16.8828V35.9927Z" fill="white" stroke="white" stroke-width="0.8"/>
+
+            </mask>
+
+            <g mask="url(#mask1_5301_5119)">
+
+              <path d="M21.0127 43.8208C18.7644 43.8208 16.9297 42.1072 16.9297 40.0066C16.9297 37.906 18.7644 36.1924 21.0127 36.1924C23.2611 36.1924 25.0958 37.906 25.0958 40.0066C25.0958 42.1072 23.2611 43.8208 21.0127 43.8208ZM21.0127 37.6024C19.5929 37.6024 18.4389 38.68 18.4389 40.0066C18.4389 41.3332 19.5929 42.4108 21.0127 42.4108C22.4326 42.4108 23.5866 41.3332 23.5866 40.0066C23.5866 38.68 22.4326 37.6024 21.0127 37.6024Z" fill="#00BBA7" stroke="#00BBA7" stroke-width="0.8"/>
+
+            </g>
+
+            <mask id="mask2_5301_5119" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="-1" y="26" width="11" height="10">
+
+              <path d="M0.382812 27.2974H8.69456V34.9381H0.382812V27.2974Z" fill="white" stroke="white" stroke-width="0.8"/>
+
+            </mask>
+
+            <g mask="url(#mask2_5301_5119)">
+
+              <path d="M4.42115 34.81C4.07584 34.81 3.7206 34.7647 3.37529 34.6813C2.33936 34.423 1.47222 33.7972 0.939358 32.9307C0.406497 32.0651 0.258664 31.0513 0.534472 30.0839C0.811383 29.1164 1.48215 28.3065 2.40886 27.8083C3.33558 27.3112 4.42116 27.1733 5.45709 27.4306C6.49192 27.6889 7.36016 28.3157 7.89302 29.1813C8.42588 30.0468 8.57372 31.0606 8.29681 32.0281C8.021 32.9955 7.35023 33.8065 6.42352 34.3036C5.81123 34.635 5.12171 34.81 4.42115 34.81ZM4.41123 28.5823C3.9578 28.5823 3.50327 28.6934 3.09948 28.9137C2.48829 29.2461 2.05362 29.7803 1.86607 30.4153C1.67852 31.0513 1.77781 31.7152 2.13305 32.2864C2.48829 32.8576 3.05977 33.2631 3.74046 33.4381C4.42116 33.613 5.13164 33.5204 5.74283 33.189C6.35402 32.8576 6.78759 32.3224 6.97514 31.6874C7.16268 31.0513 7.0645 30.3885 6.70926 29.8173C6.35402 29.2461 5.78254 28.8406 5.10185 28.6657C4.87458 28.6101 4.64732 28.5823 4.41123 28.5823Z" fill="#00BBA7" stroke="#00BBA7" stroke-width="0.8"/>
+
+            </g>
+
+            <mask id="mask3_5301_5119" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="-1" y="8" width="11" height="10">
+
+              <path d="M0.382812 9.38135H8.69456V17.0221H0.382812V9.38135Z" fill="white" stroke="white" stroke-width="0.8"/>
+
+            </mask>
+
+            <g mask="url(#mask3_5301_5119)">
+
+              <path d="M4.41318 16.9092C3.71262 16.9092 3.03193 16.7342 2.41081 16.4028C0.497808 15.3716 -0.163028 13.0775 0.941307 11.2805C1.47417 10.4149 2.34131 9.78816 3.37724 9.52984C4.41318 9.27254 5.49765 9.40119 6.42547 9.90755C7.35218 10.4057 8.02295 11.2157 8.29876 12.1831C8.57567 13.1506 8.43666 14.1643 7.89497 15.0299C7.36211 15.8965 6.49387 16.5222 5.45904 16.7805C5.11373 16.8732 4.75849 16.9092 4.41318 16.9092ZM2.135 11.9258C1.40466 13.1042 1.83823 14.6151 3.10143 15.2975C4.36353 15.9788 5.98087 15.5733 6.71121 14.3949C7.44044 13.2154 7.00687 11.7045 5.74478 11.0222C5.13359 10.6908 4.4231 10.6084 3.74241 10.7741C3.05179 10.9491 2.49024 11.3546 2.135 11.9258Z" fill="#00BBA7" stroke="#00BBA7" stroke-width="0.8"/>
+
+            </g>
+
+            <mask id="mask4_5301_5119" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="33" y="26" width="10" height="10">
+
+              <path d="M33.5391 27.2974H41.628V34.9381H33.5391V27.2974Z" fill="white" stroke="white" stroke-width="0.8"/>
+
+            </mask>
+
+            <g mask="url(#mask4_5301_5119)">
+
+              <path d="M37.5999 34.8101C36.9004 34.8101 36.2197 34.6351 35.5986 34.3037C34.6708 33.8066 34 32.9956 33.7242 32.0282C33.4484 31.0607 33.5863 30.0469 34.128 29.1814C34.6708 28.3158 35.5291 27.689 36.565 27.4307C37.5999 27.1734 38.6854 27.3021 39.6122 27.8084C40.54 28.3066 41.2107 29.1165 41.4865 30.084C41.7624 31.0514 41.6245 32.0652 41.0817 32.9308C40.5499 33.7973 39.6817 34.4231 38.6457 34.6814C38.3004 34.7648 37.9452 34.8101 37.5999 34.8101ZM37.6098 28.5824C37.3836 28.5824 37.1464 28.6102 36.9203 28.6658C36.2396 28.8407 35.667 29.2462 35.3118 29.8174C34.9565 30.3886 34.8683 31.0514 35.0459 31.6875C35.2334 32.3225 35.667 32.8577 36.2782 33.1891C36.8905 33.5205 37.5999 33.6039 38.2806 33.4382C38.9612 33.2632 39.5338 32.8577 39.8891 32.2865C40.2432 31.7153 40.3326 31.0514 40.1549 30.4154C39.9674 29.7804 39.5338 29.2462 38.9215 28.9138C38.5178 28.6935 38.0643 28.5824 37.6098 28.5824Z" fill="#00BBA7" stroke="#00BBA7" stroke-width="0.8"/>
+
+            </g>
+
+            <mask id="mask5_5301_5119" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="33" y="8" width="10" height="10">
+
+              <path d="M33.5391 9.38135H41.628V17.0221H33.5391V9.38135Z" fill="white" stroke="white" stroke-width="0.8"/>
+
+            </mask>
+
+            <g mask="url(#mask5_5301_5119)">
+
+              <path d="M37.6076 16.9096C37.2623 16.9096 36.9081 16.8643 36.5628 16.7809C35.5269 16.5226 34.6587 15.8969 34.1258 15.0303C33.594 14.1647 33.4462 13.151 33.722 12.1835C33.9978 11.2161 34.6686 10.4061 35.5964 9.90794C36.5231 9.41084 37.6076 9.27293 38.6435 9.53023C39.6795 9.78856 40.5477 10.4153 41.0795 11.2809C41.6123 12.1465 41.7602 13.1602 41.4843 14.1277C41.2085 15.0951 40.5378 15.9061 39.61 16.4032C38.9888 16.7439 38.2982 16.9096 37.6076 16.9096ZM37.5977 10.6912C37.1442 10.6912 36.6908 10.8023 36.2859 11.0226C35.6747 11.355 35.2412 11.8892 35.0536 12.5242C34.8661 13.1602 34.9642 13.824 35.3195 14.3953C35.6747 14.9665 36.2473 15.372 36.9269 15.5469C37.6076 15.7219 38.3181 15.6293 38.9293 15.2979C39.5416 14.9665 39.9751 14.4313 40.1627 13.7963C40.3502 13.1602 40.2509 12.4974 39.8957 11.9262C39.5416 11.355 38.969 10.9495 38.2883 10.7745C38.0522 10.719 37.8249 10.6912 37.5977 10.6912Z" fill="#00BBA7" stroke="#00BBA7" stroke-width="0.8"/>
+
+            </g>
+
+            <path d="M23.0034 33.3178H19.0185C18.6048 33.3178 18.2595 33.0049 18.2595 32.6086V31.0978C17.5192 30.9043 16.8198 30.6274 16.149 30.2775L15.005 31.3468C14.866 31.4755 14.6696 31.5496 14.4721 31.5496C14.2746 31.5496 14.0772 31.4755 13.9393 31.3468L11.1282 28.7203C10.9903 28.5917 10.9109 28.4074 10.9109 28.2232C10.9109 28.039 10.9903 27.8548 11.1282 27.7261L12.2723 26.6568C11.8972 26.031 11.6015 25.3672 11.3941 24.6859H9.76684C9.35312 24.6859 9.00781 24.372 9.00781 23.9757V20.2541C9.00781 19.8671 9.34319 19.545 9.76684 19.545H11.3853C11.5916 18.8534 11.8872 18.1998 12.2623 17.5731L11.1183 16.5048C10.8226 16.2279 10.8226 15.7761 11.1183 15.5003L13.9293 12.8748C14.0672 12.7451 14.2647 12.672 14.4622 12.672C14.6597 12.672 14.856 12.7451 14.995 12.8748L16.1391 13.9431C16.8099 13.5931 17.5192 13.3163 18.2496 13.1228V11.6027C18.2496 11.2157 18.585 10.8936 19.0086 10.8936H22.9935C23.4083 10.8936 23.7525 11.2064 23.7525 11.6027V13.1135C24.4928 13.307 25.1933 13.5839 25.8641 13.9338L27.0081 12.8655C27.146 12.7358 27.3435 12.6627 27.5399 12.6627C27.7374 12.6627 27.9348 12.7358 28.0728 12.8655L30.8838 15.491C31.0217 15.6196 31.1011 15.8039 31.1011 15.9881C31.1011 16.1723 31.0217 16.3565 30.8838 16.4862L29.7397 17.5545C30.1148 18.1813 30.4105 18.8441 30.6179 19.5265H32.2551C32.6688 19.5265 33.0141 19.8394 33.0141 20.2356V23.9572C33.0141 24.3442 32.6787 24.6673 32.2551 24.6673H30.6378C30.4304 25.3579 30.1347 26.0125 29.7596 26.6383L30.9036 27.7076C31.0415 27.8362 31.121 28.0205 31.121 28.2047C31.121 28.3889 31.0415 28.5732 30.9036 28.7018L28.0926 31.3283C27.9547 31.457 27.7572 31.5311 27.5597 31.5311C27.3634 31.5311 27.1659 31.457 27.028 31.3283L25.8839 30.259C25.2132 30.6089 24.5027 30.8858 23.7724 31.0793V32.6086C23.7624 32.9956 23.4182 33.3178 23.0034 33.3178ZM19.7787 31.8995H22.2444V30.5451C22.2444 30.2137 22.4904 29.9276 22.8357 29.8535C23.8121 29.6507 24.7388 29.2915 25.5772 28.7944C25.874 28.6195 26.2679 28.6565 26.5249 28.8871L27.5498 29.8442L29.2962 28.214L28.2702 27.2558C28.0143 27.016 27.9746 26.6568 28.172 26.3717C28.7137 25.5792 29.0988 24.7219 29.3062 23.81C29.3845 23.4879 29.6901 23.2573 30.0453 23.2573H31.495V20.954H30.0453C29.6901 20.954 29.3845 20.7234 29.3062 20.4013C29.0888 19.4894 28.7038 18.6228 28.172 17.8407C27.9845 17.5638 28.0242 17.1953 28.2702 16.9555L29.2962 15.9974L27.5498 14.3671L26.5249 15.3253C26.2778 15.5641 25.8839 15.6011 25.5772 15.4169C24.73 14.9105 23.8121 14.5513 22.8357 14.3578C22.4904 14.2837 22.2444 13.9987 22.2444 13.6662V12.3128H19.7787V13.6662C19.7787 13.9987 19.5315 14.2837 19.1862 14.3578C18.2099 14.5606 17.2831 14.9198 16.4447 15.4169C16.149 15.5919 15.7541 15.5558 15.4981 15.3253L14.4721 14.3671L12.7257 15.9974L13.7517 16.9555C14.0088 17.1953 14.0474 17.5545 13.851 17.8407C13.3082 18.6321 12.9232 19.4894 12.7158 20.4013C12.6374 20.7234 12.3318 20.954 11.9766 20.954H10.527V23.2573H11.9766C12.3318 23.2573 12.6374 23.4879 12.7158 23.81C12.9331 24.7219 13.3181 25.5885 13.851 26.3717C14.0374 26.6475 13.9988 27.016 13.7517 27.2558L12.7257 28.214L14.4721 29.8442L15.4981 28.8871C15.7541 28.6473 16.1391 28.6102 16.4447 28.7944C17.2931 29.3008 18.2099 29.66 19.1862 29.8535C19.5315 29.9276 19.7787 30.2137 19.7787 30.5451V31.8995Z" fill="#00BBA7" stroke="#00BBA7" stroke-width="0.8"/>
+
+            <path d="M21.0175 27.0627C18.0884 27.0627 15.7109 24.8427 15.7109 22.106C15.7109 19.3704 18.0884 17.1494 21.0175 17.1494C23.9466 17.1494 26.324 19.3704 26.324 22.106C26.324 24.8427 23.9466 27.0627 21.0175 27.0627ZM21.0175 18.5687C18.9269 18.5687 17.2301 20.1526 17.2301 22.106C17.2301 24.0595 18.9269 25.6444 21.0175 25.6444C23.1081 25.6444 24.8049 24.0595 24.8049 22.106C24.8049 20.1526 23.1081 18.5687 21.0175 18.5687Z" fill="#00BBA7" stroke="#00BBA7" stroke-width="0.8"/>
+
+            <path d="M21.009 12.3131C20.5953 12.3131 20.25 11.9992 20.25 11.603V7.31947C20.25 6.93249 20.5854 6.61035 21.009 6.61035C21.4238 6.61035 21.7691 6.92323 21.7691 7.31947V11.603C21.7691 11.99 21.4238 12.3131 21.009 12.3131Z" fill="#00BBA7" stroke="#00BBA7" stroke-width="0.8"/>
+
+            <path d="M21.009 37.6022C20.5953 37.6022 20.25 37.2883 20.25 36.8921V32.6085C20.25 32.2216 20.5854 31.8994 21.009 31.8994C21.4338 31.8994 21.7691 32.2123 21.7691 32.6085V36.8921C21.7691 37.279 21.4238 37.6022 21.009 37.6022Z" fill="#00BBA7" stroke="#00BBA7" stroke-width="0.8"/>
+
+          </svg>
+
+        </span>
+
+        <span class="hcw-tab-label">Technology Integration</span>
+
+      </button>
+
+
+
+    </div>
+
+
+
+    <!-- ================= CONTENT PANELS ================= -->
+
+    <div class="hcw-tab-content">
+
+
+
+      <div class="hcw-content-panel is-active" data-hcw-panel="0">
+
+        <p class="hcw-content-text">Enhance efficiency with streamlined processes and workflows, reducing bottlenecks and improving overall practice productivity.</p>
+
+        <div class="hcw-content-image">
+
+          <img decoding="async" src="/portfolio/healthcare/wp-content/uploads/2026/07/ig_0e368ca52d14807e016a4def7cd558819491b9704f951ad14a-1.png" alt="Online doctor consultation">
+
+        </div>
+
+      </div>
+
+
+
+      <div class="hcw-content-panel" data-hcw-panel="1">
+
+        <p class="hcw-content-text">Get personalized health tips and expert advice to help you make informed decisions about your wellbeing every day.</p>
+
+        <div class="hcw-content-image">
+
+          <img decoding="async" src="/portfolio/healthcare/wp-content/uploads/2026/07/ig_0e368ca52d14807e016a4def7cd558819491b9704f951ad14a-1.png" alt="Health tips and advice">
+
+        </div>
+
+      </div>
+
+
+
+      <div class="hcw-content-panel" data-hcw-panel="2">
+
+        <p class="hcw-content-text">Book lab tests from the comfort of your home, with certified professionals collecting samples at a time that suits you.</p>
+
+        <div class="hcw-content-image">
+
+          <img decoding="async" src="/portfolio/healthcare/wp-content/uploads/2026/07/ig_0e368ca52d14807e016a4def7cd558819491b9704f951ad14a-1.png" alt="Lab test at home">
+
+        </div>
+
+      </div>
+
+
+
+      <div class="hcw-content-panel" data-hcw-panel="3">
+
+        <p class="hcw-content-text">Never miss a dose with smart medicine reminders that keep treatment on track and health goals in check.</p>
+
+        <div class="hcw-content-image">
+
+          <img decoding="async" src="/portfolio/healthcare/wp-content/uploads/2026/07/ig_0e368ca52d14807e016a4def7cd558819491b9704f951ad14a-1.png" alt="Medicine reminders">
+
+        </div>
+
+      </div>
+
+
+
+      <div class="hcw-content-panel" data-hcw-panel="4">
+
+        <p class="hcw-content-text">Seamlessly integrate with existing healthcare systems and devices for a connected, efficient care experience.</p>
+
+        <div class="hcw-content-image">
+
+          <img decoding="async" src="/portfolio/healthcare/wp-content/uploads/2026/07/ig_0e368ca52d14807e016a4def7cd558819491b9704f951ad14a-1.png" alt="Technology integration">
+
+        </div>
+
+      </div>
+
+
+
+    </div>
+
+  </div>
+
+</div>
+
+
+
+<script>
+
+  (function () {
+
+    function initHcwTabs(widget) {
+
+      if (widget.getAttribute('data-hcw-ready') === 'true') { return; }
+
+      widget.setAttribute('data-hcw-ready', 'true');
+
+
+
+      var list = widget.querySelector('.hcw-tabs-list');
+
+      if (!list) { return; }
+
+
+
+      // Event delegation on the list itself — works even if buttons
+
+      // get re-rendered by the page builder after this script runs.
+
+      list.addEventListener('click', function (e) {
+
+        var tab = e.target.closest('.hcw-tab-item');
+
+        if (!tab || !list.contains(tab)) { return; }
+
+
+
+        var target = tab.getAttribute('data-hcw-tab');
+
+        var tabs = widget.querySelectorAll('.hcw-tab-item');
+
+        var panels = widget.querySelectorAll('.hcw-content-panel');
+
+
+
+        tabs.forEach(function (t) {
+
+          t.classList.remove('is-active');
+
+          t.setAttribute('aria-selected', 'false');
+
+        });
+
+        panels.forEach(function (p) { p.classList.remove('is-active'); });
+
+
+
+        tab.classList.add('is-active');
+
+        tab.setAttribute('aria-selected', 'true');
+
+
+
+        var activePanel = widget.querySelector('.hcw-content-panel[data-hcw-panel="' + target + '"]');
+
+        if (activePanel) { activePanel.classList.add('is-active'); }
+
+
+
+        // On phone, keep the active tab in view when scrolling horizontally
+
+        if (window.innerWidth <= 600 && tab.scrollIntoView) {
+
+          tab.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+
+        }
+
+      });
+
+    }
+
+
+
+    function initAll() {
+
+      var widgets = document.querySelectorAll('.hcw-tabs-widget');
+
+      widgets.forEach(initHcwTabs);
+
+    }
+
+
+
+    if (document.readyState === 'loading') {
+
+      document.addEventListener('DOMContentLoaded', initAll);
+
+    } else {
+
+      initAll();
+
+    }
+
+
+
+    // Divi's Visual Builder can re-render modules after load — this
+
+    // catches that case and (re)binds any widget that isn't wired up yet.
+
+    window.addEventListener('load', initAll);
+
+  })();
+
 </script>				</div>
 					</div>
 				</div>
@@ -1270,7 +2018,7 @@ practice down.</h2>				</div>
 <script id="elementor-frontend-modules-js" src="/portfolio/healthcare/wp-content/plugins/elementor/assets/js/frontend-modules.min.js"></script>
 <script id="jquery-ui-core-js" src="/portfolio/healthcare/wp-includes/js/jquery/ui/core.min.js"></script>
 <script id="elementor-frontend-js-before">
-var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false,"isScriptDebug":false},"i18n":{"shareOnFacebook":"Share on Facebook","shareOnX":"Share on X","pinIt":"Pin it","download":"Download","downloadImage":"Download image","fullscreen":"Fullscreen","zoom":"Zoom","share":"Share","playVideo":"Play Video","previous":"Previous","next":"Next","close":"Close","a11yCarouselPrevSlideMessage":"Previous slide","a11yCarouselNextSlideMessage":"Next slide","a11yCarouselFirstSlideMessage":"This is the first slide","a11yCarouselLastSlideMessage":"This is the last slide","a11yCarouselPaginationBulletMessage":"Go to slide"},"is_rtl":false,"breakpoints":{"xs":0,"sm":480,"md":768,"lg":1025,"xl":1440,"xxl":1600},"responsive":{"breakpoints":{"mobile":{"label":"Mobile Portrait","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Mobile Landscape","value":880,"default_value":880,"direction":"max","is_enabled":false},"tablet":{"label":"Tablet Portrait","value":1024,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablet Landscape","value":1200,"default_value":1200,"direction":"max","is_enabled":false},"laptop":{"label":"Laptop","value":1366,"default_value":1366,"direction":"max","is_enabled":false},"widescreen":{"label":"Widescreen","value":2400,"default_value":2400,"direction":"min","is_enabled":false}},"hasCustomBreakpoints":false},"version":"4.4.4","is_static":false,"experimentalFeatures":{"e_font_icon_svg":true,"additional_custom_breakpoints":true,"container":true,"e_optimized_markup":true,"theme_builder_v2":true,"hello-theme-header-footer":true,"e_mcp_revision_snapshots":true,"nested-elements":true,"import-export-customization":true,"e_pro_atomic_form":true,"mega-menu":true,"e_pro_variables":true,"e_pro_interactions":true},"urls":{"assets":"https:\/\/khanzafeermalik.github.io\/portfolio\/healthcare\/wp-content\/plugins\/elementor\/assets\/","ajaxurl":"https:\/\/healthcare.hummingflow.digital\/wp-admin\/admin-ajax.php","uploadUrl":"https:\/\/khanzafeermalik.github.io\/portfolio\/healthcare\/wp-content\/uploads"},"nonces":{"floatingButtonsClickTracking":"c1d8aa6d1e","atomicFormsSendForm":"ae6af95806"},"swiperClass":"swiper","settings":{"page":[],"editorPreferences":[]},"kit":{"active_breakpoints":["viewport_mobile","viewport_tablet"],"global_image_lightbox":"yes","lightbox_enable_counter":"yes","lightbox_enable_fullscreen":"yes","lightbox_enable_zoom":"yes","lightbox_enable_share":"yes","lightbox_title_src":"title","lightbox_description_src":"description","hello_header_logo_type":"title","hello_header_menu_layout":"horizontal","hello_footer_logo_type":"logo"},"post":{"id":11,"title":"Health%20Care","excerpt":"","featuredImage":false}};
+var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false,"isScriptDebug":false},"i18n":{"shareOnFacebook":"Share on Facebook","shareOnX":"Share on X","pinIt":"Pin it","download":"Download","downloadImage":"Download image","fullscreen":"Fullscreen","zoom":"Zoom","share":"Share","playVideo":"Play Video","previous":"Previous","next":"Next","close":"Close","a11yCarouselPrevSlideMessage":"Previous slide","a11yCarouselNextSlideMessage":"Next slide","a11yCarouselFirstSlideMessage":"This is the first slide","a11yCarouselLastSlideMessage":"This is the last slide","a11yCarouselPaginationBulletMessage":"Go to slide"},"is_rtl":false,"breakpoints":{"xs":0,"sm":480,"md":768,"lg":1025,"xl":1440,"xxl":1600},"responsive":{"breakpoints":{"mobile":{"label":"Mobile Portrait","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Mobile Landscape","value":880,"default_value":880,"direction":"max","is_enabled":false},"tablet":{"label":"Tablet Portrait","value":1024,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablet Landscape","value":1200,"default_value":1200,"direction":"max","is_enabled":false},"laptop":{"label":"Laptop","value":1366,"default_value":1366,"direction":"max","is_enabled":false},"widescreen":{"label":"Widescreen","value":2400,"default_value":2400,"direction":"min","is_enabled":false}},"hasCustomBreakpoints":false},"version":"4.4.4","is_static":false,"experimentalFeatures":{"e_font_icon_svg":true,"additional_custom_breakpoints":true,"container":true,"e_optimized_markup":true,"theme_builder_v2":true,"hello-theme-header-footer":true,"e_mcp_revision_snapshots":true,"nested-elements":true,"import-export-customization":true,"e_pro_atomic_form":true,"mega-menu":true,"e_pro_variables":true,"e_pro_interactions":true},"urls":{"assets":"https:\/\/khanzafeermalik.github.io\/portfolio\/healthcare\/wp-content\/plugins\/elementor\/assets\/","ajaxurl":"https:\/\/khanzafeermalik.github.io\/portfolio\/healthcare\/wp-admin\/admin-ajax.php","uploadUrl":"https:\/\/khanzafeermalik.github.io\/portfolio\/healthcare\/wp-content\/uploads"},"nonces":{"floatingButtonsClickTracking":"c1d8aa6d1e","atomicFormsSendForm":"ae6af95806"},"swiperClass":"swiper","settings":{"page":[],"editorPreferences":[]},"kit":{"active_breakpoints":["viewport_mobile","viewport_tablet"],"global_image_lightbox":"yes","lightbox_enable_counter":"yes","lightbox_enable_fullscreen":"yes","lightbox_enable_zoom":"yes","lightbox_enable_share":"yes","lightbox_title_src":"title","lightbox_description_src":"description","hello_header_logo_type":"title","hello_header_menu_layout":"horizontal","hello_footer_logo_type":"logo"},"post":{"id":11,"title":"Health%20Care","excerpt":"","featuredImage":false}};
 //# sourceURL=elementor-frontend-js-before
 </script>
 <script id="elementor-frontend-js" src="/portfolio/healthcare/wp-content/plugins/elementor/assets/js/frontend.min.js"></script>
@@ -1283,7 +2031,7 @@ wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
 //# sourceURL=wp-i18n-js-after
 </script>
 <script id="elementor-pro-frontend-js-before">
-var ElementorProFrontendConfig = {"ajaxurl":"https:\/\/healthcare.hummingflow.digital\/wp-admin\/admin-ajax.php","nonce":"894f3bfe1c","urls":{"assets":"https:\/\/khanzafeermalik.github.io\/portfolio\/healthcare\/wp-content\/plugins\/elementor-pro\/assets\/","rest":"https:\/\/healthcare.hummingflow.digital\/wp-json\/"},"settings":{"lazy_load_background_images":true},"popup":{"hasPopUps":false},"shareButtonsNetworks":{"facebook":{"title":"Facebook","has_counter":true},"twitter":{"title":"Twitter"},"linkedin":{"title":"LinkedIn","has_counter":true},"pinterest":{"title":"Pinterest","has_counter":true},"reddit":{"title":"Reddit","has_counter":true},"vk":{"title":"VK","has_counter":true},"odnoklassniki":{"title":"OK","has_counter":true},"tumblr":{"title":"Tumblr"},"digg":{"title":"Digg"},"skype":{"title":"Skype"},"stumbleupon":{"title":"StumbleUpon","has_counter":true},"mix":{"title":"Mix"},"telegram":{"title":"Telegram"},"pocket":{"title":"Pocket","has_counter":true},"xing":{"title":"XING","has_counter":true},"whatsapp":{"title":"WhatsApp"},"email":{"title":"Email"},"print":{"title":"Print"},"x-twitter":{"title":"X"},"threads":{"title":"Threads"}},"facebook_sdk":{"lang":"en_US","app_id":""},"lottie":{"defaultAnimationUrl":"https:\/\/khanzafeermalik.github.io\/portfolio\/healthcare\/wp-content\/plugins\/elementor-pro\/modules\/lottie\/assets\/animations\/default.json"}};
+var ElementorProFrontendConfig = {"ajaxurl":"https:\/\/khanzafeermalik.github.io\/portfolio\/healthcare\/wp-admin\/admin-ajax.php","nonce":"894f3bfe1c","urls":{"assets":"https:\/\/khanzafeermalik.github.io\/portfolio\/healthcare\/wp-content\/plugins\/elementor-pro\/assets\/","rest":"https:\/\/khanzafeermalik.github.io\/portfolio\/healthcare\/wp-json\/"},"settings":{"lazy_load_background_images":true},"popup":{"hasPopUps":false},"shareButtonsNetworks":{"facebook":{"title":"Facebook","has_counter":true},"twitter":{"title":"Twitter"},"linkedin":{"title":"LinkedIn","has_counter":true},"pinterest":{"title":"Pinterest","has_counter":true},"reddit":{"title":"Reddit","has_counter":true},"vk":{"title":"VK","has_counter":true},"odnoklassniki":{"title":"OK","has_counter":true},"tumblr":{"title":"Tumblr"},"digg":{"title":"Digg"},"skype":{"title":"Skype"},"stumbleupon":{"title":"StumbleUpon","has_counter":true},"mix":{"title":"Mix"},"telegram":{"title":"Telegram"},"pocket":{"title":"Pocket","has_counter":true},"xing":{"title":"XING","has_counter":true},"whatsapp":{"title":"WhatsApp"},"email":{"title":"Email"},"print":{"title":"Print"},"x-twitter":{"title":"X"},"threads":{"title":"Threads"}},"facebook_sdk":{"lang":"en_US","app_id":""},"lottie":{"defaultAnimationUrl":"https:\/\/khanzafeermalik.github.io\/portfolio\/healthcare\/wp-content\/plugins\/elementor-pro\/modules\/lottie\/assets\/animations\/default.json"}};
 //# sourceURL=elementor-pro-frontend-js-before
 </script>
 <script id="elementor-pro-frontend-js" src="/portfolio/healthcare/wp-content/plugins/elementor-pro/assets/js/frontend.min.js"></script>
