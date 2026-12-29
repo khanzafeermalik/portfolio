@@ -90,48 +90,90 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 					}
 				}
 			</style>
-			<script type="rocketlazyloadscript">document.addEventListener('DOMContentLoaded', function(){
-  var bars = document.querySelectorAll('[data-bar]');
-  if(!bars.length) return;
-
-  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-  function clamp(v, min, max){ return Math.max(min, Math.min(max, v)); }
-  function ease(t){ return t < 0.5 ? 4*t*t*t : 1 - Math.pow(-2*t+2, 3)/2; }
-
-  var ticking = false;
-  var fadeDistance = window.innerHeight * 0.6; // how much scrolling = fully faded
-
-  function update(){
-    var scrollY = window.scrollY || window.pageYOffset;
-    var progress = 1 - clamp(scrollY / fadeDistance, 0, 1);
-    progress = ease(progress);
-
-    bars.forEach(function(bar){
-      bar.style.transform = 'scaleX(' + progress + ')';
-    });
-
-    ticking = false;
-  }
-
-  function onScroll(){
-    if(!ticking){
-      requestAnimationFrame(update);
-      ticking = true;
-    }
-  }
-
-  if(reduceMotion){
-    bars.forEach(function(bar){ bar.style.transform = 'scaleX(1)'; });
-  } else {
-    window.addEventListener('scroll', onScroll, { passive:true });
-    window.addEventListener('resize', function(){
-      fadeDistance = window.innerHeight * 0.6;
-      update();
-    });
-    update();
-  }
-});
+			<script type="rocketlazyloadscript">document.addEventListener('DOMContentLoaded', function(){
+
+  var bars = document.querySelectorAll('[data-bar]');
+
+  if(!bars.length) return;
+
+
+
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+
+
+  function clamp(v, min, max){ return Math.max(min, Math.min(max, v)); }
+
+  function ease(t){ return t < 0.5 ? 4*t*t*t : 1 - Math.pow(-2*t+2, 3)/2; }
+
+
+
+  var ticking = false;
+
+  var fadeDistance = window.innerHeight * 0.6; // how much scrolling = fully faded
+
+
+
+  function update(){
+
+    var scrollY = window.scrollY || window.pageYOffset;
+
+    var progress = 1 - clamp(scrollY / fadeDistance, 0, 1);
+
+    progress = ease(progress);
+
+
+
+    bars.forEach(function(bar){
+
+      bar.style.transform = 'scaleX(' + progress + ')';
+
+    });
+
+
+
+    ticking = false;
+
+  }
+
+
+
+  function onScroll(){
+
+    if(!ticking){
+
+      requestAnimationFrame(update);
+
+      ticking = true;
+
+    }
+
+  }
+
+
+
+  if(reduceMotion){
+
+    bars.forEach(function(bar){ bar.style.transform = 'scaleX(1)'; });
+
+  } else {
+
+    window.addEventListener('scroll', onScroll, { passive:true });
+
+    window.addEventListener('resize', function(){
+
+      fadeDistance = window.innerHeight * 0.6;
+
+      update();
+
+    });
+
+    update();
+
+  }
+
+});
+
 </script><link rel="icon" href="/portfolio/dental/wp-content/uploads/2026/09/cropped-Untitled-design-16-32x32.webp" sizes="32x32" />
 <link rel="icon" href="/portfolio/dental/wp-content/uploads/2026/09/cropped-Untitled-design-16-192x192.webp" sizes="192x192" />
 <link rel="apple-touch-icon" href="/portfolio/dental/wp-content/uploads/2026/09/cropped-Untitled-design-16-180x180.webp" />
@@ -237,111 +279,216 @@ box-sizing:border-box;
 				<div class="elementor-element elementor-element-f7c1a67 elementor-widget elementor-widget-text-editor" data-id="f7c1a67" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
 									<p>Thoughtful treatment, modern technology, and a team<br />that really listens.</p>								</div>
 				<div class="elementor-element elementor-element-49f8f95 elementor-widget elementor-widget-html" data-id="49f8f95" data-element_type="widget" data-e-type="widget" data-widget_type="html.default">
-					<!-- Request a Visit Button -->
-<style>
-  .pax-reqvisit-btn {
-    display: inline-flex;
-    align-items: center;
-    gap: 14px;
-    padding: 10px 10px 10px 24px;
-    background: #D7FF38;
-    border-radius: 50px;
-    border: none;
-    cursor: pointer;
-    text-decoration: none;
-    position: relative;
-    overflow: hidden;
-    transition: background 0.4s ease;
-  }
-  .pax-reqvisit-btn::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    background: #905AFF;
-    border-radius: 50px;
-    transform: scaleX(0);
-    transform-origin: left center;
-    transition: transform 0.45s cubic-bezier(0.4, 0, 0.2, 1);
-    z-index: 0;
-  }
-  .pax-reqvisit-btn:hover::before {
-    transform: scaleX(1);
-  }
-  .pax-reqvisit-btn__text {
-    font-size: 15px;
-    font-weight: 600;
-    color: #000;
-    letter-spacing: 0.01em;
-    position: relative;
-    z-index: 1;
-    white-space: nowrap;
-    transition: color 0.3s ease;
-  }
-  .pax-reqvisit-btn__icon {
-    width: 38px;
-    height: 38px;
-    border-radius: 50%;
-    background: #241C19;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    position: relative;
-    z-index: 1;
-    flex-shrink: 0;
-    transition: background 0.4s ease;
-    overflow: hidden;
-  }
-  .pax-reqvisit-btn__icon::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    border-radius: 50%;
-    background: #ffffff;
-    transform: scale(0);
-    transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-    z-index: 0;
-  }
-  .pax-reqvisit-btn:hover .pax-reqvisit-btn__icon::before {
-    transform: scale(1);
-  }
-  .pax-reqvisit-btn__arrow-default,
-  .pax-reqvisit-btn__arrow-hover {
-    position: absolute;
-    z-index: 1;
-    transition: opacity 0.3s ease, transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
-  }
-  .pax-reqvisit-btn__arrow-default {
-    opacity: 1;
-    transform: translate(0, 0);
-  }
-  .pax-reqvisit-btn__arrow-hover {
-    opacity: 0;
-    transform: translate(-6px, 6px);
-  }
-  .pax-reqvisit-btn:hover .pax-reqvisit-btn__arrow-default {
-    opacity: 0;
-    transform: translate(6px, -6px);
-  }
-  .pax-reqvisit-btn:hover .pax-reqvisit-btn__arrow-hover {
-    opacity: 1;
-    transform: translate(0, 0);
-  }
-  .pax-reqvisit-btn:hover .pax-reqvisit-btn__icon {
-    background: transparent;
-  }
-</style>
-<a href="#" class="pax-reqvisit-btn" aria-label="Request a visit">
-  <span class="pax-reqvisit-btn__text">Request a visit</span>
-  <span class="pax-reqvisit-btn__icon" aria-hidden="true">
-    <svg class="pax-reqvisit-btn__arrow-default" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-      <line x1="7" y1="17" x2="17" y2="7"></line>
-      <polyline points="7 7 17 7 17 17"></polyline>
-    </svg>
-    <svg class="pax-reqvisit-btn__arrow-hover" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#B9A3E6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-      <line x1="7" y1="17" x2="17" y2="7"></line>
-      <polyline points="7 7 17 7 17 17"></polyline>
-    </svg>
-  </span>
+					<!-- Request a Visit Button -->
+
+<style>
+
+  .pax-reqvisit-btn {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    padding: 10px 10px 10px 24px;
+
+    background: #D7FF38;
+
+    border-radius: 50px;
+
+    border: none;
+
+    cursor: pointer;
+
+    text-decoration: none;
+
+    position: relative;
+
+    overflow: hidden;
+
+    transition: background 0.4s ease;
+
+  }
+
+  .pax-reqvisit-btn::before {
+
+    content: '';
+
+    position: absolute;
+
+    inset: 0;
+
+    background: #905AFF;
+
+    border-radius: 50px;
+
+    transform: scaleX(0);
+
+    transform-origin: left center;
+
+    transition: transform 0.45s cubic-bezier(0.4, 0, 0.2, 1);
+
+    z-index: 0;
+
+  }
+
+  .pax-reqvisit-btn:hover::before {
+
+    transform: scaleX(1);
+
+  }
+
+  .pax-reqvisit-btn__text {
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    color: #000;
+
+    letter-spacing: 0.01em;
+
+    position: relative;
+
+    z-index: 1;
+
+    white-space: nowrap;
+
+    transition: color 0.3s ease;
+
+  }
+
+  .pax-reqvisit-btn__icon {
+
+    width: 38px;
+
+    height: 38px;
+
+    border-radius: 50%;
+
+    background: #241C19;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    position: relative;
+
+    z-index: 1;
+
+    flex-shrink: 0;
+
+    transition: background 0.4s ease;
+
+    overflow: hidden;
+
+  }
+
+  .pax-reqvisit-btn__icon::before {
+
+    content: '';
+
+    position: absolute;
+
+    inset: 0;
+
+    border-radius: 50%;
+
+    background: #ffffff;
+
+    transform: scale(0);
+
+    transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+
+    z-index: 0;
+
+  }
+
+  .pax-reqvisit-btn:hover .pax-reqvisit-btn__icon::before {
+
+    transform: scale(1);
+
+  }
+
+  .pax-reqvisit-btn__arrow-default,
+
+  .pax-reqvisit-btn__arrow-hover {
+
+    position: absolute;
+
+    z-index: 1;
+
+    transition: opacity 0.3s ease, transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+
+  }
+
+  .pax-reqvisit-btn__arrow-default {
+
+    opacity: 1;
+
+    transform: translate(0, 0);
+
+  }
+
+  .pax-reqvisit-btn__arrow-hover {
+
+    opacity: 0;
+
+    transform: translate(-6px, 6px);
+
+  }
+
+  .pax-reqvisit-btn:hover .pax-reqvisit-btn__arrow-default {
+
+    opacity: 0;
+
+    transform: translate(6px, -6px);
+
+  }
+
+  .pax-reqvisit-btn:hover .pax-reqvisit-btn__arrow-hover {
+
+    opacity: 1;
+
+    transform: translate(0, 0);
+
+  }
+
+  .pax-reqvisit-btn:hover .pax-reqvisit-btn__icon {
+
+    background: transparent;
+
+  }
+
+</style>
+
+<a href="#" class="pax-reqvisit-btn" aria-label="Request a visit">
+
+  <span class="pax-reqvisit-btn__text">Request a visit</span>
+
+  <span class="pax-reqvisit-btn__icon" aria-hidden="true">
+
+    <svg class="pax-reqvisit-btn__arrow-default" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+
+      <line x1="7" y1="17" x2="17" y2="7"></line>
+
+      <polyline points="7 7 17 7 17 17"></polyline>
+
+    </svg>
+
+    <svg class="pax-reqvisit-btn__arrow-hover" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#B9A3E6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+
+      <line x1="7" y1="17" x2="17" y2="7"></line>
+
+      <polyline points="7 7 17 7 17 17"></polyline>
+
+    </svg>
+
+  </span>
+
 </a>				</div>
 				</div>
 					</div>
@@ -364,121 +511,236 @@ box-sizing:border-box;
 		<div class="elementor-element elementor-element-1870c66 e-con-full e-flex e-con e-child" data-id="1870c66" data-element_type="container" data-e-type="container">
 		<div class="elementor-element elementor-element-b3cc7d6 e-con-full e-flex e-con e-child" data-id="b3cc7d6" data-element_type="container" data-e-type="container">
 				<div class="elementor-element elementor-element-6dfc3f0 elementor-invisible elementor-widget elementor-widget-html" data-id="6dfc3f0" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;fadeIn&quot;}" data-widget_type="html.default">
-					<style>
-#heading-wrap .row{
-  display:block;
-  margin:0;
-}
-#heading-wrap .line{
-  position:relative;
-  display:inline-block;
-  line-height:1.04;
-  white-space:nowrap;
-}
-#heading-wrap .line .text{
-  position:relative;
-  z-index:1;
-  color: #fff;
-  font-size: 75px;
-  font-weight: 600px;
-}
-/* Mobile */
-@media (max-width: 767px) {
-  #heading-wrap .line .text {
-    font-size: 30px;
-    line-height: 1em !important;
-    font-weight: 600;
-  }
-  
-}
-@media (max-width: 767px){
-  #heading-wrap .row{
-    font-size:36px;
-    line-height:1.2em  /* was 1 — lower this to tighten spacing further */
-  }
-}
-#heading-wrap .row.is-lime .text{ color:#D7FF38; }
-
-#heading-wrap .highlight{
-  position:absolute;
-  left:0;
-  bottom:8%;
-  height:20%;
-  width:0%;
-  z-index:0;
-  pointer-events:none;
-}
-#heading-wrap .highlight.is-lime{ background:#D7FF38; }
-#heading-wrap .highlight.is-purple{ background:#AEA5F4; }
-</style>
-
-<div id="heading-wrap">
-  <h1 class="row is-white">
-    <span class="line">
-      <span class="highlight is-lime" data-hl></span>
-      <span class="text">State-of-the-art care.</span>
-    </span>
-  </h1>
-  <h1 class="row is-lime">
-    <span class="line">
-      <span class="text">Old-fashioned</span>
-    </span>
-  </h1>
-  <h1 class="row is-lime">
-    <span class="line">
-      <span class="highlight is-purple" data-hl></span>
-      <span class="text">kindness.</span>
-    </span>
-  </h1>
-</div>
-
-<script type="rocketlazyloadscript">
-(function(){
-  const hero = document.getElementById('heading-wrap');
-  if(!hero) return;
-  const bars = Array.from(hero.querySelectorAll('[data-hl]'));
-
-  let triggerY = 0;
-  let scrollDistance = 1;
-  let armed = false;
-
-  function recalc(){
-    const rect = hero.getBoundingClientRect();
-    const scrollY = window.scrollY || window.pageYOffset;
-    triggerY = rect.top + scrollY - window.innerHeight * 0.75;
-    scrollDistance = Math.max(200, window.innerHeight * 0.6);
-  }
-
-  function update(){
-    if (!armed) return;
-    const scrollY = window.scrollY || window.pageYOffset;
-    const progress = Math.min(1, Math.max(0, (scrollY - triggerY) / scrollDistance));
-    const pct = (progress * 100).toFixed(2) + '%';
-    bars.forEach(bar => bar.style.width = pct);
-  }
-
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting && !armed) {
-        armed = true;
-        recalc();
-        update();
-      }
-    });
-  }, { threshold: 0 });
-  observer.observe(hero);
-
-  let ticking = false;
-  function onScroll(){
-    if (!ticking){
-      requestAnimationFrame(() => { update(); ticking = false; });
-      ticking = true;
-    }
-  }
-
-  window.addEventListener('scroll', onScroll, { passive: true });
-  window.addEventListener('resize', () => { if (armed) recalc(); update(); });
-})();
+					<style>
+
+#heading-wrap .row{
+
+  display:block;
+
+  margin:0;
+
+}
+
+#heading-wrap .line{
+
+  position:relative;
+
+  display:inline-block;
+
+  line-height:1.04;
+
+  white-space:nowrap;
+
+}
+
+#heading-wrap .line .text{
+
+  position:relative;
+
+  z-index:1;
+
+  color: #fff;
+
+  font-size: 75px;
+
+  font-weight: 600px;
+
+}
+
+/* Mobile */
+
+@media (max-width: 767px) {
+
+  #heading-wrap .line .text {
+
+    font-size: 30px;
+
+    line-height: 1em !important;
+
+    font-weight: 600;
+
+  }
+
+  
+
+}
+
+@media (max-width: 767px){
+
+  #heading-wrap .row{
+
+    font-size:36px;
+
+    line-height:1.2em  /* was 1 — lower this to tighten spacing further */
+
+  }
+
+}
+
+#heading-wrap .row.is-lime .text{ color:#D7FF38; }
+
+
+
+#heading-wrap .highlight{
+
+  position:absolute;
+
+  left:0;
+
+  bottom:8%;
+
+  height:20%;
+
+  width:0%;
+
+  z-index:0;
+
+  pointer-events:none;
+
+}
+
+#heading-wrap .highlight.is-lime{ background:#D7FF38; }
+
+#heading-wrap .highlight.is-purple{ background:#AEA5F4; }
+
+</style>
+
+
+
+<div id="heading-wrap">
+
+  <h1 class="row is-white">
+
+    <span class="line">
+
+      <span class="highlight is-lime" data-hl></span>
+
+      <span class="text">State-of-the-art care.</span>
+
+    </span>
+
+  </h1>
+
+  <h1 class="row is-lime">
+
+    <span class="line">
+
+      <span class="text">Old-fashioned</span>
+
+    </span>
+
+  </h1>
+
+  <h1 class="row is-lime">
+
+    <span class="line">
+
+      <span class="highlight is-purple" data-hl></span>
+
+      <span class="text">kindness.</span>
+
+    </span>
+
+  </h1>
+
+</div>
+
+
+
+<script type="rocketlazyloadscript">
+
+(function(){
+
+  const hero = document.getElementById('heading-wrap');
+
+  if(!hero) return;
+
+  const bars = Array.from(hero.querySelectorAll('[data-hl]'));
+
+
+
+  let triggerY = 0;
+
+  let scrollDistance = 1;
+
+  let armed = false;
+
+
+
+  function recalc(){
+
+    const rect = hero.getBoundingClientRect();
+
+    const scrollY = window.scrollY || window.pageYOffset;
+
+    triggerY = rect.top + scrollY - window.innerHeight * 0.75;
+
+    scrollDistance = Math.max(200, window.innerHeight * 0.6);
+
+  }
+
+
+
+  function update(){
+
+    if (!armed) return;
+
+    const scrollY = window.scrollY || window.pageYOffset;
+
+    const progress = Math.min(1, Math.max(0, (scrollY - triggerY) / scrollDistance));
+
+    const pct = (progress * 100).toFixed(2) + '%';
+
+    bars.forEach(bar => bar.style.width = pct);
+
+  }
+
+
+
+  const observer = new IntersectionObserver((entries) => {
+
+    entries.forEach(entry => {
+
+      if (entry.isIntersecting && !armed) {
+
+        armed = true;
+
+        recalc();
+
+        update();
+
+      }
+
+    });
+
+  }, { threshold: 0 });
+
+  observer.observe(hero);
+
+
+
+  let ticking = false;
+
+  function onScroll(){
+
+    if (!ticking){
+
+      requestAnimationFrame(() => { update(); ticking = false; });
+
+      ticking = true;
+
+    }
+
+  }
+
+
+
+  window.addEventListener('scroll', onScroll, { passive: true });
+
+  window.addEventListener('resize', () => { if (armed) recalc(); update(); });
+
+})();
+
 </script>				</div>
 				<div class="elementor-element elementor-element-0f9114d elementor-widget__width-initial srv-scroll-badge elementor-hidden-mobile elementor-widget elementor-widget-image" data-id="0f9114d" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
 															<img fetchpriority="high" decoding="async" width="311" height="312" src="/portfolio/dental/wp-content/uploads/2026/06/Group-1321321200.png" class="attachment-large size-large wp-image-35" alt="" srcset="/portfolio/dental/wp-content/uploads/2026/06/Group-1321321200.png 311w, /portfolio/dental/wp-content/uploads/2026/06/Group-1321321200-300x300.png 300w, /portfolio/dental/wp-content/uploads/2026/06/Group-1321321200-150x150.png 150w" sizes="(max-width: 311px) 100vw, 311px" />															</div>
@@ -510,535 +772,1062 @@ box-sizing:border-box;
 									<p>For every chapter of your smile</p>								</div>
 				</div>
 				<div class="elementor-element elementor-element-8b33609 elementor-widget elementor-widget-html" data-id="8b33609" data-element_type="widget" data-e-type="widget" data-widget_type="html.default">
-					<style>
-  .srv-marquee-wrapper {
-    background-color: transparent;
-    padding: 40px 20px;
-    overflow: hidden;
-    position: relative;
-    width: 100%;
-  }
-
-  .srv-marquee-track {
-    display: flex;
-    align-items: center;
-    gap: 30px;
-    will-change: transform;
-  }
-
-  .srv-marquee-item {
-    display: flex;
-    align-items: center;
-    gap: 15px;
-    flex-shrink: 0;
-  }
-
-  .srv-marquee-text {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    font-size: 150px;
-    font-weight: 600;
-    letter-spacing: -2px;
-    white-space: nowrap;
-  }
-
-  .srv-marquee-text .srv-black { color: #000; }
-  .srv-marquee-text .srv-purple { color: #AA8DE2; }
-
-  .srv-icon-wrapper {
-    flex-shrink: 0;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 100px;
-    height: 100px;
-  }
-
-  .srv-icon-el {
-    width: 100%;
-    height: 100%;
-    display: block;
-    will-change: transform;
-    /* NO auto-rotation - JS controlled only */
-  }
-
-  /* Flash light streak */
-  .srv-flash-bar {
-    position: absolute;
-    top: -10%;
-    left: 0;
-    width: 55px;
-    height: 120%;
-    background: linear-gradient(
-      90deg,
-      transparent 0%,
-      rgba(255, 255, 255, 0.95) 50%,
-      transparent 100%
-    );
-    pointer-events: none;
-    z-index: 10;
-    opacity: 0;
-    transform: translateX(-100px) skewX(-10deg);
-  }
-
-  .srv-flash-bar.srv-flashing {
-    animation: srvFlashZip 0.38s cubic-bezier(0.3, 0, 0.7, 1) forwards;
-  }
-
-  @keyframes srvFlashZip {
-    0% {
-      transform: translateX(-100px) skewX(-10deg);
-      opacity: 1;
-    }
-    85% {
-      opacity: 1;
-    }
-    100% {
-      transform: translateX(calc(100vw + 120px)) skewX(-10deg);
-      opacity: 0;
-    }
-  }
-
-  /* Mobile */
-  @media (max-width: 768px) {
-    .srv-marquee-wrapper { padding: 30px 15px; }
-    .srv-marquee-item { gap: 12px; }
-    .srv-marquee-track { gap: 20px; }
-    .srv-marquee-text { font-size: 36px; letter-spacing: -1px; }
-    .srv-icon-wrapper { width: 50px; height: 50px; }
-  }
-
-  @media (max-width: 480px) {
-    .srv-marquee-wrapper { padding: 25px 12px; }
-    .srv-marquee-item { gap: 10px; }
-    .srv-marquee-track { gap: 15px; }
-    .srv-marquee-text { font-size: 28px; }
-    .srv-icon-wrapper { width: 40px; height: 40px; }
-  }
-</style>
-
-<div class="srv-marquee-wrapper">
-  <div class="srv-flash-bar" id="srvFlashBar"></div>
-  <div class="srv-marquee-track" id="srvMarqueeTrack">
-    <div class="srv-marquee-item">
-      <div class="srv-marquee-text">
-        <span class="srv-black">OUR</span>
-        <span class="srv-purple">SERVICES</span>
-      </div>
-      <div class="srv-icon-wrapper">
-        <svg
-          class="srv-icon-el"
-          viewBox="0 0 100 100"
-          xmlns="http://www.w3.org/2000/svg"
-        >
-          <image
-            href="/portfolio/dental/wp-content/uploads/2026/06/Group-1321321237.svg"
-            width="100"
-            height="100"
-            x="0"
-            y="0"
-          />
-        </svg>
-      </div>
-    </div>
-  </div>
-</div>
-
-<script type="rocketlazyloadscript">
-(function () {
-  const track    = document.getElementById('srvMarqueeTrack');
-  const flashBar = document.getElementById('srvFlashBar');
-
-  // Clone items so content fills the screen in both scroll directions
-  const original = track.querySelector('.srv-marquee-item');
-  for (let i = 0; i < 13; i++) {
-    track.appendChild(original.cloneNode(true));
-  }
-
-  // Collect all icon SVGs after cloning
-  const icons = track.querySelectorAll('.srv-icon-el');
-
-  let lastScrollY  = window.scrollY;
-  let currentX     = 0;
-  let iconDeg      = 0;
-  let lastFlashAt  = 0;
-  let rafPending   = false;
-
-  const SCROLL_SPEED    = 1.3;   // px of horizontal move per px of vertical scroll
-  const ROT_SPEED       = 1.5;   // degrees of icon rotation per px of vertical scroll
-  const FLASH_INTERVAL  = 950;   // ms minimum between flashes
-
-  // --- Flash ---
-  function triggerFlash() {
-    flashBar.classList.remove('srv-flashing');
-    void flashBar.offsetWidth; // force reflow to restart animation
-    flashBar.classList.add('srv-flashing');
-    flashBar.addEventListener('animationend', () => {
-      flashBar.classList.remove('srv-flashing');
-    }, { once: true });
-  }
-
-  // --- Render (called via rAF) ---
-  function render() {
-    track.style.transform = `translateX(${currentX}px)`;
-    icons.forEach(icon => {
-      icon.style.transform = `rotate(${iconDeg}deg)`;
-    });
-    rafPending = false;
-  }
-
-  // --- Scroll handler ---
-  window.addEventListener('scroll', function () {
-    const scrollY = window.scrollY;
-    const delta   = scrollY - lastScrollY;
-    lastScrollY   = scrollY;
-
-    // Move track: down → left (−), up → right (+)
-    currentX -= delta * SCROLL_SPEED;
-
-    // Rotate icons: down → clockwise (+), up → counter-clockwise (−)
-    iconDeg += delta * ROT_SPEED;
-
-    // Trigger flash while scrolling (throttled)
-    const now = Date.now();
-    if (Math.abs(delta) > 1 && now - lastFlashAt > FLASH_INTERVAL) {
-      triggerFlash();
-      lastFlashAt = now;
-    }
-
-    // Batch DOM updates with rAF
-    if (!rafPending) {
-      rafPending = true;
-      requestAnimationFrame(render);
-    }
-  }, { passive: true });
-
-  // Intro flash on page load
-  setTimeout(triggerFlash, 700);
-})();
+					<style>
+
+  .srv-marquee-wrapper {
+
+    background-color: transparent;
+
+    padding: 40px 20px;
+
+    overflow: hidden;
+
+    position: relative;
+
+    width: 100%;
+
+  }
+
+
+
+  .srv-marquee-track {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 30px;
+
+    will-change: transform;
+
+  }
+
+
+
+  .srv-marquee-item {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    flex-shrink: 0;
+
+  }
+
+
+
+  .srv-marquee-text {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    font-size: 150px;
+
+    font-weight: 600;
+
+    letter-spacing: -2px;
+
+    white-space: nowrap;
+
+  }
+
+
+
+  .srv-marquee-text .srv-black { color: #000; }
+
+  .srv-marquee-text .srv-purple { color: #AA8DE2; }
+
+
+
+  .srv-icon-wrapper {
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 100px;
+
+    height: 100px;
+
+  }
+
+
+
+  .srv-icon-el {
+
+    width: 100%;
+
+    height: 100%;
+
+    display: block;
+
+    will-change: transform;
+
+    /* NO auto-rotation - JS controlled only */
+
+  }
+
+
+
+  /* Flash light streak */
+
+  .srv-flash-bar {
+
+    position: absolute;
+
+    top: -10%;
+
+    left: 0;
+
+    width: 55px;
+
+    height: 120%;
+
+    background: linear-gradient(
+
+      90deg,
+
+      transparent 0%,
+
+      rgba(255, 255, 255, 0.95) 50%,
+
+      transparent 100%
+
+    );
+
+    pointer-events: none;
+
+    z-index: 10;
+
+    opacity: 0;
+
+    transform: translateX(-100px) skewX(-10deg);
+
+  }
+
+
+
+  .srv-flash-bar.srv-flashing {
+
+    animation: srvFlashZip 0.38s cubic-bezier(0.3, 0, 0.7, 1) forwards;
+
+  }
+
+
+
+  @keyframes srvFlashZip {
+
+    0% {
+
+      transform: translateX(-100px) skewX(-10deg);
+
+      opacity: 1;
+
+    }
+
+    85% {
+
+      opacity: 1;
+
+    }
+
+    100% {
+
+      transform: translateX(calc(100vw + 120px)) skewX(-10deg);
+
+      opacity: 0;
+
+    }
+
+  }
+
+
+
+  /* Mobile */
+
+  @media (max-width: 768px) {
+
+    .srv-marquee-wrapper { padding: 30px 15px; }
+
+    .srv-marquee-item { gap: 12px; }
+
+    .srv-marquee-track { gap: 20px; }
+
+    .srv-marquee-text { font-size: 36px; letter-spacing: -1px; }
+
+    .srv-icon-wrapper { width: 50px; height: 50px; }
+
+  }
+
+
+
+  @media (max-width: 480px) {
+
+    .srv-marquee-wrapper { padding: 25px 12px; }
+
+    .srv-marquee-item { gap: 10px; }
+
+    .srv-marquee-track { gap: 15px; }
+
+    .srv-marquee-text { font-size: 28px; }
+
+    .srv-icon-wrapper { width: 40px; height: 40px; }
+
+  }
+
+</style>
+
+
+
+<div class="srv-marquee-wrapper">
+
+  <div class="srv-flash-bar" id="srvFlashBar"></div>
+
+  <div class="srv-marquee-track" id="srvMarqueeTrack">
+
+    <div class="srv-marquee-item">
+
+      <div class="srv-marquee-text">
+
+        <span class="srv-black">OUR</span>
+
+        <span class="srv-purple">SERVICES</span>
+
+      </div>
+
+      <div class="srv-icon-wrapper">
+
+        <svg
+
+          class="srv-icon-el"
+
+          viewBox="0 0 100 100"
+
+          xmlns="http://www.w3.org/2000/svg"
+
+        >
+
+          <image
+
+            href="/portfolio/dental/wp-content/uploads/2026/06/Group-1321321237.svg"
+
+            width="100"
+
+            height="100"
+
+            x="0"
+
+            y="0"
+
+          />
+
+        </svg>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+
+
+<script type="rocketlazyloadscript">
+
+(function () {
+
+  const track    = document.getElementById('srvMarqueeTrack');
+
+  const flashBar = document.getElementById('srvFlashBar');
+
+
+
+  // Clone items so content fills the screen in both scroll directions
+
+  const original = track.querySelector('.srv-marquee-item');
+
+  for (let i = 0; i < 13; i++) {
+
+    track.appendChild(original.cloneNode(true));
+
+  }
+
+
+
+  // Collect all icon SVGs after cloning
+
+  const icons = track.querySelectorAll('.srv-icon-el');
+
+
+
+  let lastScrollY  = window.scrollY;
+
+  let currentX     = 0;
+
+  let iconDeg      = 0;
+
+  let lastFlashAt  = 0;
+
+  let rafPending   = false;
+
+
+
+  const SCROLL_SPEED    = 1.3;   // px of horizontal move per px of vertical scroll
+
+  const ROT_SPEED       = 1.5;   // degrees of icon rotation per px of vertical scroll
+
+  const FLASH_INTERVAL  = 950;   // ms minimum between flashes
+
+
+
+  // --- Flash ---
+
+  function triggerFlash() {
+
+    flashBar.classList.remove('srv-flashing');
+
+    void flashBar.offsetWidth; // force reflow to restart animation
+
+    flashBar.classList.add('srv-flashing');
+
+    flashBar.addEventListener('animationend', () => {
+
+      flashBar.classList.remove('srv-flashing');
+
+    }, { once: true });
+
+  }
+
+
+
+  // --- Render (called via rAF) ---
+
+  function render() {
+
+    track.style.transform = `translateX(${currentX}px)`;
+
+    icons.forEach(icon => {
+
+      icon.style.transform = `rotate(${iconDeg}deg)`;
+
+    });
+
+    rafPending = false;
+
+  }
+
+
+
+  // --- Scroll handler ---
+
+  window.addEventListener('scroll', function () {
+
+    const scrollY = window.scrollY;
+
+    const delta   = scrollY - lastScrollY;
+
+    lastScrollY   = scrollY;
+
+
+
+    // Move track: down → left (−), up → right (+)
+
+    currentX -= delta * SCROLL_SPEED;
+
+
+
+    // Rotate icons: down → clockwise (+), up → counter-clockwise (−)
+
+    iconDeg += delta * ROT_SPEED;
+
+
+
+    // Trigger flash while scrolling (throttled)
+
+    const now = Date.now();
+
+    if (Math.abs(delta) > 1 && now - lastFlashAt > FLASH_INTERVAL) {
+
+      triggerFlash();
+
+      lastFlashAt = now;
+
+    }
+
+
+
+    // Batch DOM updates with rAF
+
+    if (!rafPending) {
+
+      rafPending = true;
+
+      requestAnimationFrame(render);
+
+    }
+
+  }, { passive: true });
+
+
+
+  // Intro flash on page load
+
+  setTimeout(triggerFlash, 700);
+
+})();
+
 </script>				</div>
 				<div class="elementor-element elementor-element-4ef2868 elementor-widget elementor-widget-html" data-id="4ef2868" data-element_type="widget" data-e-type="widget" data-widget_type="html.default">
-					<!-- PAX Services Accordion Section -->
-<!-- Paste this into an Elementor HTML widget -->
-
-<style>
-.pax-dsa-wrap.pax-no-transition *,
-.pax-dsa-wrap.pax-no-transition *::before,
-.pax-dsa-wrap.pax-no-transition *::after {
-  transition: none !important;
-}
-
-.pax-dsa-wrap {
-  width: 100%;
-  font-family: inherit;
-}
-
-.pax-dsa-item {
-  border-top: 1px solid #010101;
-  overflow: hidden;
-  cursor: pointer;
-  transition: background-color 0.35s ease;
-}
-
-.pax-dsa-item:hover {
-  background-color: #B4E717;
-}
-
-.pax-dsa-item:last-child {
-  border-bottom: none;
-}
-
-.pax-dsa-row {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 28px 0;
-  gap: 32px;
-}
-
-.pax-dsa-left {
-  flex: 1;
-  min-width: 0;
-}
-
-.pax-dsa-heading {
-  color: #010101;
-  font-weight: 600;
-  font-size: 48px;
-  line-height: 1.1;
-  margin: 30px;
-  font-family: inherit;
-  letter-spacing: -0.01em;
-}
-
-.pax-dsa-desc {
-  color: #000;
-  font-size: 20px;
-  line-height: 1.6;
-  font-family: inherit;
-  margin: 30px;
-  max-width: 480px;
-  opacity: 0;
-  max-height: 0;
-  overflow: hidden;
-  transition: opacity 0.4s ease 0.1s, max-height 0.45s ease, margin 0.3s ease;
-}
-
-.pax-dsa-item.pax-is-active .pax-dsa-desc {
-  opacity: 1;
-  max-height: 300px;
-  margin-top: 20px;
-}
-
-.pax-dsa-img-wrap {
-  flex-shrink: 0;
-  overflow: hidden;
-  border-radius: 6px;
-  margin: 0 30px;
-  width: 390px;
-  height: 197px;
-  transition: width 0.55s cubic-bezier(0.34, 1.2, 0.64, 1),
-              height 0.55s cubic-bezier(0.34, 1.2, 0.64, 1),
-              border-radius 0.4s ease;
-}
-
-.pax-dsa-item.pax-is-active .pax-dsa-img-wrap {
-  width: 650px;
-  height: 300px;
-  border-radius: 8px;
-}
-
-.pax-dsa-img-wrap img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-  transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-}
-
-.pax-dsa-item:hover .pax-dsa-img-wrap img {
-  transform: scale(1.04);
-}
-
-.pax-dsa-item.pax-is-active .pax-dsa-img-wrap img {
-  transform: scale(1);
-}
-
-.pax-dsa-arrow {
-  display: none;
-}
-
-/* Mobile layout */
-@media (max-width: 768px) {
-
-  .pax-dsa-item {
-    border-top: 1px solid #604B33;
-    margin-bottom: 20px;
-  }
-
-  .pax-dsa-item:last-child {
-    margin-bottom: 20px;
-  }
-
-  .pax-dsa-row {
-    flex-direction: column;
-    align-items: stretch;
-    padding: 0;
-    gap: 0;
-  }
-
-  .pax-dsa-top-bar {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 20px;
-  }
-
-  .pax-dsa-heading {
-    font-size: 30px;
-    letter-spacing: 0;
-    margin: 0 0 10px 0;
-  }
-
-  .pax-dsa-arrow {
-    display: flex;
-    flex-shrink: 0;
-    width: 30px;
-    height: 30px;
-    align-items: center;
-    justify-content: center;
-    border: 1.5px solid #852C0E;
-    border-radius: 50%;
-    color: #852C0E;
-    font-size: 18px;
-    font-weight: 300;
-    line-height: 1;
-    transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1),
-                background 0.3s ease,
-                color 0.3s ease;
-    user-select: none;
-  }
-
-  .pax-dsa-item.pax-is-active .pax-dsa-arrow {
-    transform: rotate(45deg);
-    background: #852C0E;
-    color: #fff;
-  }
-
-  .pax-dsa-img-wrap {
-    width: 100% !important;
-    height: 0 !important;
-    opacity: 0;
-    overflow: hidden;
-    border-radius: 6px;
-    margin: 0;
-    transition: height 0.45s ease,
-                opacity 0.35s ease 0.1s,
-                margin-top 0.35s ease;
-  }
-
-  .pax-dsa-item.pax-is-active .pax-dsa-img-wrap {
-    height: 220px !important;
-    opacity: 1;
-    margin-top: 16px;
-  }
-
-  .pax-dsa-desc {
-    font-size: 17px;
-    max-width: 100%;
-    margin: 0;
-  }
-
-  .pax-dsa-item.pax-is-active .pax-dsa-desc {
-    margin-top: 14px;
-  }
-}
-
-/* Tablet layout */
-@media (min-width: 769px) and (max-width: 1100px) {
-  .pax-dsa-img-wrap {
-    width: 300px;
-    height: 160px;
-  }
-
-  .pax-dsa-item.pax-is-active .pax-dsa-img-wrap {
-    width: 460px;
-    height: 230px;
-  }
-}
-</style>
-
-<div class="pax-dsa-wrap pax-no-transition" id="paxDsaWrap">
-
-  <div class="pax-dsa-item pax-is-active" tabindex="0" role="button" aria-expanded="true">
-    <div class="pax-dsa-row">
-      <div class="pax-dsa-left">
-        <div class="pax-dsa-top-bar">
-          <div class="pax-dsa-heading">Fillings &amp; Repair</div>
-          <div class="pax-dsa-arrow" aria-hidden="true">+</div>
-        </div>
-        <div class="pax-dsa-desc">Natural-looking restorations that preserve more of your tooth. Restorations that blend seamlessly while conserving healthy tooth structure.</div>
-      </div>
-      <div class="pax-dsa-img-wrap">
-        <img decoding="async" src="/portfolio/dental/wp-content/uploads/2026/06/unsplash_8CGZDqNncAQ.png" alt="Fillings and repair procedure" loading="lazy" />
-      </div>
-    </div>
-  </div>
-
-  <div class="pax-dsa-item" tabindex="0" role="button" aria-expanded="false">
-    <div class="pax-dsa-row">
-      <div class="pax-dsa-left">
-        <div class="pax-dsa-top-bar">
-          <div class="pax-dsa-heading">Whitening</div>
-          <div class="pax-dsa-arrow" aria-hidden="true">+</div>
-        </div>
-        <div class="pax-dsa-desc">Professional whitening treatments tailored to your smile. Fast, effective results that are safe on enamel and long-lasting.</div>
-      </div>
-      <div class="pax-dsa-img-wrap">
-        <img decoding="async" src="/portfolio/dental/wp-content/uploads/2026/06/Group-1321321236.png" alt="Teeth whitening treatment" loading="lazy" />
-      </div>
-    </div>
-  </div>
-
-  <div class="pax-dsa-item" tabindex="0" role="button" aria-expanded="false">
-    <div class="pax-dsa-row">
-      <div class="pax-dsa-left">
-        <div class="pax-dsa-top-bar">
-          <div class="pax-dsa-heading">Oral Surgery</div>
-          <div class="pax-dsa-arrow" aria-hidden="true">+</div>
-        </div>
-        <div class="pax-dsa-desc">Precise surgical procedures performed with care and expertise. From extractions to complex interventions, your comfort comes first.</div>
-      </div>
-      <div class="pax-dsa-img-wrap">
-        <img decoding="async" src="/portfolio/dental/wp-content/uploads/2026/06/unsplash_8CGZDqNncAQ-1.png" alt="Oral surgery procedure" loading="lazy" />
-      </div>
-    </div>
-  </div>
-
-  <div class="pax-dsa-item" tabindex="0" role="button" aria-expanded="false">
-    <div class="pax-dsa-row">
-      <div class="pax-dsa-left">
-        <div class="pax-dsa-top-bar">
-          <div class="pax-dsa-heading">Implants</div>
-          <div class="pax-dsa-arrow" aria-hidden="true">+</div>
-        </div>
-        <div class="pax-dsa-desc">Permanent, natural-feeling tooth replacements anchored directly to the jawbone. Restore your confidence with a solution built to last a lifetime.</div>
-      </div>
-      <div class="pax-dsa-img-wrap">
-        <img decoding="async" src="/portfolio/dental/wp-content/uploads/2026/06/unsplash_8CGZDqNncAQ-2.png" alt="Dental implants" loading="lazy" />
-      </div>
-    </div>
-  </div>
-
-</div>
-
-<script type="rocketlazyloadscript">
-(function() {
-  var wrap = document.getElementById('paxDsaWrap');
-  if (!wrap) return;
-
-  var items = wrap.querySelectorAll('.pax-dsa-item');
-  var activeItem = null;
-
-  function activate(item) {
-    if (activeItem && activeItem !== item) {
-      activeItem.classList.remove('pax-is-active');
-      activeItem.setAttribute('aria-expanded', 'false');
-    }
-
-    if (activeItem === item) {
-      item.classList.remove('pax-is-active');
-      item.setAttribute('aria-expanded', 'false');
-      activeItem = null;
-    } else {
-      item.classList.add('pax-is-active');
-      item.setAttribute('aria-expanded', 'true');
-      activeItem = item;
-    }
-  }
-
-  items.forEach(function(item) {
-    item.addEventListener('click', function() {
-      activate(item);
-    });
-
-    item.addEventListener('keydown', function(e) {
-      if (e.key === 'Enter' || e.key === ' ') {
-        e.preventDefault();
-        activate(item);
-      }
-    });
-  });
-
-  activeItem = items[0];
-
-  requestAnimationFrame(function() {
-    requestAnimationFrame(function() {
-      wrap.classList.remove('pax-no-transition');
-    });
-  });
-})();
+					<!-- PAX Services Accordion Section -->
+
+<!-- Paste this into an Elementor HTML widget -->
+
+
+
+<style>
+
+.pax-dsa-wrap.pax-no-transition *,
+
+.pax-dsa-wrap.pax-no-transition *::before,
+
+.pax-dsa-wrap.pax-no-transition *::after {
+
+  transition: none !important;
+
+}
+
+
+
+.pax-dsa-wrap {
+
+  width: 100%;
+
+  font-family: inherit;
+
+}
+
+
+
+.pax-dsa-item {
+
+  border-top: 1px solid #010101;
+
+  overflow: hidden;
+
+  cursor: pointer;
+
+  transition: background-color 0.35s ease;
+
+}
+
+
+
+.pax-dsa-item:hover {
+
+  background-color: #B4E717;
+
+}
+
+
+
+.pax-dsa-item:last-child {
+
+  border-bottom: none;
+
+}
+
+
+
+.pax-dsa-row {
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  padding: 28px 0;
+
+  gap: 32px;
+
+}
+
+
+
+.pax-dsa-left {
+
+  flex: 1;
+
+  min-width: 0;
+
+}
+
+
+
+.pax-dsa-heading {
+
+  color: #010101;
+
+  font-weight: 600;
+
+  font-size: 48px;
+
+  line-height: 1.1;
+
+  margin: 30px;
+
+  font-family: inherit;
+
+  letter-spacing: -0.01em;
+
+}
+
+
+
+.pax-dsa-desc {
+
+  color: #000;
+
+  font-size: 20px;
+
+  line-height: 1.6;
+
+  font-family: inherit;
+
+  margin: 30px;
+
+  max-width: 480px;
+
+  opacity: 0;
+
+  max-height: 0;
+
+  overflow: hidden;
+
+  transition: opacity 0.4s ease 0.1s, max-height 0.45s ease, margin 0.3s ease;
+
+}
+
+
+
+.pax-dsa-item.pax-is-active .pax-dsa-desc {
+
+  opacity: 1;
+
+  max-height: 300px;
+
+  margin-top: 20px;
+
+}
+
+
+
+.pax-dsa-img-wrap {
+
+  flex-shrink: 0;
+
+  overflow: hidden;
+
+  border-radius: 6px;
+
+  margin: 0 30px;
+
+  width: 390px;
+
+  height: 197px;
+
+  transition: width 0.55s cubic-bezier(0.34, 1.2, 0.64, 1),
+
+              height 0.55s cubic-bezier(0.34, 1.2, 0.64, 1),
+
+              border-radius 0.4s ease;
+
+}
+
+
+
+.pax-dsa-item.pax-is-active .pax-dsa-img-wrap {
+
+  width: 650px;
+
+  height: 300px;
+
+  border-radius: 8px;
+
+}
+
+
+
+.pax-dsa-img-wrap img {
+
+  width: 100%;
+
+  height: 100%;
+
+  object-fit: cover;
+
+  display: block;
+
+  transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+
+}
+
+
+
+.pax-dsa-item:hover .pax-dsa-img-wrap img {
+
+  transform: scale(1.04);
+
+}
+
+
+
+.pax-dsa-item.pax-is-active .pax-dsa-img-wrap img {
+
+  transform: scale(1);
+
+}
+
+
+
+.pax-dsa-arrow {
+
+  display: none;
+
+}
+
+
+
+/* Mobile layout */
+
+@media (max-width: 768px) {
+
+
+
+  .pax-dsa-item {
+
+    border-top: 1px solid #604B33;
+
+    margin-bottom: 20px;
+
+  }
+
+
+
+  .pax-dsa-item:last-child {
+
+    margin-bottom: 20px;
+
+  }
+
+
+
+  .pax-dsa-row {
+
+    flex-direction: column;
+
+    align-items: stretch;
+
+    padding: 0;
+
+    gap: 0;
+
+  }
+
+
+
+  .pax-dsa-top-bar {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+  }
+
+
+
+  .pax-dsa-heading {
+
+    font-size: 30px;
+
+    letter-spacing: 0;
+
+    margin: 0 0 10px 0;
+
+  }
+
+
+
+  .pax-dsa-arrow {
+
+    display: flex;
+
+    flex-shrink: 0;
+
+    width: 30px;
+
+    height: 30px;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border: 1.5px solid #852C0E;
+
+    border-radius: 50%;
+
+    color: #852C0E;
+
+    font-size: 18px;
+
+    font-weight: 300;
+
+    line-height: 1;
+
+    transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1),
+
+                background 0.3s ease,
+
+                color 0.3s ease;
+
+    user-select: none;
+
+  }
+
+
+
+  .pax-dsa-item.pax-is-active .pax-dsa-arrow {
+
+    transform: rotate(45deg);
+
+    background: #852C0E;
+
+    color: #fff;
+
+  }
+
+
+
+  .pax-dsa-img-wrap {
+
+    width: 100% !important;
+
+    height: 0 !important;
+
+    opacity: 0;
+
+    overflow: hidden;
+
+    border-radius: 6px;
+
+    margin: 0;
+
+    transition: height 0.45s ease,
+
+                opacity 0.35s ease 0.1s,
+
+                margin-top 0.35s ease;
+
+  }
+
+
+
+  .pax-dsa-item.pax-is-active .pax-dsa-img-wrap {
+
+    height: 220px !important;
+
+    opacity: 1;
+
+    margin-top: 16px;
+
+  }
+
+
+
+  .pax-dsa-desc {
+
+    font-size: 17px;
+
+    max-width: 100%;
+
+    margin: 0;
+
+  }
+
+
+
+  .pax-dsa-item.pax-is-active .pax-dsa-desc {
+
+    margin-top: 14px;
+
+  }
+
+}
+
+
+
+/* Tablet layout */
+
+@media (min-width: 769px) and (max-width: 1100px) {
+
+  .pax-dsa-img-wrap {
+
+    width: 300px;
+
+    height: 160px;
+
+  }
+
+
+
+  .pax-dsa-item.pax-is-active .pax-dsa-img-wrap {
+
+    width: 460px;
+
+    height: 230px;
+
+  }
+
+}
+
+</style>
+
+
+
+<div class="pax-dsa-wrap pax-no-transition" id="paxDsaWrap">
+
+
+
+  <div class="pax-dsa-item pax-is-active" tabindex="0" role="button" aria-expanded="true">
+
+    <div class="pax-dsa-row">
+
+      <div class="pax-dsa-left">
+
+        <div class="pax-dsa-top-bar">
+
+          <div class="pax-dsa-heading">Fillings &amp; Repair</div>
+
+          <div class="pax-dsa-arrow" aria-hidden="true">+</div>
+
+        </div>
+
+        <div class="pax-dsa-desc">Natural-looking restorations that preserve more of your tooth. Restorations that blend seamlessly while conserving healthy tooth structure.</div>
+
+      </div>
+
+      <div class="pax-dsa-img-wrap">
+
+        <img decoding="async" src="/portfolio/dental/wp-content/uploads/2026/06/unsplash_8CGZDqNncAQ.png" alt="Fillings and repair procedure" loading="lazy" />
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+
+  <div class="pax-dsa-item" tabindex="0" role="button" aria-expanded="false">
+
+    <div class="pax-dsa-row">
+
+      <div class="pax-dsa-left">
+
+        <div class="pax-dsa-top-bar">
+
+          <div class="pax-dsa-heading">Whitening</div>
+
+          <div class="pax-dsa-arrow" aria-hidden="true">+</div>
+
+        </div>
+
+        <div class="pax-dsa-desc">Professional whitening treatments tailored to your smile. Fast, effective results that are safe on enamel and long-lasting.</div>
+
+      </div>
+
+      <div class="pax-dsa-img-wrap">
+
+        <img decoding="async" src="/portfolio/dental/wp-content/uploads/2026/06/Group-1321321236.png" alt="Teeth whitening treatment" loading="lazy" />
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+
+  <div class="pax-dsa-item" tabindex="0" role="button" aria-expanded="false">
+
+    <div class="pax-dsa-row">
+
+      <div class="pax-dsa-left">
+
+        <div class="pax-dsa-top-bar">
+
+          <div class="pax-dsa-heading">Oral Surgery</div>
+
+          <div class="pax-dsa-arrow" aria-hidden="true">+</div>
+
+        </div>
+
+        <div class="pax-dsa-desc">Precise surgical procedures performed with care and expertise. From extractions to complex interventions, your comfort comes first.</div>
+
+      </div>
+
+      <div class="pax-dsa-img-wrap">
+
+        <img decoding="async" src="/portfolio/dental/wp-content/uploads/2026/06/unsplash_8CGZDqNncAQ-1.png" alt="Oral surgery procedure" loading="lazy" />
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+
+  <div class="pax-dsa-item" tabindex="0" role="button" aria-expanded="false">
+
+    <div class="pax-dsa-row">
+
+      <div class="pax-dsa-left">
+
+        <div class="pax-dsa-top-bar">
+
+          <div class="pax-dsa-heading">Implants</div>
+
+          <div class="pax-dsa-arrow" aria-hidden="true">+</div>
+
+        </div>
+
+        <div class="pax-dsa-desc">Permanent, natural-feeling tooth replacements anchored directly to the jawbone. Restore your confidence with a solution built to last a lifetime.</div>
+
+      </div>
+
+      <div class="pax-dsa-img-wrap">
+
+        <img decoding="async" src="/portfolio/dental/wp-content/uploads/2026/06/unsplash_8CGZDqNncAQ-2.png" alt="Dental implants" loading="lazy" />
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+
+</div>
+
+
+
+<script type="rocketlazyloadscript">
+
+(function() {
+
+  var wrap = document.getElementById('paxDsaWrap');
+
+  if (!wrap) return;
+
+
+
+  var items = wrap.querySelectorAll('.pax-dsa-item');
+
+  var activeItem = null;
+
+
+
+  function activate(item) {
+
+    if (activeItem && activeItem !== item) {
+
+      activeItem.classList.remove('pax-is-active');
+
+      activeItem.setAttribute('aria-expanded', 'false');
+
+    }
+
+
+
+    if (activeItem === item) {
+
+      item.classList.remove('pax-is-active');
+
+      item.setAttribute('aria-expanded', 'false');
+
+      activeItem = null;
+
+    } else {
+
+      item.classList.add('pax-is-active');
+
+      item.setAttribute('aria-expanded', 'true');
+
+      activeItem = item;
+
+    }
+
+  }
+
+
+
+  items.forEach(function(item) {
+
+    item.addEventListener('click', function() {
+
+      activate(item);
+
+    });
+
+
+
+    item.addEventListener('keydown', function(e) {
+
+      if (e.key === 'Enter' || e.key === ' ') {
+
+        e.preventDefault();
+
+        activate(item);
+
+      }
+
+    });
+
+  });
+
+
+
+  activeItem = items[0];
+
+
+
+  requestAnimationFrame(function() {
+
+    requestAnimationFrame(function() {
+
+      wrap.classList.remove('pax-no-transition');
+
+    });
+
+  });
+
+})();
+
 </script>				</div>
 					</div>
 				</div>
@@ -1142,114 +1931,222 @@ box-sizing:border-box;
 				<div class="elementor-element elementor-element-b9d2090 elementor-widget__width-initial elementor-widget-mobile__width-inherit elementor-widget elementor-widget-text-editor" data-id="b9d2090" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
 									<p>Meet a dentist, talk through what is bothering you, and leave with a clear plan. A consultation is a conversations not a commitment.</p>								</div>
 				<div class="elementor-element elementor-element-8f199b8 elementor-widget elementor-widget-html" data-id="8f199b8" data-element_type="widget" data-e-type="widget" data-widget_type="html.default">
-					<!-- Request a Visit Button -->
-<style>
-  .rvb-visit-btn {
-    display: inline-flex;
-    align-items: center;
-    gap: 14px;
-    padding: 10px 10px 10px 24px;
-    background: #D7FF38;
-    border-radius: 50px;
-    border: none;
-    cursor: pointer;
-    text-decoration: none;
-    position: relative;
-    overflow: hidden;
-    transition: background 0.4s ease;
-  }
-  .rvb-visit-btn::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    background: #B9A3E6;
-    border-radius: 50px;
-    transform: scaleX(0);
-    transform-origin: left center;
-    transition: transform 0.45s cubic-bezier(0.4, 0, 0.2, 1);
-    z-index: 0;
-  }
-  .rvb-visit-btn:hover::before {
-    transform: scaleX(1);
-  }
-  .rvb-visit-btn__text {
-    font-size: 15px;
-    font-weight: 600;
-    color: #241C19;
-    letter-spacing: 0.01em;
-    position: relative;
-    z-index: 1;
-    white-space: nowrap;
-    transition: color 0.3s ease;
-  }
-  .rvb-visit-btn__icon {
-    width: 38px;
-    height: 38px;
-    border-radius: 50%;
-    background: #241C19;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    position: relative;
-    z-index: 1;
-    flex-shrink: 0;
-    transition: background 0.4s ease;
-    overflow: hidden;
-  }
-  .rvb-visit-btn__icon::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    border-radius: 50%;
-    background: #ffffff;
-    transform: scale(0);
-    transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-    z-index: 0;
-  }
-  .rvb-visit-btn:hover .rvb-visit-btn__icon::before {
-    transform: scale(1);
-  }
-  .rvb-visit-btn__arrow-default,
-  .rvb-visit-btn__arrow-hover {
-    position: absolute;
-    z-index: 1;
-    transition: opacity 0.3s ease, transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
-  }
-  .rvb-visit-btn__arrow-default {
-    opacity: 1;
-    transform: translate(0, 0);
-  }
-  .rvb-visit-btn__arrow-hover {
-    opacity: 0;
-    transform: translate(-6px, 6px);
-  }
-  .rvb-visit-btn:hover .rvb-visit-btn__arrow-default {
-    opacity: 0;
-    transform: translate(6px, -6px);
-  }
-  .rvb-visit-btn:hover .rvb-visit-btn__arrow-hover {
-    opacity: 1;
-    transform: translate(0, 0);
-  }
-  .rvb-visit-btn:hover .rvb-visit-btn__icon {
-    background: transparent;
-  }
-</style>
-
-<a href="#" class="rvb-visit-btn" aria-label="Request a visit">
-  <span class="rvb-visit-btn__text">Book Your Appointment</span>
-  <span class="rvb-visit-btn__icon" aria-hidden="true">
-    <!-- Default arrow (white on orange) -->
-    <svg class="rvb-visit-btn__arrow-default" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-      <line x1="7" y1="17" x2="17" y2="7"></line>
-      <polyline points="7 7 17 7 17 17"></polyline>
-    </svg>
-    <!-- Hover arrow (orange on white) -->
-    <svg class="rvb-visit-btn__arrow-hover" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#241C19" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-      <line x1="7" y1="17" x2="17" y2="7"></line>
-      <polyline points="7 7 17 7 17 17"></polyline>
-    </svg>
-  </span>
+					<!-- Request a Visit Button -->
+
+<style>
+
+  .rvb-visit-btn {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    padding: 10px 10px 10px 24px;
+
+    background: #D7FF38;
+
+    border-radius: 50px;
+
+    border: none;
+
+    cursor: pointer;
+
+    text-decoration: none;
+
+    position: relative;
+
+    overflow: hidden;
+
+    transition: background 0.4s ease;
+
+  }
+
+  .rvb-visit-btn::before {
+
+    content: '';
+
+    position: absolute;
+
+    inset: 0;
+
+    background: #B9A3E6;
+
+    border-radius: 50px;
+
+    transform: scaleX(0);
+
+    transform-origin: left center;
+
+    transition: transform 0.45s cubic-bezier(0.4, 0, 0.2, 1);
+
+    z-index: 0;
+
+  }
+
+  .rvb-visit-btn:hover::before {
+
+    transform: scaleX(1);
+
+  }
+
+  .rvb-visit-btn__text {
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    color: #241C19;
+
+    letter-spacing: 0.01em;
+
+    position: relative;
+
+    z-index: 1;
+
+    white-space: nowrap;
+
+    transition: color 0.3s ease;
+
+  }
+
+  .rvb-visit-btn__icon {
+
+    width: 38px;
+
+    height: 38px;
+
+    border-radius: 50%;
+
+    background: #241C19;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    position: relative;
+
+    z-index: 1;
+
+    flex-shrink: 0;
+
+    transition: background 0.4s ease;
+
+    overflow: hidden;
+
+  }
+
+  .rvb-visit-btn__icon::before {
+
+    content: '';
+
+    position: absolute;
+
+    inset: 0;
+
+    border-radius: 50%;
+
+    background: #ffffff;
+
+    transform: scale(0);
+
+    transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+
+    z-index: 0;
+
+  }
+
+  .rvb-visit-btn:hover .rvb-visit-btn__icon::before {
+
+    transform: scale(1);
+
+  }
+
+  .rvb-visit-btn__arrow-default,
+
+  .rvb-visit-btn__arrow-hover {
+
+    position: absolute;
+
+    z-index: 1;
+
+    transition: opacity 0.3s ease, transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+
+  }
+
+  .rvb-visit-btn__arrow-default {
+
+    opacity: 1;
+
+    transform: translate(0, 0);
+
+  }
+
+  .rvb-visit-btn__arrow-hover {
+
+    opacity: 0;
+
+    transform: translate(-6px, 6px);
+
+  }
+
+  .rvb-visit-btn:hover .rvb-visit-btn__arrow-default {
+
+    opacity: 0;
+
+    transform: translate(6px, -6px);
+
+  }
+
+  .rvb-visit-btn:hover .rvb-visit-btn__arrow-hover {
+
+    opacity: 1;
+
+    transform: translate(0, 0);
+
+  }
+
+  .rvb-visit-btn:hover .rvb-visit-btn__icon {
+
+    background: transparent;
+
+  }
+
+</style>
+
+
+
+<a href="#" class="rvb-visit-btn" aria-label="Request a visit">
+
+  <span class="rvb-visit-btn__text">Book Your Appointment</span>
+
+  <span class="rvb-visit-btn__icon" aria-hidden="true">
+
+    <!-- Default arrow (white on orange) -->
+
+    <svg class="rvb-visit-btn__arrow-default" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+
+      <line x1="7" y1="17" x2="17" y2="7"></line>
+
+      <polyline points="7 7 17 7 17 17"></polyline>
+
+    </svg>
+
+    <!-- Hover arrow (orange on white) -->
+
+    <svg class="rvb-visit-btn__arrow-hover" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#241C19" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+
+      <line x1="7" y1="17" x2="17" y2="7"></line>
+
+      <polyline points="7 7 17 7 17 17"></polyline>
+
+    </svg>
+
+  </span>
+
 </a>				</div>
 				</div>
 		<div class="elementor-element elementor-element-ec667c8 e-con-full e-flex e-con e-child" data-id="ec667c8" data-element_type="container" data-e-type="container">
@@ -1730,129 +2627,252 @@ box-sizing:border-box;
 				<div class="elementor-element elementor-element-e730659 animated-fast elementor-invisible elementor-widget elementor-widget-heading" data-id="e730659" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;zoomIn&quot;}" data-widget_type="heading.default">
 					<h2 class="elementor-heading-title elementor-size-default">Lets  make  your  next  visit  feel <br><span class="purple">better.</span></h2>				</div>
 				<div class="elementor-element elementor-element-970527d animated-fast elementor-invisible elementor-widget elementor-widget-html" data-id="970527d" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;zoomIn&quot;}" data-widget_type="html.default">
-					<!-- Request a Visit Button -->
-<style>
-  .pax-visit-btn {
-    display: inline-flex;
-    align-items: center;
-    gap: 14px;
-    padding: 10px 10px 10px 24px;
-    background: #36251F;
-    border-radius: 50px;
-    border: none;
-    cursor: pointer;
-    text-decoration: none;
-    position: relative;
-    overflow: hidden;
-    transition: background 0.4s ease;
-  }
-
-  .pax-visit-btn::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    background: #B9A3E6;
-    border-radius: 50px;
-    transform: scaleX(0);
-    transform-origin: left center;
-    transition: transform 0.45s cubic-bezier(0.4, 0, 0.2, 1);
-    z-index: 0;
-  }
-
-  .pax-visit-btn:hover::before {
-    transform: scaleX(1);
-  }
-
-  .pax-visit-btn__text {
-    font-size: 15px;
-    font-weight: 600;
-    color: #fff;
-    letter-spacing: 0.01em;
-    position: relative;
-    z-index: 1;
-    white-space: nowrap;
-    transition: color 0.3s ease;
-  }
-
-  .pax-visit-btn__icon {
-    width: 38px;
-    height: 38px;
-    border-radius: 50%;
-    background: #D7FF38;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    position: relative;
-    z-index: 1;
-    flex-shrink: 0;
-    transition: background 0.4s ease;
-    overflow: hidden;
-  }
-
-  .pax-visit-btn__icon::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    border-radius: 50%;
-    background: #ffffff;
-    transform: scale(0);
-    transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-    z-index: 0;
-  }
-
-  .pax-visit-btn:hover .pax-visit-btn__icon::before {
-    transform: scale(1);
-  }
-
-  .pax-visit-btn__arrow-default,
-  .pax-visit-btn__arrow-hover {
-    position: absolute;
-    z-index: 1;
-    transition: opacity 0.3s ease, transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
-  }
-
-  .pax-visit-btn__arrow-default {
-    opacity: 1;
-    transform: translate(0, 0);
-  }
-
-  .pax-visit-btn__arrow-hover {
-    opacity: 0;
-    transform: translate(-6px, 6px);
-  }
-
-  .pax-visit-btn:hover .pax-visit-btn__arrow-default {
-    opacity: 0;
-    transform: translate(6px, -6px);
-  }
-
-  .pax-visit-btn:hover .pax-visit-btn__arrow-hover {
-    opacity: 1;
-    transform: translate(0, 0);
-  }
-
-  .pax-visit-btn:hover .pax-visit-btn__icon {
-    background: transparent;
-  }
-</style>
-
-<a href="#" class="pax-visit-btn" aria-label="Request a visit">
-  <span class="pax-visit-btn__text">Request a visit</span>
-  <span class="pax-visit-btn__icon" aria-hidden="true">
-
-    <!-- Default arrow (white on orange) -->
-    <svg class="pax-visit-btn__arrow-default" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#241C19" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-      <line x1="7" y1="17" x2="17" y2="7"></line>
-      <polyline points="7 7 17 7 17 17"></polyline>
-    </svg>
-
-    <!-- Hover arrow (orange on white) -->
-    <svg class="pax-visit-btn__arrow-hover" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#241C19" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-      <line x1="7" y1="17" x2="17" y2="7"></line>
-      <polyline points="7 7 17 7 17 17"></polyline>
-    </svg>
-
-  </span>
+					<!-- Request a Visit Button -->
+
+<style>
+
+  .pax-visit-btn {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    padding: 10px 10px 10px 24px;
+
+    background: #36251F;
+
+    border-radius: 50px;
+
+    border: none;
+
+    cursor: pointer;
+
+    text-decoration: none;
+
+    position: relative;
+
+    overflow: hidden;
+
+    transition: background 0.4s ease;
+
+  }
+
+
+
+  .pax-visit-btn::before {
+
+    content: '';
+
+    position: absolute;
+
+    inset: 0;
+
+    background: #B9A3E6;
+
+    border-radius: 50px;
+
+    transform: scaleX(0);
+
+    transform-origin: left center;
+
+    transition: transform 0.45s cubic-bezier(0.4, 0, 0.2, 1);
+
+    z-index: 0;
+
+  }
+
+
+
+  .pax-visit-btn:hover::before {
+
+    transform: scaleX(1);
+
+  }
+
+
+
+  .pax-visit-btn__text {
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    color: #fff;
+
+    letter-spacing: 0.01em;
+
+    position: relative;
+
+    z-index: 1;
+
+    white-space: nowrap;
+
+    transition: color 0.3s ease;
+
+  }
+
+
+
+  .pax-visit-btn__icon {
+
+    width: 38px;
+
+    height: 38px;
+
+    border-radius: 50%;
+
+    background: #D7FF38;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    position: relative;
+
+    z-index: 1;
+
+    flex-shrink: 0;
+
+    transition: background 0.4s ease;
+
+    overflow: hidden;
+
+  }
+
+
+
+  .pax-visit-btn__icon::before {
+
+    content: '';
+
+    position: absolute;
+
+    inset: 0;
+
+    border-radius: 50%;
+
+    background: #ffffff;
+
+    transform: scale(0);
+
+    transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+
+    z-index: 0;
+
+  }
+
+
+
+  .pax-visit-btn:hover .pax-visit-btn__icon::before {
+
+    transform: scale(1);
+
+  }
+
+
+
+  .pax-visit-btn__arrow-default,
+
+  .pax-visit-btn__arrow-hover {
+
+    position: absolute;
+
+    z-index: 1;
+
+    transition: opacity 0.3s ease, transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+
+  }
+
+
+
+  .pax-visit-btn__arrow-default {
+
+    opacity: 1;
+
+    transform: translate(0, 0);
+
+  }
+
+
+
+  .pax-visit-btn__arrow-hover {
+
+    opacity: 0;
+
+    transform: translate(-6px, 6px);
+
+  }
+
+
+
+  .pax-visit-btn:hover .pax-visit-btn__arrow-default {
+
+    opacity: 0;
+
+    transform: translate(6px, -6px);
+
+  }
+
+
+
+  .pax-visit-btn:hover .pax-visit-btn__arrow-hover {
+
+    opacity: 1;
+
+    transform: translate(0, 0);
+
+  }
+
+
+
+  .pax-visit-btn:hover .pax-visit-btn__icon {
+
+    background: transparent;
+
+  }
+
+</style>
+
+
+
+<a href="#" class="pax-visit-btn" aria-label="Request a visit">
+
+  <span class="pax-visit-btn__text">Request a visit</span>
+
+  <span class="pax-visit-btn__icon" aria-hidden="true">
+
+
+
+    <!-- Default arrow (white on orange) -->
+
+    <svg class="pax-visit-btn__arrow-default" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#241C19" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+
+      <line x1="7" y1="17" x2="17" y2="7"></line>
+
+      <polyline points="7 7 17 7 17 17"></polyline>
+
+    </svg>
+
+
+
+    <!-- Hover arrow (orange on white) -->
+
+    <svg class="pax-visit-btn__arrow-hover" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#241C19" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+
+      <line x1="7" y1="17" x2="17" y2="7"></line>
+
+      <polyline points="7 7 17 7 17 17"></polyline>
+
+    </svg>
+
+
+
+  </span>
+
 </a>				</div>
 		<div class="elementor-element elementor-element-7b777a8 e-con-full e-flex e-con e-child" data-id="7b777a8" data-element_type="container" data-e-type="container">
 		<div class="elementor-element elementor-element-b680bc6 e-con-full e-flex e-con e-child" data-id="b680bc6" data-element_type="container" data-e-type="container">
@@ -1917,7 +2937,7 @@ box-sizing:border-box;
 										<span class="elementor-icon-list-text">Journal</span>
 									</li>
 								<li class="elementor-icon-list-item">
-										<span class="elementor-icon-list-text">Back to top â†‘</span>
+										<span class="elementor-icon-list-text">Back to top ↑</span>
 									</li>
 						</ul>
 						</div>
@@ -1929,7 +2949,7 @@ box-sizing:border-box;
 							<li class="elementor-icon-list-item">
 											<span class="elementor-icon-list-icon">
 							<svg aria-hidden="true" class="e-font-icon-svg e-fas-circle" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M256 8C119 8 8 119 8 256s111 248 248 248 248-111 248-248S393 8 256 8z"></path></svg>						</span>
-										<span class="elementor-icon-list-text">Â© 2026 mellodental.hummingflow.digital</span>
+										<span class="elementor-icon-list-text">© 2026 mellodental.hummingflow.digital</span>
 									</li>
 						</ul>
 						</div>
@@ -1938,12 +2958,12 @@ box-sizing:border-box;
 							<li class="elementor-icon-list-item">
 											<span class="elementor-icon-list-icon">
 							<svg aria-hidden="true" class="e-font-icon-svg e-fas-circle" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M256 8C119 8 8 119 8 256s111 248 248 248 248-111 248-248S393 8 256 8z"></path></svg>						</span>
-										<span class="elementor-icon-list-text">Â© 2026 mellodental.,<br>hummingflow.digital</span>
+										<span class="elementor-icon-list-text">© 2026 mellodental.,<br>hummingflow.digital</span>
 									</li>
 						</ul>
 						</div>
 				<div class="elementor-element elementor-element-c31d2b9 elementor-widget elementor-widget-text-editor" data-id="c31d2b9" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
-									<p>Back to top â†‘</p>								</div>
+									<p>Back to top ↑</p>								</div>
 				</div>
 					</div>
 				</div>
@@ -2203,53 +3223,100 @@ var ElementorProFrontendConfig = {"ajaxurl":"https:\/\/dentalwebsite.hummingflow
 
 
 		</script>
-		<script type="rocketlazyloadscript">
-(function(){
-  const hero = document.getElementById('heading-wrap');
-  if(!hero) return;
-  const bars = Array.from(hero.querySelectorAll('[data-hl]'));
-
-  let triggerY = 0;
-  let scrollDistance = 1;
-  let armed = false;
-
-  function recalc(){
-    const rect = hero.getBoundingClientRect();
-    const scrollY = window.scrollY || window.pageYOffset;
-    triggerY = rect.top + scrollY - window.innerHeight * 0.75;
-    scrollDistance = Math.max(200, window.innerHeight * 0.6);
-  }
-
-  function update(){
-    if (!armed) return;
-    const scrollY = window.scrollY || window.pageYOffset;
-    const progress = Math.min(1, Math.max(0, (scrollY - triggerY) / scrollDistance));
-    const pct = (progress * 100).toFixed(2) + '%';
-    bars.forEach(bar => bar.style.width = pct);
-  }
-
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting && !armed) {
-        armed = true;
-        recalc();
-        update();
-      }
-    });
-  }, { threshold: 0 });
-  observer.observe(hero);
-
-  let ticking = false;
-  function onScroll(){
-    if (!ticking){
-      requestAnimationFrame(() => { update(); ticking = false; });
-      ticking = true;
-    }
-  }
-
-  window.addEventListener('scroll', onScroll, { passive: true });
-  window.addEventListener('resize', () => { if (armed) recalc(); update(); });
-})();
+		<script type="rocketlazyloadscript">
+
+(function(){
+
+  const hero = document.getElementById('heading-wrap');
+
+  if(!hero) return;
+
+  const bars = Array.from(hero.querySelectorAll('[data-hl]'));
+
+
+
+  let triggerY = 0;
+
+  let scrollDistance = 1;
+
+  let armed = false;
+
+
+
+  function recalc(){
+
+    const rect = hero.getBoundingClientRect();
+
+    const scrollY = window.scrollY || window.pageYOffset;
+
+    triggerY = rect.top + scrollY - window.innerHeight * 0.75;
+
+    scrollDistance = Math.max(200, window.innerHeight * 0.6);
+
+  }
+
+
+
+  function update(){
+
+    if (!armed) return;
+
+    const scrollY = window.scrollY || window.pageYOffset;
+
+    const progress = Math.min(1, Math.max(0, (scrollY - triggerY) / scrollDistance));
+
+    const pct = (progress * 100).toFixed(2) + '%';
+
+    bars.forEach(bar => bar.style.width = pct);
+
+  }
+
+
+
+  const observer = new IntersectionObserver((entries) => {
+
+    entries.forEach(entry => {
+
+      if (entry.isIntersecting && !armed) {
+
+        armed = true;
+
+        recalc();
+
+        update();
+
+      }
+
+    });
+
+  }, { threshold: 0 });
+
+  observer.observe(hero);
+
+
+
+  let ticking = false;
+
+  function onScroll(){
+
+    if (!ticking){
+
+      requestAnimationFrame(() => { update(); ticking = false; });
+
+      ticking = true;
+
+    }
+
+  }
+
+
+
+  window.addEventListener('scroll', onScroll, { passive: true });
+
+  window.addEventListener('resize', () => { if (armed) recalc(); update(); });
+
+})();
+
 </script>
 
 <script data-static-demo-forms="true">
